@@ -151,10 +151,18 @@ public sealed class VisualLibraryLib2Tests
     {
         var cache = TempDir();
         var swf = File.ReadAllBytes(Path.Combine(FixturesDir(), "items_es_1305.swf"));
+        // Use an explicit clip source, so a developer's manual Library PNG cannot
+        // replace the SWF identity whose versioned catalogue cache is under test.
+        var clips = Path.Combine(cache, "clips");
+        Directory.CreateDirectory(Path.Combine(clips, "sprites"));
+        File.WriteAllText(Path.Combine(clips, "sprites", "sprites.xml"), "<sprites />");
+        Directory.CreateDirectory(Path.Combine(clips, "items", "1"));
+        File.WriteAllBytes(Path.Combine(clips, "items", "1", "196.swf"), []);
         try
         {
             var svc = new VisualLibraryService();
             await svc.LoadItemsAsync(
+                clipsRoot: clips,
                 cacheDirectory: cache,
                 localItemsSwf: swf,
                 localItemsVersion: 1305);
@@ -171,6 +179,7 @@ public sealed class VisualLibraryLib2Tests
             Assert.NotEmpty(filesV1305);
 
             await svc.LoadItemsAsync(
+                clipsRoot: clips,
                 cacheDirectory: cache,
                 localItemsSwf: swf,
                 localItemsVersion: 9999);

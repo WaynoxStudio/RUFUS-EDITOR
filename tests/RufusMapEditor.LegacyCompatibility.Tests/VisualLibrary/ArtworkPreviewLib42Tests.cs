@@ -48,7 +48,7 @@ public sealed class ArtworkPreviewLib42Tests
         var a = cache.GetCachedPngPath(1607);
         var b = cache.GetCachedPngPath(1607);
         Assert.Equal(a, b);
-        Assert.EndsWith(Path.Combine("cache", "artworks", "1607.png"), a!, StringComparison.OrdinalIgnoreCase);
+        Assert.EndsWith(Path.Combine("cache", "artworks", "v" + SwfArtworkThumbnailRenderer.CacheVersion, "1607.png"), a!, StringComparison.OrdinalIgnoreCase);
     }
 
     [Fact]

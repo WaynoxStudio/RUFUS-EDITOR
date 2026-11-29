@@ -181,7 +181,8 @@ public sealed class QuestsEsTests
         var npc = ws.Npcs.CreateNew();
         npc.Id = 101;
         npc.Nombre = "NPC";
-        npc.DialogMode = NpcDialogMode.Simple;
+        // Mission publishing requires an interactive NPC; simple dialogue excludes missions.
+        npc.DialogMode = NpcDialogMode.Interactive;
 
         ws.Missions.SetDbMaxQuestId(100003);
         ws.Missions.SetDbMaxStageId(5500);
@@ -265,7 +266,8 @@ public sealed class QuestsEsTests
         var npc = ws.Npcs.CreateNew();
         npc.Id = 101;
         npc.Nombre = "NPC";
-        npc.DialogMode = NpcDialogMode.Simple;
+        // Mission publishing requires an interactive NPC; simple dialogue excludes missions.
+        npc.DialogMode = NpcDialogMode.Interactive;
 
         var planned = ws.Missions.CreateMission();
         planned.Nombre = "PRUEBA";
@@ -516,7 +518,8 @@ public sealed class QuestsEsTests
         var npc = ws.Npcs.CreateNew();
         npc.Id = 101;
         npc.Nombre = "NPC";
-        npc.DialogMode = NpcDialogMode.Simple;
+        // Mission publishing requires an interactive NPC; simple dialogue excludes missions.
+        npc.DialogMode = NpcDialogMode.Interactive;
         var mission = ws.Missions.CreateMission();
         mission.Nombre = "PRUEBA";
         mission.StartNpcId = npc.Id;

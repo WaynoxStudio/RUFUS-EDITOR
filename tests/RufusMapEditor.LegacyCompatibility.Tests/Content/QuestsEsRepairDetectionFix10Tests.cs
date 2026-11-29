@@ -114,7 +114,7 @@ public sealed class QuestsEsRepairDetectionFix10Tests
         Assert.True(snap.NeedsQuestLayoutRepair(100004));
 
         var ws = PublishedPruebaWorkspace(questsEsVersion: 40);
-        var batch = QuestsEsPublishBatchBuilder.Build(ws, snap);
+        var batch = QuestsEsPublishBatchBuilder.BuildWithRepairs(ws, snap);
 
         Assert.True(batch.IsValid, string.Join("\n", batch.Errors));
         Assert.Equal(1, batch.NewMissionCount);

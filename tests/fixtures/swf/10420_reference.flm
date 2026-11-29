@@ -1,0 +1,23 @@
+// Independent export test fixture; metadata is intentional test input, not historical Astria metadata.
+movie 'blank.swf' compressed
+  frame 0
+    push 'id', 10420
+    setVariable
+    push 'width', 15
+    setVariable
+    push 'height', 17
+    setVariable
+    push 'backgroundNum', 284
+    setVariable
+    push 'ambianceId', 4
+    setVariable
+    push 'musicId', 15
+    setVariable
+    push 'bOutdoor', FALSE
+    setVariable
+    push 'capabilities', 102
+    setVariable
+    push 'mapData', '{{MAP_DATA}}'
+    setVariable
+  end
+end

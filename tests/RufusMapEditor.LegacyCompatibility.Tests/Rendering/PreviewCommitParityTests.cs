@@ -3,7 +3,6 @@ using RufusMapEditor.Domain.Gfx;
 using RufusMapEditor.Domain.Maps;
 using RufusMapEditor.LegacyCompatibility.Gfx;
 using RufusMapEditor.LegacyCompatibility.MapData;
-using RufusMapEditor.LegacyCompatibility.Sql;
 using RufusMapEditor.LegacyCompatibility.Tests.Support;
 using RufusMapEditor.Rendering;
 
@@ -16,12 +15,15 @@ public sealed class PreviewCommitParityTests
 {
     private static string? Lib() => RufusTestPaths.ResolveGfxLibrary();
 
-    private static MapDocument Load10439(string root)
+    // Placement parity does not depend on a user's SQL export of map 10439.
+    private static MapDocument BlankMap() => new()
     {
-        var map = AstriaSqlMapParser.ParseFile(Path.Combine(root, "Maps", "10439", "10439.sql"));
-        map.Cells = MapDataCodec.DecodeMap(map.MapData).ToList();
-        return map;
-    }
+        Id = 10439,
+        Width = 15,
+        Height = 17,
+        Cells = Enumerable.Range(0, MapGeometry.CellCount(15, 17))
+            .Select(_ => new CellData()).ToList(),
+    };
 
     [Fact]
     public void Pipeline_preview_equals_final_for_synthetic_cell()
@@ -48,13 +50,13 @@ public sealed class PreviewCommitParityTests
     }
 
     [Fact]
-    public void Map_10439_paint_object_preview_equals_committed()
+    public void Paint_object_preview_equals_committed()
     {
         var root = Lib();
         if (root is null) return;
 
         var built = AstriaGfxCatalogBuilder.Build(root);
-        var map = Load10439(root);
+        var map = BlankMap();
         const int cellId = 228;
         const int gfxId = 670; // Arbres — large enough for overhang
 
@@ -133,6 +135,35 @@ public sealed class PreviewCommitParityTests
         Assert.Equal(final.Height, preview.DrawHeight);
     }
 
+    [Theory]
+    [InlineData(false, 0)]
+    [InlineData(true, 0)]
+    [InlineData(false, 1)]
+    [InlineData(true, 2)]
+    [InlineData(false, 3)]
+    public void Hd_bitmap_keeps_authored_size_and_anchor(bool flip, int rotation)
+    {
+        using var bitmap = new Bitmap(240, 400);
+        var resource = new GfxResource
+        {
+            Id = 1, Category = GfxCategory.Object, FilePath = "hd.png",
+            Folder = "test", Extension = ".png", Anchor = new GfxAnchor(20, -5),
+            PixelWidth = 240, PixelHeight = 400, LogicalWidth = 60, LogicalHeight = 100,
+        };
+        Assert.True(GfxPlacementPipeline.TryBuildFromBitmap(
+            15, 17, 228, resource, bitmap, flip, rotation, true, out var placement));
+        var expected = GfxPlacementMath.CalculateDrawPlacement(
+            IsoGeometry.BuildCellCorners(15, 17)[228], 60, 100, 20, -5, flip, rotation, true);
+        Assert.Equal(60, placement.NativeWidth);
+        Assert.Equal(100, placement.NativeHeight);
+        Assert.Equal(20, placement.AnchorX);
+        Assert.Equal(-5, placement.AnchorY);
+        Assert.Equal(expected.X, placement.DrawXFull);
+        Assert.Equal(expected.Y, placement.DrawYFull);
+        Assert.Equal(expected.Width, placement.DrawWidth);
+        Assert.Equal(expected.Height, placement.DrawHeight);
+    }
+
     [Fact]
     public void Negative_anchor_parity()
     {
@@ -201,9 +232,10 @@ public sealed class PreviewCommitParityTests
             Assert.True(GfxPlacementPipeline.TryBuildFromBitmap(
                 15, 17, 228, res, bmp, false, 0, true, out var preview));
             var corners = IsoGeometry.BuildCellCorners(15, 17);
-            var (ax, ay) = GfxPlacementMath.ResolveAnchor(res.Anchor?.X, res.Anchor?.Y, bmp.Width, bmp.Height);
+            var (width, height) = GfxHdLayout.PlacementPixels(res, bmp.Width, bmp.Height);
+            var (ax, ay) = GfxPlacementMath.ResolveAnchor(res.Anchor?.X, res.Anchor?.Y, width, height);
             var final = GfxPlacementMath.CalculateDrawPlacement(
-                corners[228], bmp.Width, bmp.Height, ax, ay, false, 0, true);
+                corners[228], width, height, ax, ay, false, 0, true);
             Assert.Equal(0, final.DeltaX(preview.FullCanvas));
             Assert.Equal(0, final.DeltaY(preview.FullCanvas));
             Assert.Equal(final.Width, preview.DrawWidth);

@@ -3,14 +3,30 @@ using RufusMapEditor.LegacyCompatibility.VisualLibrary.ItemIconPreviewPrep;
 
 namespace RufusMapEditor.LegacyCompatibility.Tests.VisualLibrary;
 
-public class ItemIconPreviewRuntimeTests
+public class ItemIconPreviewRuntimeTests : IDisposable
 {
+    // Runtime identity tests own their clips and service: client discovery and the
+    // UI singleton can vary on a developer machine or run concurrently in xUnit.
+    private readonly string _clipsRoot = Path.Combine(Path.GetTempPath(), "rufus-runtime-clips-" + Guid.NewGuid().ToString("N"));
+
+    public ItemIconPreviewRuntimeTests()
+    {
+        Directory.CreateDirectory(Path.Combine(_clipsRoot, "sprites"));
+        File.WriteAllText(Path.Combine(_clipsRoot, "sprites", "sprites.xml"), "<sprites />");
+        foreach (var type in new[] { 5, 23 })
+        {
+            var dir = Path.Combine(_clipsRoot, "items", type.ToString());
+            Directory.CreateDirectory(dir);
+            // Only path identity is read by this fixture; no rasterizer runs.
+            File.WriteAllBytes(Path.Combine(dir, "10.swf"), []);
+        }
+    }
+
+    public void Dispose() => Directory.Delete(_clipsRoot, recursive: true);
     [Fact]
     public void A_same_gfx_distinct_swf_distinct_preview_paths()
     {
-        var clips = ClipsRootPaths.TryDiscoverUnambiguous();
-        if (string.IsNullOrWhiteSpace(clips))
-            return;
+        var clips = _clipsRoot;
 
         var a = ItemIconPreviewKey.FromItem(10, 5, clips);
         var b = ItemIconPreviewKey.FromItem(10, 23, clips);
@@ -21,15 +37,12 @@ public class ItemIconPreviewRuntimeTests
     [Fact]
     public void B_same_swf_same_preview_path_for_different_items()
     {
-        var clips = ClipsRootPaths.TryDiscoverUnambiguous();
-        if (string.IsNullOrWhiteSpace(clips))
-            return;
+        var clips = _clipsRoot;
 
         var key5 = ItemIconPreviewKey.FromItem(10, 5, clips);
         var key8072 = ItemIconPreviewKey.FromItem(10, 23, clips);
         var (_, _, exists8072) = VisualClipPaths.ResolveItemIcon(clips, 10, 23);
-        if (!exists8072)
-            return;
+        Assert.True(exists8072);
 
         Assert.NotEqual(key5, key8072);
         Assert.Equal("items/23/10.swf", key8072.ResolvedSwfRelativePath, ignoreCase: true);
@@ -38,9 +51,7 @@ public class ItemIconPreviewRuntimeTests
     [Fact]
     public void C_item_8072_resolves_items_23_10_swf()
     {
-        var clips = ClipsRootPaths.TryDiscoverUnambiguous();
-        if (string.IsNullOrWhiteSpace(clips))
-            return;
+        var clips = _clipsRoot;
 
         var (rel, _, exists) = VisualClipPaths.ResolveItemIcon(clips, 10, 23);
         Assert.True(exists);
@@ -57,8 +68,8 @@ public class ItemIconPreviewRuntimeTests
 
         try
         {
-            var clips = ClipsRootPaths.TryDiscoverUnambiguous();
-            var svc = ItemIconPreviewService.Shared;
+            var clips = _clipsRoot;
+            var svc = new ItemIconPreviewService();
             svc.Configure(lib, clips);
             svc.RefreshCollisionIndex(Array.Empty<ItemCatalogEntry>());
 
@@ -68,7 +79,6 @@ public class ItemIconPreviewRuntimeTests
         }
         finally
         {
-            ResetService();
             try { Directory.Delete(lib, true); } catch { /* ignore */ }
         }
     }
@@ -83,8 +93,8 @@ public class ItemIconPreviewRuntimeTests
 
         try
         {
-            var clips = ClipsRootPaths.TryDiscoverUnambiguous();
-            var svc = ItemIconPreviewService.Shared;
+            var clips = _clipsRoot;
+            var svc = new ItemIconPreviewService();
             svc.Configure(lib, clips);
             svc.RefreshCollisionIndex(Array.Empty<ItemCatalogEntry>());
 
@@ -95,7 +105,6 @@ public class ItemIconPreviewRuntimeTests
         }
         finally
         {
-            ResetService();
             try { Directory.Delete(lib, true); } catch { /* ignore */ }
         }
     }
@@ -110,11 +119,9 @@ public class ItemIconPreviewRuntimeTests
 
         try
         {
-            var clips = ClipsRootPaths.TryDiscoverUnambiguous();
-            if (string.IsNullOrWhiteSpace(clips))
-                return;
+            var clips = _clipsRoot;
 
-            var svc = ItemIconPreviewService.Shared;
+            var svc = new ItemIconPreviewService();
             svc.Configure(lib, clips);
             svc.RefreshCollisionIndex(
             [
@@ -135,7 +142,6 @@ public class ItemIconPreviewRuntimeTests
         }
         finally
         {
-            ResetService();
             try { Directory.Delete(lib, true); } catch { /* ignore */ }
         }
     }
@@ -148,15 +154,14 @@ public class ItemIconPreviewRuntimeTests
 
         try
         {
-            var clips = ClipsRootPaths.TryDiscoverUnambiguous();
-            var svc = ItemIconPreviewService.Shared;
+            var clips = _clipsRoot;
+            var svc = new ItemIconPreviewService();
             svc.Configure(lib, clips);
             svc.RefreshCollisionIndex(Array.Empty<ItemCatalogEntry>());
             Assert.False(svc.HasPreview(10, 23));
         }
         finally
         {
-            ResetService();
             try { Directory.Delete(lib, true); } catch { /* ignore */ }
         }
     }
@@ -176,12 +181,6 @@ public class ItemIconPreviewRuntimeTests
         };
         Assert.Equal(8072, entry.ItemId);
         Assert.NotEqual(entry.ItemId, entry.GfxId);
-    }
-
-    private static void ResetService()
-    {
-        ItemIconPreviewService.Shared.Configure(null, null);
-        ItemIconPreviewService.Shared.InvalidateCache();
     }
 
     private static byte[] MinimalPng() =>

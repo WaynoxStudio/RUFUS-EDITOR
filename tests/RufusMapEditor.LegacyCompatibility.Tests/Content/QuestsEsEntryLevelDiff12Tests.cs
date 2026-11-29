@@ -105,7 +105,7 @@ public sealed class QuestsEsEntryLevelDiff12Tests
         var ws = WorkspaceFrom(BaseMission(questName: "Misioneros al poder"), snap.Version);
         ws.Missions.Missions[0].Nombre = "Titulo nuevo";
 
-        var batch = QuestsEsPublishBatchBuilder.Build(ws, snap);
+        var batch = QuestsEsPublishBatchBuilder.BuildWithRepairs(ws, snap);
         Assert.True(batch.IsValid, string.Join("\n", batch.Errors));
         var b = Assert.Single(batch.Bindings, x => x.Assignment is not null);
         Assert.True(b.Assignment!.WriteQuest);
@@ -140,7 +140,7 @@ public sealed class QuestsEsEntryLevelDiff12Tests
         var ws = WorkspaceFrom(BaseMission(), snap.Version);
         ws.Missions.Missions[0].Nombre = "Otro titulo";
 
-        var batch = QuestsEsPublishBatchBuilder.Build(ws, snap);
+        var batch = QuestsEsPublishBatchBuilder.BuildWithRepairs(ws, snap);
         var b = Assert.Single(batch.Bindings, x => x.Assignment is not null);
         Assert.Empty(b.Assignment!.Stages);
     }
@@ -153,7 +153,7 @@ public sealed class QuestsEsEntryLevelDiff12Tests
         var ws = WorkspaceFrom(BaseMission(), snap.Version);
         ws.Missions.Missions[0].Nombre = "Otro titulo";
 
-        var batch = QuestsEsPublishBatchBuilder.Build(ws, snap);
+        var batch = QuestsEsPublishBatchBuilder.BuildWithRepairs(ws, snap);
         var b = Assert.Single(batch.Bindings, x => x.Assignment is not null);
         Assert.Empty(b.Assignment!.Objectives);
     }
@@ -166,7 +166,7 @@ public sealed class QuestsEsEntryLevelDiff12Tests
         var ws = WorkspaceFrom(BaseMission(), snap.Version);
         ws.Missions.Missions[0].Stages[0].Nombre = "Etapa cambiada";
 
-        var batch = QuestsEsPublishBatchBuilder.Build(ws, snap);
+        var batch = QuestsEsPublishBatchBuilder.BuildWithRepairs(ws, snap);
         var b = Assert.Single(batch.Bindings, x => x.Assignment is not null);
         Assert.False(b.Assignment!.WriteQuest);
         Assert.Single(b.Assignment.Stages);
@@ -184,7 +184,7 @@ public sealed class QuestsEsEntryLevelDiff12Tests
         var ws = WorkspaceFrom(BaseMission(), snap.Version);
         ws.Missions.Missions[0].Stages[0].Objectives[0].Args = "99999";
 
-        var batch = QuestsEsPublishBatchBuilder.Build(ws, snap);
+        var batch = QuestsEsPublishBatchBuilder.BuildWithRepairs(ws, snap);
         var b = Assert.Single(batch.Bindings, x => x.Assignment is not null);
         Assert.False(b.Assignment!.WriteQuest);
         Assert.Empty(b.Assignment.Stages);
@@ -202,7 +202,7 @@ public sealed class QuestsEsEntryLevelDiff12Tests
         ws.Missions.Missions[0].Nombre = "Nuevo";
         ws.Missions.Missions[0].Stages[0].Nombre = "Etapa nueva";
 
-        var batch = QuestsEsPublishBatchBuilder.Build(ws, snap);
+        var batch = QuestsEsPublishBatchBuilder.BuildWithRepairs(ws, snap);
         var b = Assert.Single(batch.Bindings, x => x.Assignment is not null);
         Assert.True(b.Assignment!.WriteQuest);
         Assert.Single(b.Assignment.Stages);
@@ -223,7 +223,7 @@ public sealed class QuestsEsEntryLevelDiff12Tests
         Assert.True(QuestsEsPublishBatchBuilder.NeedsStringFormRepair(snap, 100005));
 
         var ws = WorkspaceFrom(BaseMission(), snap.Version);
-        var batch = QuestsEsPublishBatchBuilder.Build(ws, snap);
+        var batch = QuestsEsPublishBatchBuilder.BuildWithRepairs(ws, snap);
         var b = Assert.Single(batch.Bindings, x => x.Assignment is not null);
         Assert.True(b.Assignment!.WriteQuest);
         Assert.Empty(b.Assignment.Stages);
@@ -241,7 +241,7 @@ public sealed class QuestsEsEntryLevelDiff12Tests
         var snap = QuestsEsParser.Parse(seed);
 
         var ws = WorkspaceFrom(BaseMission(questName: "Final unico"), snap.Version);
-        var batch = QuestsEsPublishBatchBuilder.Build(ws, snap);
+        var batch = QuestsEsPublishBatchBuilder.BuildWithRepairs(ws, snap);
         var b = Assert.Single(batch.Bindings, x => x.Assignment is not null);
         Assert.True(b.Assignment!.WriteQuest);
         Assert.Equal("Final unico", b.Assignment.Quest.Name);
@@ -266,7 +266,7 @@ public sealed class QuestsEsEntryLevelDiff12Tests
         var snap = QuestsEsParser.Parse(seed);
         var ws = WorkspaceFrom(BaseMission(), snap.Version);
 
-        var batch = QuestsEsPublishBatchBuilder.Build(ws, snap);
+        var batch = QuestsEsPublishBatchBuilder.BuildWithRepairs(ws, snap);
         Assert.True(batch.IsValid, string.Join("\n", batch.Errors));
         Assert.Empty(batch.Additions);
         Assert.Equal(0, batch.NewMissionCount);
@@ -286,7 +286,7 @@ public sealed class QuestsEsEntryLevelDiff12Tests
         ws.Missions.Missions[0].Stages[0].Nombre = "B";
         ws.Missions.Missions[0].Stages[0].Objectives[0].Args = "1";
 
-        var batch = QuestsEsPublishBatchBuilder.Build(ws, snap);
+        var batch = QuestsEsPublishBatchBuilder.BuildWithRepairs(ws, snap);
         Assert.Equal(snap.Version + 1, batch.TargetVersion);
         Assert.Single(batch.Additions);
 
@@ -298,4 +298,25 @@ public sealed class QuestsEsEntryLevelDiff12Tests
         Assert.True(gen.Success, gen.Error);
         Assert.Equal(snap.Version + 1, gen.TargetVersion);
     }
+    [Fact]
+    public void Normal_publish_does_not_repair_already_published_client_entries()
+    {
+        var seed = SeedSwf(BaseMission());
+        var snapshot = QuestsEsParser.Parse(seed);
+        var workspace = WorkspaceFrom(BaseMission(), snapshot.Version);
+        workspace.Missions.Missions[0].Nombre = "Edited after publication";
+
+        var normal = QuestsEsPublishBatchBuilder.Build(workspace, snapshot);
+        Assert.True(normal.IsValid, string.Join("\n", normal.Errors));
+        Assert.Empty(normal.Additions);
+        Assert.Empty(normal.Bindings);
+
+        var maintenance = QuestsEsPublishBatchBuilder.BuildWithRepairs(workspace, snapshot);
+        var assignment = Assert.Single(maintenance.Additions);
+        Assert.True(assignment.WriteQuest);
+        Assert.Equal("Edited after publication", assignment.Quest.Name);
+        Assert.Empty(assignment.Stages);
+        Assert.Empty(assignment.Objectives);
+    }
+
 }

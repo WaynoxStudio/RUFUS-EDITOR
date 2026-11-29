@@ -17,7 +17,7 @@ public sealed class MasterLibraryTests
     }
 
     [Fact]
-    public void Master_library_matches_expected_counts()
+    public void Master_library_matches_published_20261129_snapshot()
     {
         var root = RufusTestPaths.ResolveMasterLibrary();
         if (root is null) return;
@@ -35,12 +35,13 @@ public sealed class MasterLibraryTests
                     || File.Exists(Path.Combine(d, $"{id}.rufmap"));
             });
 
-        Assert.Equal(48, backgrounds);
-        Assert.Equal(549, grounds);
-        Assert.Equal(5151, objects);
-        Assert.Equal(549, groundIds);
-        Assert.Equal(4952, objectIds);
-        Assert.Equal(30, maps);
+        // Published library db1499a includes the new HD assets and imported maps.
+        Assert.Equal(78, backgrounds);
+        Assert.Equal(569, grounds);
+        Assert.Equal(10907, objects);
+        Assert.Equal(568, groundIds);
+        Assert.Equal(10661, objectIds);
+        Assert.Equal(2017, maps);
     }
 
     [Fact]

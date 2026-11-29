@@ -9,19 +9,19 @@ namespace RufusMapEditor.LegacyCompatibility.Tests.Swf;
 
 public sealed class SwfExportTests
 {
-    private static string AstriaRoot
+    private static string RepositoryRoot
     {
         get
         {
-            var p = @"C:\Users\rubez\Desktop\RUFUS\Astria Map Editor 1";
-            if (!Directory.Exists(p))
-                throw new DirectoryNotFoundException("Astria install not found (read-only reference).");
-            return p;
+            for (var dir = new DirectoryInfo(AppContext.BaseDirectory); dir is not null; dir = dir.Parent)
+                if (File.Exists(Path.Combine(dir.FullName, "RufusMapEditor.slnx")))
+                    return dir.FullName;
+            throw new DirectoryNotFoundException("RufusMapEditor repository root not found.");
         }
     }
 
-    private static string FlasmExe => Path.Combine(AstriaRoot, "Flasm", "flasm.exe");
-    private static string BlankSwf => Path.Combine(AstriaRoot, "Flasm", "blank.swf");
+    private static string FlasmExe => Path.Combine(RepositoryRoot, "Library", "Flasm", "flasm.exe");
+    private static string BlankSwf => Path.Combine(RepositoryRoot, "Library", "Flasm", "blank.swf");
 
     private static string FixturesRoot
     {
@@ -46,18 +46,21 @@ public sealed class SwfExportTests
     private static MapDocument LoadMapWithSwfMeta(int mapId)
     {
         var sql = Path.Combine(FixturesRoot, $"{mapId}.sql");
-        if (!File.Exists(sql))
-            sql = Path.Combine(AstriaRoot, "Maps", mapId.ToString(), $"{mapId}.sql");
         var map = AstriaSqlMapParser.ParseFile(sql);
         map.Cells = MapDataCodec.DecodeMap(map.MapData);
 
-        var folder = Path.Combine(AstriaRoot, "Maps", mapId.ToString());
-        var swf = FlasmSwfMetadataReader.ResolvePreferredSwf(folder, mapId);
-        if (swf is not null && File.Exists(FlasmExe))
-        {
-            var meta = FlasmSwfMetadataReader.Read(swf, FlasmExe, includeMapData: false);
-            FlasmSwfMetadataReader.ApplyToDocument(map, meta);
-        }
+        // SQL omits SWF-only metadata. These are explicit export test inputs,
+        // not claims about an unavailable external Astria installation.
+        // Exercise both boolean values and non-default numeric fields over all 30 maps.
+        map.BackgroundId = mapId is >= 30001 and <= 30004 ? 340 : 284;
+        map.BackgroundDefined = true;
+        map.AmbianceId = 4;
+        map.AmbianceDefined = true;
+        map.MusicId = 15;
+        map.MusicDefined = true;
+        map.Capabilities = 102;
+        map.CapabilitiesDefined = true;
+        map.Outdoor = mapId % 2 != 0;
 
         return map;
     }
@@ -93,29 +96,33 @@ public sealed class SwfExportTests
         Assert.Equal(map.Outdoor, result.ReadBack.Outdoor);
         Assert.Equal(map.Capabilities, result.ReadBack.Capabilities);
 
-        // Semantic compare vs Astria SWF (not byte-identical)
-        var astriaSwf = FlasmSwfMetadataReader.ResolvePreferredSwf(Path.Combine(AstriaRoot, "Maps", "10420"), 10420)!;
-        var astria = FlasmSwfMetadataReader.Read(astriaSwf, FlasmExe, includeMapData: true);
-        var report = new StringBuilder();
-        report.AppendLine("| Campo | Astria | RUFUS | Igual |");
-        report.AppendLine("|---|---|---|---|");
-        void Row(string name, string a, string r)
-        {
-            report.AppendLine($"| {name} | {a} | {r} | {(a == r ? "SÍ" : "NO")} |");
-        }
-        Row("id", astria.Id.ToString(), result.ReadBack.Id.ToString());
-        Row("width", astria.Width.ToString(), result.ReadBack.Width.ToString());
-        Row("height", astria.Height.ToString(), result.ReadBack.Height.ToString());
-        Row("backgroundNum", astria.BackgroundNum.ToString(), result.ReadBack.BackgroundNum.ToString());
-        Row("ambianceId", astria.AmbianceId.ToString(), result.ReadBack.AmbianceId.ToString());
-        Row("musicId", astria.MusicId.ToString(), result.ReadBack.MusicId.ToString());
-        Row("bOutdoor", astria.Outdoor.ToString(), result.ReadBack.Outdoor.ToString());
-        Row("capabilities", astria.Capabilities.ToString(), result.ReadBack.Capabilities.ToString());
-        Row("mapData", $"len={astria.MapData.Length}", $"len={result.ReadBackMapData!.Length}");
-        report.AppendLine();
-        report.AppendLine($"MapData contenido idéntico Astria↔RUFUS: {astria.MapData == result.ReadBackMapData}");
-        report.AppendLine($"RUFUS bytes: {result.OutputBytes}; Astria bytes: {new FileInfo(astriaSwf).Length}");
-        File.WriteAllText(Path.Combine(ArtifactsRoot, "10420_astria_vs_rufus.md"), report.ToString());
+        // Assemble a hand-written reference, independently of FlasmScriptBuilder.
+        var referenceDir = Path.Combine(ArtifactsRoot, "reference");
+        Directory.CreateDirectory(referenceDir);
+        File.Copy(BlankSwf, Path.Combine(referenceDir, "blank.swf"), overwrite: true);
+        var sqlMapData = AstriaSqlMapParser.ParseFile(Path.Combine(FixturesRoot, "10420.sql")).MapData;
+        var referenceScript = File.ReadAllText(Path.Combine(FixturesRoot, "..", "swf", "10420_reference.flm"))
+            .Replace("{{MAP_DATA}}", sqlMapData, StringComparison.Ordinal);
+        File.WriteAllText(Path.Combine(referenceDir, "reference.flm"), referenceScript);
+        var assembly = FlasmProcessRunner.Run(FlasmExe, new[] { "-a", "reference.flm" }, referenceDir);
+        Assert.False(assembly.TimedOut);
+        Assert.True(assembly.ExitCode == 0, assembly.StdErr);
+        var reference = FlasmSwfMetadataReader.Read(Path.Combine(referenceDir, "blank.swf"), FlasmExe, includeMapData: true);
+        Assert.Empty(SwfMapExporter.Compare(map, reference));
+        Assert.Equal(reference.MapData, result.ReadBackMapData);
+
+        // Independent expected values: do not create a reference SWF with the exporter
+        // under test or depend on ignored artifacts from a previous run.
+        Assert.Equal(10420, result.ReadBack.Id);
+        Assert.Equal(15, result.ReadBack.Width);
+        Assert.Equal(17, result.ReadBack.Height);
+        Assert.Equal(284, result.ReadBack.BackgroundNum);
+        Assert.Equal(4, result.ReadBack.AmbianceId);
+        Assert.Equal(15, result.ReadBack.MusicId);
+        Assert.False(result.ReadBack.Outdoor);
+        Assert.Equal(102, result.ReadBack.Capabilities);
+        Assert.Equal(AstriaSqlMapParser.ParseFile(Path.Combine(FixturesRoot, "10420.sql")).MapData,
+            result.ReadBackMapData);
     }
 
     [Fact]
@@ -123,7 +130,7 @@ public sealed class SwfExportTests
     {
         var map = LoadMapWithSwfMeta(10420);
         var cellId = 50;
-        var before = CellSnapshotLike(map.Cells[cellId]);
+        var originalMapData = map.MapData;
         MapCellEditor.SetLayerGfx(map.Cells[cellId], MapCellEditor.Layer.Ground, 750, flip: true, rotation: 1);
         MapCellEditor.SetLayerGfx(map.Cells[cellId], MapCellEditor.Layer.Object1, 1101, flip: false, rotation: 2);
         map.Cells[cellId].LineOfSight = !map.Cells[cellId].LineOfSight;
@@ -149,18 +156,21 @@ public sealed class SwfExportTests
         Assert.Equal(2, decoded[cellId].Object1Rotation);
         Assert.Equal(map.Cells[cellId].LineOfSight, decoded[cellId].LineOfSight);
 
-        // Unmodified neighbour still matches original snapshot fields we didn't touch on cell 51
-        var other = 51;
-        Assert.Equal(before.GroundLevel, decoded[other].GroundLevel); // weak check — better: reload original
-        var original = LoadMapWithSwfMeta(10420);
-        for (var i = 0; i < original.Cells.Count; i++)
+        var original = MapDataCodec.DecodeMap(originalMapData);
+        // Every untouched cell must retain all ten encoded characters, including flags.
+        for (var i = 0; i < original.Length; i++)
         {
             if (i == cellId) continue;
-            Assert.Equal(original.Cells[i].GroundGfxId, decoded[i].GroundGfxId);
-            Assert.Equal(original.Cells[i].Object1GfxId, decoded[i].Object1GfxId);
-            Assert.Equal(original.Cells[i].Object2GfxId, decoded[i].Object2GfxId);
-            Assert.Equal(original.Cells[i].LineOfSight, decoded[i].LineOfSight);
-            Assert.Equal(original.Cells[i].Movement, decoded[i].Movement);
+            Assert.Equal(originalMapData.Substring(i * 10, 10), result.ReadBackMapData!.Substring(i * 10, 10));
+        }
+        for (var i = 0; i < original.Length; i++)
+        {
+            if (i == cellId) continue;
+            Assert.Equal(original[i].GroundGfxId, decoded[i].GroundGfxId);
+            Assert.Equal(original[i].Object1GfxId, decoded[i].Object1GfxId);
+            Assert.Equal(original[i].Object2GfxId, decoded[i].Object2GfxId);
+            Assert.Equal(original[i].LineOfSight, decoded[i].LineOfSight);
+            Assert.Equal(original[i].Movement, decoded[i].Movement);
         }
     }
 
@@ -209,11 +219,7 @@ public sealed class SwfExportTests
             try
             {
                 var map = LoadMapWithSwfMeta(int.Parse(id));
-                if (map.Outdoor is null)
-                {
-                    sb.AppendLine($"| {id} | SKIP | — | — | Outdoor ausente | — | METADATA_GAP |");
-                    continue;
-                }
+                Assert.NotNull(map.Outdoor);
 
                 var dest = Path.Combine(ArtifactsRoot, "batch", $"{id}_rufus.swf");
                 Directory.CreateDirectory(Path.GetDirectoryName(dest)!);
@@ -234,7 +240,7 @@ public sealed class SwfExportTests
                 var mdOk = result.ReadBackMapData == map.MapData ? "OK" : "DIFF";
                 var metaOk = SwfMapExporter.Compare(map, result.ReadBack!).Count == 0 ? "OK" : "DIFF";
                 var flasm = result.FlasmAssemble?.ExitCode == 0 ? "OK" : $"exit {result.FlasmAssemble?.ExitCode}";
-                var state = mdOk == "OK" && metaOk == "OK" ? "PASS" : "FAIL";
+                var state = mdOk == "OK" && metaOk == "OK" && flasm == "OK" ? "PASS" : "FAIL";
                 if (state == "PASS") ok++;
                 sb.AppendLine($"| {id} | OK | OK | {mdOk} | {metaOk} | {flasm} | {state} |");
             }
@@ -288,20 +294,23 @@ public sealed class SwfExportTests
     public void Export_works_with_spaces_in_paths()
     {
         var map = LoadMapWithSwfMeta(10420);
-        // Astria path already has spaces; also destination with spaces
+        // The template and destination have spaces even when the checkout path does not.
         var destDir = Path.Combine(ArtifactsRoot, "path with spaces");
         Directory.CreateDirectory(destDir);
+        var template = Path.Combine(destDir, "blank template.swf");
+        File.Copy(BlankSwf, template, overwrite: true);
         var dest = Path.Combine(destDir, "10420 rufus.swf");
         var result = SwfMapExporter.Export(new SwfExportRequest
         {
             Document = map,
             DestinationSwfPath = dest,
             FlasmExePath = FlasmExe,
-            BlankSwfTemplatePath = BlankSwf,
+            BlankSwfTemplatePath = template,
         });
         Assert.True(result.Success, result.ErrorMessage);
         Assert.True(File.Exists(dest));
-        Assert.Contains(" ", FlasmExe);
+        Assert.Equal(map.MapData, result.ReadBackMapData);
+        Assert.Empty(SwfMapExporter.Compare(map, result.ReadBack!));
     }
 
     [Fact]
@@ -321,8 +330,6 @@ public sealed class SwfExportTests
         Assert.True(result.Success, result.ErrorMessage);
         Assert.Equal(340, result.ReadBack!.BackgroundNum);
     }
-
-    private static (int GroundLevel, int GroundGfxId) CellSnapshotLike(CellData c) => (c.GroundLevel, c.GroundGfxId);
 
     private static string Escape(string? s) =>
         (s ?? "").Replace("|", "/", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal);
