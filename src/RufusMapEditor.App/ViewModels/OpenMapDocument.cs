@@ -1,4 +1,4 @@
-using System.Windows.Media;
+﻿using System.Windows.Media;
 using RufusMapEditor.App.Services;
 using RufusMapEditor.Domain.Maps;
 using RufusMapEditor.LegacyCompatibility.Swf;
@@ -28,6 +28,7 @@ public sealed class OpenMapDocument : ViewModelBase
         DocumentId = session.DocumentId;
     }
 
+    public RufusMapEditor.LegacyCompatibility.Scene20.Scene20Session? Scene20 { get; set; }
     public string DocumentId { get; }
     public MapDocument Map { get; }
     public MapEditSession Session { get; }

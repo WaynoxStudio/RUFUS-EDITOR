@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-29T12:56:10.452Z",
+  "target": "C:/Users/alex_/Desktop/RUFUS/NUEVO LAUNCHER",
+  "source": "C:/Users/alex_/Desktop/RUFUS/RUFUS-ALEX/client",
+  "gameRef": "0af45635c06b0e036abf7e943665a0b8da94cbec",
+  "installed": 12302,
+  "compared": 140506,
+  "alreadyMatching": 128204,
+  "backup": "C:/Users/alex_/Desktop/RUFUS/back ups RUFUS/cliente-habitual-integrado-20261129",
+  "verification": {
+    "date": "2026-11-29T12:53:32.527Z",
+    "verifiedInstalled": 12302,
+    "alreadyEqualAtAudit": 128204,
+    "totalPublicFilesCompared": 140506,
+    "errors": [],
+    "core": "d2b3898da3b4036ec23e0d616b64fcc2023bbdaf655ffeb5e5be8ba8e53ae7fa",
+    "loader": "9568441b7b877431a826499ef384f4b2c5626263b74d9e16c9c859d64505f219",
+    "edgeModule": true,
+    "vipModule": true,
+    "vipGraphics": 15,
+    "sameGameProcess": true,
+    "processId": 13212,
+    "sessionRestarted": false,
+    "serverRestarted": false,
+    "remoteWritten": false,
+    "activeGameUsingNewCode": false,
+    "inGameTestPending": true
+  },
+  "fullDeliveryAudit": {
+    "missingCompatibleFiles": 0,
+    "vendorOnlyLineEndings": 11,
+    "exeAndMusicMatchRuben": {
+      "musicMatchesRubenLFS": true,
+      "gameExeMatchesRubenLFS": true,
+      "preservedOwnUnchangedInNewDelivery": [
+        "resources/app/retroclient/clips/sprites/111.swf",
+        "resources/app/retroclient/clips/sprites/61.swf",
+        "resources/app/retroclient/clips/sprites/accessories/a10.swf",
+        "resources/app/retroclient/clips/sprites/chevauchor/81.swf"
+      ]
+    },
+    "protectedVariantSprites": [
+      3060,
+      3061,
+      3062,
+      3063,
+      3065,
+      3066
+    ],
+    "editorVariantsStillHeld": [
+      7411,
+      30011
+    ]
+  },
+  "launchPathVerified": true,
+  "launcherAsarChanged": false,
+  "accountOrPreferencesCopied": false,
+  "serverChanged": false,
+  "gameClosed": false,
+  "gameReloaded": false,
+  "pushed": false,
+  "activation": "Installed on disk in habitual client; user restart of game pending; existing session retained"
+}

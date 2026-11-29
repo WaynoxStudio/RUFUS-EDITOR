@@ -701,7 +701,7 @@ public sealed class WorldViewModel : ViewModelBase
     }
 
     /// <summary>Coloca un mapa de Library en el mundo (p. ej. drag desde la lista MAPAS).</summary>
-    public bool PlaceLibraryMapAt(int mapId, int? worldX = null, int? worldY = null)
+    public bool PlaceLibraryMapAt(int mapId, int? worldX = null, int? worldY = null, bool replaceOccupied = false, bool preserveView = false)
     {
         if (_world is null || !_library.IsLoaded || mapId <= 0)
             return false;
@@ -732,7 +732,12 @@ public sealed class WorldViewModel : ViewModelBase
             return false;
         }
 
-        return PlaceLoadedMapDocument(doc, worldX, worldY);
+        if(replaceOccupied && worldX is int x && worldY is int y)
+        {
+            var occupant=_editor.FindPlacementAt(_world,x,y);
+            if(occupant is not null)_editor.RemoveFromWorld(_world,occupant.DocumentKey,moveToTray:true);
+        }
+        return PlaceLoadedMapDocument(doc, worldX, worldY, fitView:!preserveView);
     }
 
     /// <summary>
@@ -834,8 +839,7 @@ public sealed class WorldViewModel : ViewModelBase
             doc.WorldY = bdY;
             doc.WorldCoordinatesSet = true;
 
-            // Seed memory thumbs from Library PNG before first redraw.
-            _mapPreviews.TryLoadFromDisk(_library, mapId);
+            // World thumbnails load on demand, bounded and only for visible maps.
 
             var key = _editor.AddDocument(_world, doc, WorldMapOrigin.Library, WorldMapPublicationState.FromLibrary);
             if (_editor.PlaceAt(_world, key, placeX, placeY) != WorldMoveResult.Ok)
@@ -858,7 +862,7 @@ public sealed class WorldViewModel : ViewModelBase
         return placed;
     }
 
-    private bool PlaceLoadedMapDocument(MapDocument doc, int? worldX, int? worldY)
+    private bool PlaceLoadedMapDocument(MapDocument doc, int? worldX, int? worldY, bool fitView = true)
     {
         if (_world is null) return false;
         var key = _editor.AddDocument(_world, doc, WorldMapOrigin.Library, WorldMapPublicationState.FromLibrary);
@@ -870,7 +874,7 @@ public sealed class WorldViewModel : ViewModelBase
         SyncTray();
         SelectKey(key);
         RequestRedraw?.Invoke();
-        RequestFitAll?.Invoke();
+        if(fitView) RequestFitAll?.Invoke();
         StatusText = $"Mapa {doc.Id} colocado en ({pos.X},{pos.Y})";
         return true;
     }
@@ -1485,11 +1489,13 @@ public sealed class WorldViewModel : ViewModelBase
         RequestRedraw?.Invoke();
     }
 
-    public ImageSource? GetThumbnail(string documentKey, MapRenderOptions? renderOptions = null)
+    public ImageSource? GetThumbnail(string documentKey, MapRenderOptions? renderOptions = null, int previewWidth = 640)
     {
         if (_world?.Documents.TryGetValue(documentKey, out var entry) != true)
             return null;
-        return _thumbs.GetOrRender(_library, entry.Document, renderOptions);
+        var live = _editorHost?.OpenDocuments.FirstOrDefault(d => ReferenceEquals(d.Map, entry.Document) && d.Scene20 is not null);
+        if (live?.MapImage is { } editedScene) return editedScene;
+        return _thumbs.GetOrRender(_library, entry.Document, renderOptions, previewWidth);
     }
 
     public void EnterMultiMapEdit()
@@ -1681,9 +1687,8 @@ public sealed class WorldViewModel : ViewModelBase
         MapDocument map,
         bool mosaicMode)
     {
-        if (_world?.HasGrid == true && !IsScratchCombined)
-            return WorldGeometry.GetSlotRect(placement.WorldX, placement.WorldY, mosaicMode);
-        return WorldGeometry.GetMapRect(placement.WorldX, placement.WorldY, map, mosaicMode);
+        return WorldGeometry.GetDisplayRect(placement.WorldX, placement.WorldY, map,
+            mosaicMode, _world?.HasGrid == true && !IsScratchCombined, IsMultiMapEditMode);
     }
 
     private void NotifyHostSelectionChangedDeferred()
@@ -1709,7 +1714,7 @@ public sealed class WorldViewModel : ViewModelBase
         var mosaic = _mosaicMode || IsMultiMapEditMode;
 
         // Mundos con cuadrícula: la casilla fija la geometría (igual que vacías / selección).
-        if (_world.HasGrid && !IsScratchCombined)
+        if (_world.HasGrid && !IsScratchCombined && !IsMultiMapEditMode)
         {
             var slot = WorldGeometry.HitTestGridSlot(worldX, worldY, _world, mosaic);
             return slot is null

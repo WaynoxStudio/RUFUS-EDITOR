@@ -21,7 +21,7 @@
     "ambianceId": 0,
     "capabilities": 0,
     "outdoor": true,
-    "backgroundDefined": true,
+    "backgroundDefined": false,
     "musicDefined": false,
     "ambianceDefined": false,
     "capabilitiesDefined": false,

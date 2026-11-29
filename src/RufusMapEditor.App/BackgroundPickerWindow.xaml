@@ -8,24 +8,18 @@
         Background="{DynamicResource WindowBackground}"
         Foreground="{DynamicResource TextPrimary}">
   <DockPanel Margin="12">
-    <Border DockPanel.Dock="Top" Background="{DynamicResource DialogHeaderBackground}" CornerRadius="6"
-            BorderBrush="{DynamicResource Border}" BorderThickness="1" Padding="12,10" Margin="0,0,0,10">
-      <StackPanel Orientation="Horizontal">
-        <Border Width="3" Height="16" CornerRadius="1.5" Background="{DynamicResource BrandAccent}" Margin="0,0,10,0"/>
-        <TextBlock Text="Seleccionar fondo" FontWeight="SemiBold" VerticalAlignment="Center"/>
+    <DockPanel DockPanel.Dock="Bottom" Margin="0,10,0,0" LastChildFill="False">
+      <StackPanel DockPanel.Dock="Left" Orientation="Horizontal" VerticalAlignment="Center">
+        <TextBlock Text="Buscar ID" VerticalAlignment="Center" Margin="0,0,8,0"/>
+        <TextBox x:Name="SearchBox" Width="100" VerticalAlignment="Center" TextChanged="SearchBox_TextChanged"/>
+        <TextBlock x:Name="CountText" VerticalAlignment="Center" Margin="12,0,0,0"
+                   Foreground="{DynamicResource TextSecondary}"/>
       </StackPanel>
-    </Border>
-    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,8">
-      <TextBlock Text="Buscar ID" VerticalAlignment="Center" Margin="0,0,8,0"/>
-      <TextBox x:Name="SearchBox" Width="100" TextChanged="SearchBox_TextChanged"/>
-      <TextBlock x:Name="CountText" VerticalAlignment="Center" Margin="12,0,0,0"
-                 Foreground="{DynamicResource TextSecondary}"/>
-    </StackPanel>
-    <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
-      <Button Content="Sin fondo (0)" Click="Clear_Click" Margin="0,0,8,0" ToolTip="BackgroundId = 0"/>
-      <Button Content="Cancelar" IsCancel="True" Margin="0,0,8,0"/>
-      <Button Content="Aplicar" Style="{StaticResource PrimaryButton}" IsDefault="True" Click="Apply_Click"/>
-    </StackPanel>
+      <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" HorizontalAlignment="Right">
+        <Button Content="Cancelar" IsCancel="True" Margin="0,0,8,0"/>
+        <Button Content="Aplicar" Style="{StaticResource PrimaryButton}" IsDefault="True" Click="Apply_Click"/>
+      </StackPanel>
+    </DockPanel>
     <ListBox x:Name="BackgroundList" MouseDoubleClick="BackgroundList_MouseDoubleClick"
              ScrollViewer.HorizontalScrollBarVisibility="Disabled"
              Background="{DynamicResource SurfaceBackground}" BorderBrush="{DynamicResource Border}" BorderThickness="1">

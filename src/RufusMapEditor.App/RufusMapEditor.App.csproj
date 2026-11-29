@@ -1,33 +1,50 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
-
-  <PropertyGroup>
-    <!-- UI module hosted by RufusAdmin — no standalone exe. -->
-    <OutputType>Library</OutputType>
-    <UseAppHost>false</UseAppHost>
-    <TargetFramework>net10.0-windows</TargetFramework>
-    <Nullable>enable</Nullable>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <UseWPF>true</UseWPF>
-    <EnableDefaultApplicationDefinition>false</EnableDefaultApplicationDefinition>
-    <AssemblyName>RufusMapEditor</AssemblyName>
-    <RootNamespace>RufusMapEditor.App</RootNamespace>
-    <ApplicationTitle>RUFUS Map Editor</ApplicationTitle>
-    <Product>RUFUS Map Editor</Product>
-    <ApplicationIcon>Assets\RME.ico</ApplicationIcon>
-    <NoWarn>$(NoWarn);CA1416</NoWarn>
-    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
-  </PropertyGroup>
-
-  <ItemGroup>
-    <ProjectReference Include="..\RufusMapEditor.Domain\RufusMapEditor.Domain.csproj" />
-    <ProjectReference Include="..\RufusMapEditor.LegacyCompatibility\RufusMapEditor.LegacyCompatibility.csproj" />
-    <ProjectReference Include="..\RufusMapEditor.Rendering\RufusMapEditor.Rendering.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Resource Include="Assets\RME.ico" />
-    <Resource Include="Assets\RME.png" />
-  </ItemGroup>
-
-</Project>
-
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- UI module hosted by RufusAdmin — no standalone exe. -->
+    <OutputType>Library</OutputType>
+    <UseAppHost>false</UseAppHost>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <EnableDefaultApplicationDefinition>false</EnableDefaultApplicationDefinition>
+    <AssemblyName>RufusMapEditor</AssemblyName>
+    <RootNamespace>RufusMapEditor.App</RootNamespace>
+    <ApplicationTitle>RUFUS Map Editor</ApplicationTitle>
+    <Product>RUFUS Map Editor</Product>
+    <ApplicationIcon>Assets\RME.ico</ApplicationIcon>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\RufusMapEditor.Domain\RufusMapEditor.Domain.csproj" />
+    <ProjectReference Include="..\RufusMapEditor.LegacyCompatibility\RufusMapEditor.LegacyCompatibility.csproj" />
+    <ProjectReference Include="..\RufusMapEditor.Rendering\RufusMapEditor.Rendering.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\RME.ico" />
+    <Resource Include="Assets\RME.png" />
+    <Content Include="..\..\tools\MapClientPublish\publish_trigger_map.py" Link="tools\MapClientPublish\publish_trigger_map.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\publish_native_resources.py" Link="tools\MapClientPublish\publish_native_resources.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\publish_editor_scene.py" Link="tools\MapClientPublish\publish_editor_scene.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\install_compact_scene.py" Link="tools\MapClientPublish\install_compact_scene.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\publish_import20.py" Link="tools\MapClientPublish\publish_import20.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\catalog_import20.py" Link="tools\MapClientPublish\catalog_import20.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\compile_scene20.py" Link="tools\MapClientPublish\compile_scene20.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\compile_scene20_stream.py" Link="tools\MapClientPublish\compile_scene20_stream.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\scene20_placement.py" Link="tools\MapClientPublish\scene20_placement.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\scene20_placement.bin" Link="tools\MapClientPublish\scene20_placement.bin" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\scene20_placement.as" Link="tools\MapClientPublish\scene20_placement.as" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\scene20_affine.py" Link="tools\MapClientPublish\scene20_affine.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\scene20_animation.py" Link="tools\MapClientPublish\scene20_animation.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\scene20_driver.bin" Link="tools\MapClientPublish\scene20_driver.bin" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\scene20_driver.json" Link="tools\MapClientPublish\scene20_driver.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\install_scene20_pilot.py" Link="tools\MapClientPublish\install_scene20_pilot.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="..\..\tools\MapClientPublish\Scene20BankLoader.as" Link="tools\MapClientPublish\Scene20BankLoader.as" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
+

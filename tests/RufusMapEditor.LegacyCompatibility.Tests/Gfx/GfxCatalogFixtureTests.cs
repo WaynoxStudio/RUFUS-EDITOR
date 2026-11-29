@@ -33,6 +33,37 @@ public sealed class GfxCatalogFixtureTests : IDisposable
     }
 
     [Fact]
+    public void Imported_placements_share_image_but_keep_distinct_anchors_and_one_palette_asset()
+    {
+        CreateImage("Images/objects/Dofus20/900.png");
+        WriteAnchors("XML/grounds.xml");
+        WriteAnchors("XML/objects.xml", (900, 0, 0), (901, 5, -6), (902, -8, 12));
+        Directory.CreateDirectory(Path.Combine(_root, "Dofus20"));
+        File.WriteAllText(Path.Combine(_root, "Dofus20/catalog.json"), """
+        {"version":1,"assets":{"fixture":{"preview":"Images/objects/Dofus20/900.png"}},
+         "aliases":{"901":{"asset":"fixture"},"902":{"asset":"fixture"}}}
+        """);
+        var catalog = AstriaGfxCatalogBuilder.Build(_root).Catalog;
+        Assert.True(catalog.TryGetObject(901, out var first));
+        Assert.True(catalog.TryGetObject(902, out var second));
+        Assert.Equal(first!.FilePath, second!.FilePath);
+        Assert.Equal(new GfxAnchor(5,-6), first.Anchor);
+        Assert.Equal(new GfxAnchor(-8,12), second.Anchor);
+        Assert.Single(catalog.Enumerate(GfxCategory.Object).Where(r=>!Imported20Catalog.IsInternal(r)));
+    }
+
+    [Fact]
+    public void Imported_missing_asset_fails_instead_of_silently_losing_map_objects()
+    {
+        Directory.CreateDirectory(Path.Combine(_root, "Dofus20"));
+        File.WriteAllText(Path.Combine(_root, "Dofus20/catalog.json"), """
+        {"version":1,"assets":{"fixture":{"preview":"Images/objects/Dofus20/missing.png"}},
+         "aliases":{"901":{"asset":"fixture"}}}
+        """);
+        Assert.Throws<InvalidDataException>(()=>AstriaGfxCatalogBuilder.Build(_root));
+    }
+
+    [Fact]
     public void Builder_discovers_backgrounds_grounds_and_objects()
     {
         CreateImage("Images/backgrounds/10.png");

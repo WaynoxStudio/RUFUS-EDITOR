@@ -3,6 +3,7 @@ namespace RufusMapEditor.Admin.Navigation;
 public enum AdminSection
 {
     Maps,
+    Objects,
     Content,
     Missions,
     Settings,
