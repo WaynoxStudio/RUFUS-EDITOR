@@ -81,6 +81,7 @@
                   <RadioButton Content="Mapas" Style="{StaticResource NavButton}"
                                IsChecked="True" Checked="Nav_Checked" Tag="Maps"/>
 
+                  <RadioButton Content="Objects" Style="{StaticResource NavButton}" Checked="Nav_Checked" Tag="Objects"/>
                   <TextBlock Text="CONTENIDO" Style="{StaticResource NavGroupLabel}"/>
                   <RadioButton Content="NPC y diálogos" Style="{StaticResource NavButton}"
                                Checked="Nav_Checked" Tag="Content"/>

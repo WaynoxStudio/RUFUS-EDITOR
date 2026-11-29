@@ -1,4 +1,4 @@
-<UserControl x:Class="RufusMapEditor.App.MapsEditorView"
+﻿<UserControl x:Class="RufusMapEditor.App.MapsEditorView"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:controls="clr-namespace:RufusMapEditor.App.Controls"
@@ -32,6 +32,7 @@
         <MenuItem Header="Abrir proyecto..." Command="{Binding OpenProjectCommand}" InputGestureText="Ctrl+O"/>
         <MenuItem Header="Abrir mapa de biblioteca..." Command="{Binding OpenMapDialogCommand}" InputGestureText="Ctrl+Shift+O"/>
         <MenuItem Header="Seleccionar biblioteca..." Command="{Binding SelectLibraryCommand}"/>
+        <MenuItem Header="Abrir mapa importado…" Click="OpenScene20_Click" ToolTip="Editar con las herramientas normales de Mapa: seleccionar, mover, borrar y pintar GFX."/>
         <MenuItem Header="Recientes" ItemsSource="{Binding RecentProjects}">
           <MenuItem.ItemContainerStyle>
             <Style TargetType="MenuItem">
@@ -778,6 +779,7 @@
                             Background="{DynamicResource Border}"/>
                     <StackPanel Orientation="Horizontal"
                                 Visibility="{Binding ShowMapCombineEntryActions, Converter={StaticResource BoolToVis}}">
+                      <Button Content="Conectar triggers" Command="{Binding ConnectMapTriggersCommand}" Margin="4,0" ToolTip="Conectar soles 1029, 1030 y 4829 desde modo MAPA" />
                       <Button Content="Combinar mapas…" Command="{Binding CombineOpenMapsCommand}"
                               Padding="8,4" Margin="0,0,6,0"
                               Style="{StaticResource PrimaryButton}"
@@ -916,14 +918,14 @@
                         <TextBox Text="{Binding LoadMapFromDatabaseIdText, UpdateSourceTrigger=PropertyChanged}"
                                  Width="88" Padding="6,5" Margin="0,0,6,0" VerticalAlignment="Center"
                                  Background="{DynamicResource InputBackground}" BorderBrush="{DynamicResource InputBorder}"
-                                 ToolTip="Map ID en estaticos.mapas. Solo descarga ese mapa."/>
+                                 ToolTip="Map ID de destino: Cargar BD lo abre; Guardar en BD actualiza o crea ese ID."/>
                         <Button Content="Cargar BD" Padding="10,5" Margin="0,0,6,0" VerticalAlignment="Center"
                                 Command="{Binding LoadMapFromDatabaseCommand}"
                                 ToolTip="Lee mapData de estaticos.mapas, crea Library\Maps\{id}\ y abre el mapa."/>
-                        <Button Content="Actualizar Map ID" Padding="10,5" Margin="0,0,8,0" VerticalAlignment="Center"
+                        <Button Content="Guardar en BD" Padding="10,5" Margin="0,0,8,0" VerticalAlignment="Center"
                                 Command="{Binding QuickUpdateMapIdToDatabaseCommand}"
                                 Style="{StaticResource PrimaryButton}"
-                                ToolTip="UPDATE rápido en estaticos.mapas: mapData + bgID + X/Y + fecha(+1). Solo mapas existentes. No toca ancho/alto ni posPelea."/>
+                                ToolTip="Usa el ID escrito: actualiza el mapa existente o propone crearlo si no existe. Incluye dimensiones y confirmación antes de escribir."/>
                         <Rectangle Width="1" Margin="0,2,8,2"
                                    Fill="{DynamicResource Divider}"/>
                         <Button Padding="10,5" MinWidth="64" VerticalAlignment="Center"

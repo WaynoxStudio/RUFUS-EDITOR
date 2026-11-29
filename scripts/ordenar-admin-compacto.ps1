@@ -1,0 +1,1 @@
+throw 'Este instalador historico se ha retirado durante la limpieza autorizada del 08/11/2026. El editor actual se conserva. Para compilar una version nueva, usa scripts/build-admin-compacto.ps1 y valida el resultado antes de instalar. El instalador antiguo esta archivado en RUFUS - Trabajo unificado/Documentacion/Herramientas historicas.'

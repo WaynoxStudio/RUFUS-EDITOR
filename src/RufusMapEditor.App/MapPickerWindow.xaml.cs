@@ -1,4 +1,4 @@
-using System.Collections.ObjectModel;
+﻿using System.Collections.ObjectModel;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
@@ -205,6 +205,19 @@ public partial class MapPickerWindow : Window
         SelectedMapId = null;
         SavePersistState();
         DialogResult = true;
+    }
+
+    private void MapGrid_PreviewMouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+    {
+        var item = FindMapItemFromSource(e.OriginalSource as DependencyObject);
+        if (item is null) return;
+        MapGrid.SelectedItem = item;
+    }
+
+    private void MapGrid_SelectionChanged(object sender, SelectionChangedEventArgs e)
+    {
+        if (MapGrid.SelectedItem is MapPickerItemVm item)
+            ValidateButton.Content = $"Abrir mapa {item.MapId}";
     }
 
     private void Ok_Click(object sender, RoutedEventArgs e)

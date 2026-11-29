@@ -445,6 +445,12 @@ public partial class MainWindow : Window
         {
             AdminSection.Settings => new SettingsView(_workspace, this),
             AdminSection.Maps => CreateMapsEditor(),
+            AdminSection.Objects => new ObjectPlacementView(() =>
+            {
+                var maps = (MapsEditorView)GetOrCreateView(AdminSection.Maps);
+                maps.ViewModel.EnsureLibraryLoaded();
+                return maps.ViewModel.EffectiveLibraryPath;
+            }, () => _mapsEditor?.ViewModel.ReloadObjectPlacementsAsync() ?? Task.CompletedTask),
             AdminSection.Content => CreateContentWorkspace(),
             // Missions live inside ContentWorkspaceView (NPC/diálogos/misiones).
             AdminSection.Missions => CreateContentWorkspace(),

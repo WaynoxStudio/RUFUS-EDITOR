@@ -1,0 +1,51 @@
+<UserControl x:Class="RufusMapEditor.Admin.Views.ObjectPlacementView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Loaded="LoadCatalog">
+  <Grid Margin="16">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto"/>
+      <RowDefinition Height="Auto"/>
+      <RowDefinition Height="*"/>
+      <RowDefinition Height="Auto"/>
+    </Grid.RowDefinitions>
+    <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+      <TextBlock Text="Object GFX" VerticalAlignment="Center" Margin="0,0,8,0"/>
+      <TextBox x:Name="SearchId" Width="90" AutomationProperties.Name="Buscar GFX por ID" TextChanged="SearchObject"/>
+      <ComboBox x:Name="Objects" Width="140" Margin="6,0,0,0" IsTextSearchEnabled="True"
+                VirtualizingStackPanel.IsVirtualizing="True" SelectionChanged="SelectObject"/>
+      <Button Content="Guardar cambios" Margin="12,0,0,0" Click="SavePlacement"/>
+      <Button Content="Crear una copia" Margin="6,0,0,0" Click="SaveCopy"/>
+    </StackPanel>
+    <WrapPanel Grid.Row="1" Margin="0,0,0,8">
+      <TextBlock Text="Arrastrar" VerticalAlignment="Center" Margin="0,0,6,0"/>
+      <ComboBox x:Name="DragMode" SelectedIndex="0" Margin="0,0,16,0">
+        <ComboBoxItem Content="Mover"/>
+        <ComboBoxItem Content="Cambiar anclaje"/>
+        <ComboBoxItem Content="Rotar"/>
+      </ComboBox>
+      <TextBlock Text="X" VerticalAlignment="Center"/>
+      <TextBox x:Name="OffsetX" Width="60" Margin="4,0,8,0" TextChanged="ReadFields"/>
+      <TextBlock Text="Y" VerticalAlignment="Center"/>
+      <TextBox x:Name="OffsetY" Width="60" Margin="4,0,8,0" TextChanged="ReadFields"/>
+      <TextBlock Text="Ancla X" VerticalAlignment="Center"/>
+      <TextBox x:Name="AnchorX" Width="60" Margin="4,0,8,0" TextChanged="ReadFields"/>
+      <TextBlock Text="Ancla Y" VerticalAlignment="Center"/>
+      <TextBox x:Name="AnchorY" Width="60" Margin="4,0,8,0" TextChanged="ReadFields"/>
+      <TextBlock Text="Grados" VerticalAlignment="Center"/>
+      <TextBox x:Name="Angle" Width="65" Margin="4,0,0,0" TextChanged="ReadFields"/>
+    </WrapPanel>
+    <Canvas Grid.Row="2" x:Name="Preview" Background="#18232F" ClipToBounds="True"
+            AllowDrop="True" DragOver="CatalogDragOver" Drop="CatalogDrop"
+            SizeChanged="RefreshPreview" PreviewMouseLeftButtonDown="BeginDrag"
+            PreviewMouseMove="MoveDrag" PreviewMouseLeftButtonUp="EndDrag"/>
+    <StackPanel Grid.Row="3" Margin="0,8,0,0">
+      <TextBlock TextWrapping="Wrap">
+        <Run Foreground="DeepSkyBlue" FontWeight="Bold" Text="○ Referencia de la casilla"/>
+        <Run Foreground="Orange" FontWeight="Bold" Text="   + Anclaje y centro de giro"/>
+        <Run Text="   · Cambiar anclaje: arrastra el dibujo hasta que la cruz quede en su base. Mover: desplaza el objeto completo con X/Y."/>
+      </TextBlock>
+      <TextBlock x:Name="Status" TextWrapping="Wrap" Margin="0,4,0,0"/>
+    </StackPanel>
+  </Grid>
+</UserControl>

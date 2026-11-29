@@ -108,6 +108,7 @@ public partial class WorldViewport : UserControl
     public WorldViewport()
     {
         InitializeComponent();
+        _visibleRefresh.Tick += (_, _) => { _visibleRefresh.Stop(); RedrawAll(); };
         Focusable = true;
         AllowDrop = true;
         DragOver += Viewport_DragOver;
@@ -139,6 +140,8 @@ public partial class WorldViewport : UserControl
             _vm.RequestOverlayRedraw -= RedrawMultiMapOverlays;
         }
 
+        _residentMapImages.Clear();ContentCanvas.Children.Clear();
+        ResetWorldTriggerSession();
         _vm = vm;
         if (_vm is not null)
         {
@@ -326,9 +329,25 @@ public partial class WorldViewport : UserControl
         height = maxY - minY + pad * 2;
     }
 
+    private readonly Dictionary<string, Image> _residentMapImages = new(StringComparer.Ordinal);
+    private bool _redrawingWorld;
+    private readonly System.Windows.Threading.DispatcherTimer _visibleRefresh = new() { Interval = TimeSpan.FromMilliseconds(80) };
+
+    private bool IsMapVisible(double x, double y, double w, double h) =>
+        (x + w) * _camera.Zoom + _camera.OffsetX >= -160 &&
+        (y + h) * _camera.Zoom + _camera.OffsetY >= -160 &&
+        x * _camera.Zoom + _camera.OffsetX <= ActualWidth + 160 &&
+        y * _camera.Zoom + _camera.OffsetY <= ActualHeight + 160;
+
     private void RedrawAll()
     {
-        ContentCanvas.Children.Clear();
+        if (_redrawingWorld) return;
+        _redrawingWorld = true;
+        try
+        {
+        // Keep visible image controls resident; only refresh their sources/positions.
+        foreach (var child in ContentCanvas.Children.OfType<UIElement>().Where(c => c is not Image).ToArray()) ContentCanvas.Children.Remove(child);
+        var retainedImages = new HashSet<string>(StringComparer.Ordinal);
         OverlayCanvas.Children.Clear();
         if (_vm?.World is null) return;
 
@@ -365,6 +384,8 @@ public partial class WorldViewport : UserControl
             foreach (var (gx, gy) in emptySlots)
             {
                 if (occupied.Contains((gx, gy))) continue;
+                var slot = WorldGeometry.GetSlotRect(gx, gy, mosaic);
+                if (!IsMapVisible(slot.X-_contentOffsetX, slot.Y-_contentOffsetY,slot.Width,slot.Height)) continue;
                 DrawEmptyGridSlot(gx, gy, mosaic, prominentInfo);
             }
         }
@@ -375,26 +396,23 @@ public partial class WorldViewport : UserControl
             var (rx, ry, w, h) = _vm.GetSelectionRect(p, entry.Document, mosaic);
             var left = rx - _contentOffsetX;
             var top = ry - _contentOffsetY;
+            if (!IsMapVisible(left, top, w, h)) continue;
 
             // Non-editable maps stay visible but dimmed so "what am I editing?" is obvious.
             var isEditable = editableKeys is null || editableKeys.Contains(entry.Key);
-            var img = new Image
+            retainedImages.Add(entry.Key);
+            if (!_residentMapImages.TryGetValue(entry.Key, out var img))
             {
-                Width = w,
-                Height = h,
-                Stretch = Stretch.Fill,
-                SnapsToDevicePixels = true,
-                Tag = entry.Key,
-                Opacity = isEditable ? 1.0 : 0.42,
-            };
-            RenderOptions.SetBitmapScalingMode(img, BitmapScalingMode.NearestNeighbor);
-            var thumb = _vm.GetThumbnail(entry.Key, renderOpts);
+                img = new Image(); _residentMapImages[entry.Key] = img; ContentCanvas.Children.Add(img);
+            }
+            img.Width=w;img.Height=h;img.Stretch=Stretch.Fill;img.SnapsToDevicePixels=true;img.Tag=entry.Key;img.Opacity=isEditable?1.0:0.42;
+            RenderOptions.SetBitmapScalingMode(img, BitmapScalingMode.LowQuality);
+            var thumb = _vm.GetThumbnail(entry.Key, renderOpts, _camera.Zoom < .4 ? 256 : 640);
             if (thumb is not null)
-                img.Source = thumb;
+                img.Source = _vm.IsMultiMapEditMode ? PrepareScene20GridPreview(entry.Document, thumb) : thumb;
 
             Canvas.SetLeft(img, left);
             Canvas.SetTop(img, top);
-            ContentCanvas.Children.Add(img);
 
             DrawPlacedMapChrome(p, entry, left, top, w, h);
 
@@ -406,12 +424,17 @@ public partial class WorldViewport : UserControl
                 prominentInfo);
         }
 
+        foreach(var key in _residentMapImages.Keys.Where(k=>!retainedImages.Contains(k)).ToArray())
+        { ContentCanvas.Children.Remove(_residentMapImages[key]);_residentMapImages.Remove(key); }
         RedrawOverlays();
+        DrawWorldTriggers();
+        DrawWorldScene20Selection();
         if (_vm.IsMultiMapEditMode)
             RedrawMultiMapOverlays();
         else if (_draggingMap)
             RedrawDragPreview();
         UpdateGridChrome();
+        } finally { _redrawingWorld = false; }
     }
 
     private void DrawPlacedMapChrome(
@@ -631,6 +654,8 @@ public partial class WorldViewport : UserControl
 
             if (host.ShowCellIds && host.ShowCellIdsEffective)
                 DrawMapCellIds(tester, ox, oy);
+            FixedClientViewportGuide.Draw(OverlayCanvas, entry.Document,
+                new Rect(ox, oy, w, h), _camera.Zoom, playablePreview: true);
         }
 
         if (host.Tool is not (EditorTool.Paint or EditorTool.Erase))
@@ -1303,6 +1328,7 @@ public partial class WorldViewport : UserControl
         WorldScale.ScaleY = _camera.Zoom;
         WorldTranslate.X = _camera.OffsetX;
         WorldTranslate.Y = _camera.OffsetY;
+        if (!_redrawingWorld && !_visibleRefresh.IsEnabled) _visibleRefresh.Start();
         UpdateGridChrome();
     }
 
@@ -1793,7 +1819,11 @@ public partial class WorldViewport : UserControl
     private void Viewport_MouseDown(object sender, MouseButtonEventArgs e)
     {
         if (_vm?.World is null) return;
+        if (IsInsideTriggerToolbar(e.OriginalSource as DependencyObject)) return;
         Focus();
+        if (_worldTriggerMode && e.ChangedButton == MouseButton.Left && !WantsImmediateViewPan()
+            && !IsInsideTriggerToolbar(e.OriginalSource as DependencyObject))
+        { HandleWorldTriggerClick(e.GetPosition(this), (Keyboard.Modifiers & ModifierKeys.Shift) != 0); e.Handled=true;return; }
 
         // Close button handles its own click; don't start drag/pan/select.
         if (IsOverMapCloseButton(e.OriginalSource as DependencyObject)
@@ -1812,6 +1842,8 @@ public partial class WorldViewport : UserControl
             e.Handled = true;
             return;
         }
+
+        if (TryWorldScene20Down(e)) return;
 
         if (e.ChangedButton == MouseButton.Right)
         {
@@ -1899,7 +1931,7 @@ public partial class WorldViewport : UserControl
             return;
         }
 
-        if (cell is { } emptyCell && _vm.IsCellEmpty(emptyCell.X, emptyCell.Y) && _vm.CanPlaceAt(emptyCell.X, emptyCell.Y))
+        if (cell is { } emptyCell && _vm.IsCellEmpty(emptyCell.X, emptyCell.Y) && !_vm.IsScratchCombined)
         {
             _pendingAddMap = true;
             _pendingAddMapX = emptyCell.X;
@@ -1949,6 +1981,7 @@ public partial class WorldViewport : UserControl
 
     private void Viewport_MouseUp(object sender, MouseButtonEventArgs e)
     {
+        if (TryWorldScene20Up(e)) return;
         if (_editErasing && e.ChangedButton == MouseButton.Right)
         {
             CancelPointerStroke(finish: true);
@@ -2134,7 +2167,7 @@ public partial class WorldViewport : UserControl
             if (_vm?.IsScratchCombined == true && _vm.EditorHost?.IsMapCombinedMode == true)
                 _ = _vm.EditorHost.PromptAddMapToCombinedAtAsync(_pendingAddMapX, _pendingAddMapY);
             else if (_vm?.EditorHost is { } host)
-                _ = host.PromptLoadMapIdFromDatabaseAtAsync(_pendingAddMapX, _pendingAddMapY);
+                _ = host.PromptLoadMapIdFromDatabaseAtAsync(_pendingAddMapX, _pendingAddMapY, _vm);
             else
                 _vm?.AddMapFromLibrary(_pendingAddMapX, _pendingAddMapY);
             e.Handled = true;
@@ -2156,6 +2189,7 @@ public partial class WorldViewport : UserControl
 
     private void Viewport_MouseMove(object sender, MouseEventArgs e)
     {
+        if (TryWorldScene20Move(e)) return;
         var pos = e.GetPosition(this);
 
         if (_pendingAddMap && e.LeftButton == MouseButtonState.Pressed)
@@ -2621,6 +2655,7 @@ public partial class WorldViewport : UserControl
 
     private void CancelPointerStroke(bool finish)
     {
+        _scene20WorldDragging=false;_scene20WorldDelta=default;
         if (_viewPanPending)
         {
             _viewPanPending = false;
@@ -2784,12 +2819,15 @@ public partial class WorldViewport : UserControl
     {
         if (_vm?.World is null) return null;
         var mosaic = _vm.MosaicMode || _vm.IsMultiMapEditMode;
+        if(_vm.World.HasGrid && !_vm.IsScratchCombined)
+            return WorldGeometry.HitTestUnboundedGridSlot(worldPixelX,worldPixelY,mosaic);
         var entries = _vm.World.Placements
             .Where(p => _vm.World.Documents.ContainsKey(p.DocumentKey))
             .Select(p => (p.WorldX, p.WorldY, _vm.World.Documents[p.DocumentKey].Document));
         var hit = WorldGeometry.HitTestWorldCell(worldPixelX, worldPixelY, entries, mosaic);
         if (hit is not null) return hit;
-        return _vm.HitTestGridCell(worldPixelX, worldPixelY);
+        return _vm.HitTestGridCell(worldPixelX, worldPixelY)
+            ?? WorldGeometry.HitTestUnboundedGridSlot(worldPixelX,worldPixelY,mosaic);
     }
 
     private void ShowContextMenu(Point viewportPos)
@@ -2809,6 +2847,9 @@ public partial class WorldViewport : UserControl
             }
             else
             {
+                var occupiedPlacement=_vm.World?.Placements.FirstOrDefault(p=>p.DocumentKey==key);
+                if(occupiedPlacement is not null && _vm.EditorHost is { } quickHost)
+                    AddMenu(menu,"Reemplazar Map ID aqui...",async()=>await quickHost.PromptLoadMapIdFromDatabaseAtAsync(occupiedPlacement.WorldX,occupiedPlacement.WorldY,_vm));
                 AddMenu(menu, "Abrir mapa", async () => await _vm.OpenSelectedMapAsync());
                 AddMenu(menu, "Cambiar coordenadas...", () => _vm.PromptChangeCoordinates(key));
                 AddMenu(menu, "Duplicar mapa", () => _vm.DuplicateSelected());
@@ -2823,14 +2864,13 @@ public partial class WorldViewport : UserControl
             var empty = HitWorldCell(wx, wy);
             if (empty is { } cell
                 && _vm.IsCellEmpty(cell.X, cell.Y)
-                && _vm.CanPlaceAt(cell.X, cell.Y)
                 && !_vm.IsScratchCombined)
             {
                 AddMenu(menu, "Cargar Map ID desde BD…",
                     async () =>
                     {
                         if (_vm.EditorHost is { } host)
-                            await host.PromptLoadMapIdFromDatabaseAtAsync(cell.X, cell.Y);
+                            await host.PromptLoadMapIdFromDatabaseAtAsync(cell.X, cell.Y, _vm);
                     });
                 AddMenu(menu, "Crear mapa nuevo…",
                     async () =>

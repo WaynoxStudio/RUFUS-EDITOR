@@ -57,11 +57,17 @@ public sealed class AstriaMapRenderer
     }
 
     public CachedBitmapGfxProvider ImageCache => _images;
+    public string? Scene20LibraryRoot { get; set; }
 
     public MapRenderResult Render(MapDocument map, MapRenderOptions? options = null)
     {
         ArgumentNullException.ThrowIfNull(map);
         options ??= new MapRenderOptions();
+        if (!string.IsNullOrWhiteSpace(Scene20LibraryRoot))
+        {
+            var scenePath = System.IO.Path.Combine(Scene20LibraryRoot, "Dofus20", $"{map.Id}.scene20.json");
+            if (System.IO.File.Exists(scenePath)) return Scene20MapRenderer.Render(scenePath, options);
+        }
         var totalSw = Stopwatch.StartNew();
 
         var decodeSw = Stopwatch.StartNew();

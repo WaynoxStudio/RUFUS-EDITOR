@@ -16,6 +16,15 @@ namespace RufusMapEditor.App;
 
 public partial class MapsEditorView : UserControl
 {
+    private void OpenScene20_Click(object sender, RoutedEventArgs e)
+    {
+        var dialog = new Microsoft.Win32.OpenFileDialog { Filter = "Mapa importado (*.scene20.json)|*.scene20.json" };
+        if (dialog.ShowDialog(Window.GetWindow(this)) == true)
+        {
+            try { _vm.OpenImportedMap(dialog.FileName); }
+            catch (Exception ex) { MessageBox.Show(Window.GetWindow(this), ex.Message, "Abrir mapa"); }
+        }
+    }
     private readonly MainViewModel _vm;
     private readonly Dictionary<string, FloatingMapWindow> _mapWindows = new(StringComparer.Ordinal);
     private readonly Dictionary<string, FloatingWorldWindow> _worldWindows = new(StringComparer.Ordinal);

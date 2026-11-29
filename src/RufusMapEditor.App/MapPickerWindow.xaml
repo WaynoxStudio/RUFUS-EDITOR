@@ -1,4 +1,4 @@
-<Window x:Class="RufusMapEditor.App.MapPickerWindow"
+﻿<Window x:Class="RufusMapEditor.App.MapPickerWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Title="Selección de mapa"
@@ -12,7 +12,7 @@
     <BooleanToVisibilityConverter x:Key="BoolToVis"/>
   </Window.Resources>
   <DockPanel Margin="12">
-    <Button DockPanel.Dock="Bottom" Content="Validar" Margin="0,10,0,0" Padding="10,6"
+    <Button DockPanel.Dock="Bottom" x:Name="ValidateButton" Content="Validar" Margin="0,10,0,0" Padding="10,6"
             IsDefault="True" Click="Ok_Click"/>
     <StackPanel DockPanel.Dock="Top" Margin="0,0,0,8">
       <TextBlock x:Name="PromptText" Text="Selecciona un mapa:" Foreground="{DynamicResource TextSecondary}" Margin="0,0,0,6"/>
@@ -54,6 +54,8 @@
              BorderBrush="{DynamicResource Border}"
              BorderThickness="1"
              ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+             PreviewMouseLeftButtonDown="MapGrid_PreviewMouseLeftButtonDown"
+             SelectionChanged="MapGrid_SelectionChanged"
              MouseDoubleClick="MapGrid_MouseDoubleClick">
       <ListBox.ItemsPanel>
         <ItemsPanelTemplate>
@@ -71,7 +73,7 @@
             <Setter.Value>
               <ControlTemplate TargetType="ListBoxItem">
                 <Border x:Name="SelBorder" Padding="2" Background="Transparent"
-                        BorderBrush="{DynamicResource Accent}" BorderThickness="2" CornerRadius="2">
+                        BorderBrush="Transparent" BorderThickness="2" CornerRadius="2">
                   <ContentPresenter/>
                 </Border>
                 <ControlTemplate.Triggers>
