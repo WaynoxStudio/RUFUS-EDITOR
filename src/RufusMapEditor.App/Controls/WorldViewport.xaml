@@ -22,6 +22,17 @@
       <Canvas x:Name="OverlayCanvas" IsHitTestVisible="False"/>
     </Canvas>
     <Canvas x:Name="GridChromeCanvas" IsHitTestVisible="True"/>
+    <Border x:Name="TriggerToolbar" Visibility="Collapsed" HorizontalAlignment="Left" VerticalAlignment="Top"
+            Background="#EE25221C" BorderBrush="#FFFFB52E" BorderThickness="1" Padding="8" Margin="8" MaxWidth="600">
+      <StackPanel>
+        <TextBlock x:Name="TriggerHint" Foreground="White" TextWrapping="Wrap"/>
+        <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+          <Button Content="Guardar enlaces en BD" Click="SaveWorldTriggers_Click" Padding="8,4" Margin="0,0,6,0"/>
+          <Button Content="Deshacer enlace" Click="UndoWorldTrigger_Click" Padding="8,4" Margin="0,0,6,0"/>
+          <Button Content="Cerrar conexiones" Click="CloseWorldTriggers_Click" Padding="8,4"/>
+        </StackPanel>
+      </StackPanel>
+    </Border>
     <TextBlock Text="Crea o abre un mundo (Archivo → Mundo)"
                Foreground="{DynamicResource TextMuted}"
                HorizontalAlignment="Center"

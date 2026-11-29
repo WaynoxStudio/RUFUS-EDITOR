@@ -54,6 +54,7 @@ public static class AstriaGfxCatalogBuilder
             folderIsEmptyForRootFiles: false,
             issues,
             out var objectDups);
+        Imported20Catalog.Apply(installRoot, objects);
         scanSw.Stop();
 
         var xmlSw = Stopwatch.StartNew();

@@ -55,3 +55,14 @@ dotnet test tests\RufusMapEditor.LegacyCompatibility.Tests
 2. Abrir `RufusMapEditor.slnx` o lanzar `RufusAdmin.exe`
 3. No subir secretos ni basura de build (`bin/`, `obj/`, `artifacts/`)
 4. Empezar por `docs/README_DOCS.md`
+
+## Carpeta ordenada
+
+Abrir siempre `RufusAdmin.exe` desde esta raiz. Es una publicacion compacta que incluye sus dependencias: no necesita cientos de DLL junto al ejecutable.
+
+- `Library/`: mapas, GFX y datos graficos.
+- `docs/`: documentacion del proyecto.
+- `src/`, `tests/`, `scripts/`, `tools/`: fuentes, pruebas y herramientas; conservar sus rutas.
+- `Archivo/`: versiones anteriores y registros de movimientos, sin archivos borrados.
+
+Para preparar futuras versiones compactas: `scripts/build-admin-compacto.ps1`. No publicar una distribucion de DLL sueltas directamente en esta raiz. La configuracion personal permanece en el perfil de Windows.

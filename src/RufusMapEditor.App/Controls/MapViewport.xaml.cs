@@ -1,4 +1,4 @@
-using System.Windows;
+﻿using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
 using System.Windows.Media;
@@ -331,6 +331,10 @@ public partial class MapViewport : UserControl
             return;
         }
 
+        if (TryScene20Down(e)) return;
+
+        if (TryMapTriggerMenu(e)) return;
+
         if (e.ChangedButton == MouseButton.Right)
         {
             var rightPos = e.GetPosition(this);
@@ -546,6 +550,7 @@ public partial class MapViewport : UserControl
 
     private void Viewport_MouseUp(object sender, MouseButtonEventArgs e)
     {
+        if (TryScene20Up(e)) return;
         if (e.ChangedButton == MouseButton.Left && _movingSelection)
         {
             _movingSelection = false;
@@ -629,6 +634,7 @@ public partial class MapViewport : UserControl
 
     private void Viewport_MouseMove(object sender, MouseEventArgs e)
     {
+        if (TryScene20Move(e)) return;
         var pos = e.GetPosition(this);
 
         if (_movePending && e.LeftButton == MouseButtonState.Pressed &&
@@ -714,10 +720,15 @@ public partial class MapViewport : UserControl
             _vm.ContinueStroke(cx, cy);
 
         RedrawOverlays();
+        // Native cell hover rebuilds the overlay; draw the imported silhouette last.
+        UpdateSceneHover(e);
     }
 
     private void Viewport_MouseLeave(object sender, MouseEventArgs e)
     {
+        if (_sceneDrag is null && _sceneDragOutline is not null) OverlayCanvas.Children.Remove(_sceneDragOutline);
+        if (_sceneContour is not null) OverlayCanvas.Children.Remove(_sceneContour);
+        ToolTip = null;
         if (_panning || _stroking || _erasing || _rectDragging || _leftPressPending ||
             _movePending || _movingSelection) return;
         if (!IsBoundActive) return;
@@ -800,6 +811,11 @@ public partial class MapViewport : UserControl
 
         if (_vm.ShowCellIdsEffective)
             DrawCellIds(tester);
+
+        if (ResolveMap() is { } clientMap && mapImage is BitmapSource clientImage)
+            FixedClientViewportGuide.Draw(OverlayCanvas, clientMap,
+                new Rect(0, 0, clientImage.PixelWidth, clientImage.PixelHeight), _camera.Zoom,
+                playablePreview: (_boundDocument ?? _vm.ActiveDocument)?.Scene20 is null);
 
         // Interactive chrome only on the active floating window.
         if (!IsBoundActive)

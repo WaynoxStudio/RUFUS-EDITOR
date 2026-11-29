@@ -68,7 +68,7 @@ public sealed class AstriaLibraryService : IDisposable
         _imageCache?.Dispose();
         _imageCache = new CachedBitmapGfxProvider();
         _catalog = catalog;
-        _renderer = new AstriaMapRenderer(_catalog, _imageCache);
+        _renderer = new AstriaMapRenderer(_catalog, _imageCache) { Scene20LibraryRoot = rootPath };
         RootPath = rootPath;
     }
 
@@ -191,6 +191,15 @@ public sealed class AstriaLibraryService : IDisposable
     {
         if (_renderer is null)
             throw new InvalidOperationException("No hay biblioteca cargada.");
+
+        // Imported maps use map-local GFX IDs; only their scene resolves those IDs.
+        if (!string.IsNullOrEmpty(RootPath))
+        {
+            var scenePath = Path.Combine(RootPath, "Dofus20", map.Id + ".scene20.json");
+            if (File.Exists(scenePath))
+                return RufusMapEditor.Rendering.Scene20MapRenderer.Render(scenePath,
+                    options ?? new MapRenderOptions());
+        }
 
         return _renderer.Render(map, options ?? new MapRenderOptions
         {

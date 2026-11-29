@@ -25,15 +25,21 @@ public sealed class WorldThumbnailCache : IDisposable
         return $"{baseKey}|bg{options.DrawBackground}|g{options.DrawGround}|o1{options.DrawObjectLayer1}|o2{options.DrawObjectLayer2}";
     }
 
-    public ImageSource? GetOrRender(AstriaLibraryService library, MapDocument map, MapRenderOptions? options = null)
+    public ImageSource? GetOrRender(AstriaLibraryService library, MapDocument map, MapRenderOptions? options = null, int previewWidth = 640)
     {
-        var key = Fingerprint(map, options);
+        var key = Fingerprint(map, options) + "|px" + previewWidth;
         if (_cache.TryGetValue(key, out var cached))
             return cached;
 
         // Prefer shared map-preview cache / official PNG (fast, persistent).
-        if (options is null)
+        var completeScene20 = !string.IsNullOrWhiteSpace(library.RootPath)
+            && File.Exists(Path.Combine(library.RootPath, "Dofus20", $"{map.Id}.scene20.json"))
+            && (options is null || (options.DrawBackground && options.DrawGround
+                && options.DrawObjectLayer1 && options.DrawObjectLayer2));
+        if (options is null || completeScene20)
         {
+            var bounded = !string.IsNullOrWhiteSpace(library.RootPath) ? TryLoadOfficialPng(library.RootPath, map.Id, previewWidth) : null;
+            if (bounded is not null) { _cache[key] = bounded; return bounded; }
             var fromPreview = _mapPreviews?.TryGetCached(map.Id)
                 ?? _mapPreviews?.TryLoadFromDisk(library, map.Id);
             if (fromPreview?.Image is not null)
@@ -44,7 +50,7 @@ public sealed class WorldThumbnailCache : IDisposable
 
             if (!string.IsNullOrWhiteSpace(library.RootPath))
             {
-                var fromDisk = TryLoadOfficialPng(library.RootPath, map.Id);
+                var fromDisk = TryLoadOfficialPng(library.RootPath, map.Id, previewWidth);
                 if (fromDisk is not null)
                 {
                     _cache[key] = fromDisk;
@@ -76,7 +82,7 @@ public sealed class WorldThumbnailCache : IDisposable
         }
     }
 
-    private static ImageSource? TryLoadOfficialPng(string libraryRoot, int mapId)
+    private static ImageSource? TryLoadOfficialPng(string libraryRoot, int mapId, int previewWidth)
     {
         try
         {
@@ -90,6 +96,7 @@ public sealed class WorldThumbnailCache : IDisposable
             var bi = new BitmapImage();
             bi.BeginInit();
             bi.CacheOption = BitmapCacheOption.OnLoad;
+            bi.DecodePixelWidth = previewWidth;
             bi.StreamSource = ms;
             bi.EndInit();
             bi.Freeze();

@@ -1,0 +1,1 @@
+this.s20PlacementFrame=this.onEnterFrame;this.onEnterFrame=function(){if(this.s20PlacementFrame!=undefined)this.s20PlacementFrame.call(this);if(this.fullLoaded===true){this._rotation=0;this._xscale=100;this._yscale=100;this._x=this.s20OriginX;this._y=this.s20OriginY;this.s20PlacementApplied=true;this.onEnterFrame=this.s20PlacementFrame;delete this.s20PlacementFrame;}};
