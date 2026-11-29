@@ -254,7 +254,7 @@ public sealed class Cont8ClientPublishTests : IDisposable
         var npc = ws.Npcs.CreateNew();
         npc.Id = 101;
         npc.Nombre = "NPC";
-        npc.DialogMode = NpcDialogMode.Simple;
+        npc.DialogMode = NpcDialogMode.Interactive;
         npc.SimpleDialogTextLocal = "Hola";
 
         ws.Missions.SetDbMaxQuestId(100003);

@@ -127,17 +127,17 @@ public sealed class MissionDraftsPersistencePublishedEditTests
         m.StartNpcId = 20065;
         var s = ws.Missions.AddStage(m);
         ws.Missions.AddObjective(s, tipo: 4).Args = "[7411]";
-        ws.Missions.SyncAutoReturns(m);
+        ws.Missions.SyncAutoReturns(m, _ => (4, -2));
         var ret = Assert.Single(s.Objectives, o => o.IsAutoReturnToStartNpc);
         Assert.Equal(9, ret.Tipo);
-        Assert.Equal("[20065]", ret.Args);
+        Assert.Equal(MissionObjectiveArgsCodec.BuildTalk(20065, 4, -2), ret.Args);
 
         var copy = ws.Missions.DuplicateMission(m);
         copy.StartNpcId = 20099;
-        ws.Missions.SyncAutoReturns(copy);
+        ws.Missions.SyncAutoReturns(copy, _ => (7, -3));
         var copyRet = Assert.Single(copy.Stages[0].Objectives, o => o.IsAutoReturnToStartNpc);
-        Assert.Equal("[20099]", copyRet.Args);
-        Assert.Equal("[20065]", ret.Args);
+        Assert.Equal(MissionObjectiveArgsCodec.BuildTalk(20099, 7, -3), copyRet.Args);
+        Assert.Equal(MissionObjectiveArgsCodec.BuildTalk(20065, 4, -2), ret.Args);
         Assert.NotSame(ret, copyRet);
     }
 

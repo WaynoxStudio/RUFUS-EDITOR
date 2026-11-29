@@ -1,4 +1,5 @@
 using System.Text;
+using RufusMapEditor.LegacyCompatibility.Tests.Support;
 using RufusMapEditor.Domain.Maps;
 using RufusMapEditor.LegacyCompatibility.MapData;
 using RufusMapEditor.LegacyCompatibility.Rufmap;
@@ -9,28 +10,37 @@ namespace RufusMapEditor.LegacyCompatibility.Tests.Swf;
 
 public sealed class SwfExportTests
 {
+    private static string MasterLibrary => RufusTestPaths.ResolveMasterLibrary()
+        ?? throw new DirectoryNotFoundException("Repository Library missing.");
+
     private static string AstriaRoot
     {
         get
         {
-            var p = @"C:\Users\rubez\Desktop\RUFUS\Astria Map Editor 1";
-            if (!Directory.Exists(p))
-                throw new DirectoryNotFoundException("Astria install not found (read-only reference).");
-            return p;
+            var configured = Environment.GetEnvironmentVariable("RUFUS_TEST_ASTRIA_ROOT");
+            if (!string.IsNullOrWhiteSpace(configured) && Directory.Exists(configured)) return configured;
+            var parent = Path.GetDirectoryName(Path.GetDirectoryName(MasterLibrary))!;
+            return Directory.EnumerateDirectories(parent)
+                .FirstOrDefault(p => Directory.Exists(Path.Combine(p, "Maps", "30001"))
+                    && File.Exists(Path.Combine(p, "Flasm", "flasm.exe"))) ?? MasterLibrary;
         }
     }
 
-    private static string FlasmExe => Path.Combine(AstriaRoot, "Flasm", "flasm.exe");
-    private static string BlankSwf => Path.Combine(AstriaRoot, "Flasm", "blank.swf");
+    private static string FlasmExe => Path.Combine(MasterLibrary, "Flasm", "flasm.exe");
+    private static string BlankSwf => Path.Combine(MasterLibrary, "Flasm", "blank.swf");
 
-    private static string FixturesRoot
+    private static string FixturesRoot => Path.Combine(Path.GetDirectoryName(MasterLibrary)!, "tests", "fixtures", "maps");
+
+    private static string ReferenceSwf(int mapId)
     {
-        get
-        {
-            var fromProject = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", "fixtures", "maps"));
-            if (Directory.Exists(fromProject)) return fromProject;
-            throw new DirectoryNotFoundException("fixtures/maps missing");
-        }
+        var legacy = FlasmSwfMetadataReader.ResolvePreferredSwf(Path.Combine(AstriaRoot, "Maps", mapId.ToString()), mapId);
+        if (legacy is not null) return legacy;
+        var local = FlasmSwfMetadataReader.ResolvePreferredSwf(Path.Combine(MasterLibrary, "Maps", mapId.ToString()), mapId);
+        if (local is not null) return local;
+        var clientMaps = Path.Combine(Path.GetDirectoryName(Path.GetDirectoryName(MasterLibrary))!,
+            "RUFUS-ALEX", "client", "resources", "app", "retroclient", "data", "maps");
+        var swf = Directory.Exists(clientMaps) ? Directory.GetFiles(clientMaps, $"{mapId}_*.swf").Order().FirstOrDefault() : null;
+        return swf ?? throw new FileNotFoundException($"Read-only reference SWF missing for map {mapId}; configure RUFUS_TEST_ASTRIA_ROOT or sibling RUFUS-ALEX.");
     }
 
     private static string ArtifactsRoot
@@ -52,7 +62,7 @@ public sealed class SwfExportTests
         map.Cells = MapDataCodec.DecodeMap(map.MapData);
 
         var folder = Path.Combine(AstriaRoot, "Maps", mapId.ToString());
-        var swf = FlasmSwfMetadataReader.ResolvePreferredSwf(folder, mapId);
+        var swf = ReferenceSwf(mapId);
         if (swf is not null && File.Exists(FlasmExe))
         {
             var meta = FlasmSwfMetadataReader.Read(swf, FlasmExe, includeMapData: false);
@@ -94,7 +104,7 @@ public sealed class SwfExportTests
         Assert.Equal(map.Capabilities, result.ReadBack.Capabilities);
 
         // Semantic compare vs Astria SWF (not byte-identical)
-        var astriaSwf = FlasmSwfMetadataReader.ResolvePreferredSwf(Path.Combine(AstriaRoot, "Maps", "10420"), 10420)!;
+        var astriaSwf = ReferenceSwf(10420);
         var astria = FlasmSwfMetadataReader.Read(astriaSwf, FlasmExe, includeMapData: true);
         var report = new StringBuilder();
         report.AppendLine("| Campo | Astria | RUFUS | Igual |");
@@ -292,16 +302,19 @@ public sealed class SwfExportTests
         var destDir = Path.Combine(ArtifactsRoot, "path with spaces");
         Directory.CreateDirectory(destDir);
         var dest = Path.Combine(destDir, "10420 rufus.swf");
+        var spacedFlasm = Path.Combine(destDir, "flasm tool.exe");
+        File.Copy(FlasmExe, spacedFlasm, overwrite: true);
+        File.Copy(Path.ChangeExtension(FlasmExe, ".ini"), Path.Combine(destDir, "flasm.ini"), overwrite: true);
         var result = SwfMapExporter.Export(new SwfExportRequest
         {
             Document = map,
             DestinationSwfPath = dest,
-            FlasmExePath = FlasmExe,
+            FlasmExePath = spacedFlasm,
             BlankSwfTemplatePath = BlankSwf,
         });
         Assert.True(result.Success, result.ErrorMessage);
         Assert.True(File.Exists(dest));
-        Assert.Contains(" ", FlasmExe);
+        Assert.Contains(" ", spacedFlasm);
     }
 
     [Fact]

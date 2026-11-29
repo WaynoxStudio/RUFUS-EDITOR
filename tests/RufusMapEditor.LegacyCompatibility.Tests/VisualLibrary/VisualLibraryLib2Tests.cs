@@ -165,7 +165,7 @@ public sealed class VisualLibraryLib2Tests
             Assert.NotNull(peluca);
             Assert.Equal(196, peluca!.GfxId);
             Assert.Contains("pohoyo", peluca.Nombre, StringComparison.OrdinalIgnoreCase);
-            Assert.Equal("items/1/196.swf", peluca.IconRelativePath);
+            Assert.Equal("Visuals/Items/196.png", peluca.IconRelativePath);
 
             var filesV1305 = Directory.GetFiles(cache, "items_v1305_*.json");
             Assert.NotEmpty(filesV1305);

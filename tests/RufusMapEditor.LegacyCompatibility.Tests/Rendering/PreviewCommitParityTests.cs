@@ -18,7 +18,9 @@ public sealed class PreviewCommitParityTests
 
     private static MapDocument Load10439(string root)
     {
-        var map = AstriaSqlMapParser.ParseFile(Path.Combine(root, "Maps", "10439", "10439.sql"));
+        var sql = Path.Combine(root, "Maps", "10439", "10439.sql");
+        if (!File.Exists(sql)) sql = Path.Combine(Path.GetDirectoryName(root)!, "tests", "fixtures", "maps", "10439.sql");
+        var map = AstriaSqlMapParser.ParseFile(sql);
         map.Cells = MapDataCodec.DecodeMap(map.MapData).ToList();
         return map;
     }
@@ -201,9 +203,10 @@ public sealed class PreviewCommitParityTests
             Assert.True(GfxPlacementPipeline.TryBuildFromBitmap(
                 15, 17, 228, res, bmp, false, 0, true, out var preview));
             var corners = IsoGeometry.BuildCellCorners(15, 17);
-            var (ax, ay) = GfxPlacementMath.ResolveAnchor(res.Anchor?.X, res.Anchor?.Y, bmp.Width, bmp.Height);
+            var (width, height) = GfxHdLayout.PlacementPixels(res, bmp.Width, bmp.Height);
+            var (ax, ay) = GfxPlacementMath.ResolveAnchor(res.Anchor?.X, res.Anchor?.Y, width, height);
             var final = GfxPlacementMath.CalculateDrawPlacement(
-                corners[228], bmp.Width, bmp.Height, ax, ay, false, 0, true);
+                corners[228], width, height, ax, ay, false, 0, true);
             Assert.Equal(0, final.DeltaX(preview.FullCanvas));
             Assert.Equal(0, final.DeltaY(preview.FullCanvas));
             Assert.Equal(final.Width, preview.DrawWidth);

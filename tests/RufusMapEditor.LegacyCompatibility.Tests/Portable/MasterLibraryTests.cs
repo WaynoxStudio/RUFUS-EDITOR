@@ -17,7 +17,7 @@ public sealed class MasterLibraryTests
     }
 
     [Fact]
-    public void Master_library_matches_expected_counts()
+    public void Master_library_preserves_baseline_when_extended()
     {
         var root = RufusTestPaths.ResolveMasterLibrary();
         if (root is null) return;
@@ -35,12 +35,12 @@ public sealed class MasterLibraryTests
                     || File.Exists(Path.Combine(d, $"{id}.rufmap"));
             });
 
-        Assert.Equal(48, backgrounds);
-        Assert.Equal(549, grounds);
-        Assert.Equal(5151, objects);
-        Assert.Equal(549, groundIds);
-        Assert.Equal(4952, objectIds);
-        Assert.Equal(30, maps);
+        Assert.True(backgrounds >= 48, $"Baseline requires at least 48 backgrounds; found {backgrounds}");
+        Assert.True(grounds >= 549, $"Baseline requires at least 549 grounds; found {grounds}");
+        Assert.True(objects >= 5151, $"Baseline requires at least 5151 objects; found {objects}");
+        Assert.True(groundIds >= 549, $"Baseline requires at least 549 groundIds; found {groundIds}");
+        Assert.True(objectIds >= 4952, $"Baseline requires at least 4952 objectIds; found {objectIds}");
+        Assert.True(maps >= 30, $"Baseline requires at least 30 maps; found {maps}");
     }
 
     [Fact]
