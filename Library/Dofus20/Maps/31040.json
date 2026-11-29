@@ -1,0 +1,9497 @@
+{
+  "version": 1,
+  "mapId": 31040,
+  "placements": [
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10000,
+      "cell": 0,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -267,
+        -31
+      ],
+      "editorAnchor": [
+        293,
+        44
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10001,
+      "cell": 29,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -215,
+        -31
+      ],
+      "editorAnchor": [
+        241,
+        70
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10002,
+      "cell": 15,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -163,
+        -31
+      ],
+      "editorAnchor": [
+        215,
+        57
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10003,
+      "cell": 44,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -111,
+        -31
+      ],
+      "editorAnchor": [
+        163,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10004,
+      "cell": 1,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -59,
+        -31
+      ],
+      "editorAnchor": [
+        137,
+        44
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10005,
+      "cell": 58,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -7,
+        -31
+      ],
+      "editorAnchor": [
+        33,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10006,
+      "cell": 30,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        45,
+        -31
+      ],
+      "editorAnchor": [
+        33,
+        70
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10007,
+      "cell": 73,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        97,
+        -31
+      ],
+      "editorAnchor": [
+        -45,
+        109
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10008,
+      "cell": 59,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        201,
+        -31
+      ],
+      "editorAnchor": [
+        -123,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10009,
+      "cell": 87,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        253,
+        -31
+      ],
+      "editorAnchor": [
+        -227,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "4f0615a794f947e1776959606b439b4b2e74b1e6ad5df4a15488d634cc11604a",
+      "gfxId": 10453,
+      "legacyGfxId": 10010,
+      "cell": 16,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        232,
+        -27
+      ],
+      "editorAnchor": [
+        -128,
+        53
+      ],
+      "source": {
+        "elementId": 69728,
+        "gfxId": 50511,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10011,
+      "cell": 45,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        305,
+        -31
+      ],
+      "editorAnchor": [
+        -201,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10012,
+      "cell": 88,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        357,
+        -31
+      ],
+      "editorAnchor": [
+        -279,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10013,
+      "cell": 102,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        409,
+        -31
+      ],
+      "editorAnchor": [
+        -357,
+        135
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10014,
+      "cell": 74,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        461,
+        -31
+      ],
+      "editorAnchor": [
+        -357,
+        109
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10015,
+      "cell": 2,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        513,
+        -31
+      ],
+      "editorAnchor": [
+        -383,
+        44
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10016,
+      "cell": 116,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        565,
+        -31
+      ],
+      "editorAnchor": [
+        -539,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10017,
+      "cell": 31,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        617,
+        -31
+      ],
+      "editorAnchor": [
+        -487,
+        70
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10018,
+      "cell": 60,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        669,
+        -31
+      ],
+      "editorAnchor": [
+        -539,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10019,
+      "cell": 117,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        721,
+        -31
+      ],
+      "editorAnchor": [
+        -643,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10020,
+      "cell": 103,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        773,
+        -31
+      ],
+      "editorAnchor": [
+        -669,
+        135
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10021,
+      "cell": 131,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        825,
+        -31
+      ],
+      "editorAnchor": [
+        -773,
+        161
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10022,
+      "cell": 89,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        877,
+        -31
+      ],
+      "editorAnchor": [
+        -747,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10023,
+      "cell": 145,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        929,
+        -31
+      ],
+      "editorAnchor": [
+        -903,
+        174
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10024,
+      "cell": 17,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -241,
+        -18
+      ],
+      "editorAnchor": [
+        397,
+        44
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10025,
+      "cell": 46,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -189,
+        -18
+      ],
+      "editorAnchor": [
+        345,
+        70
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10026,
+      "cell": 146,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -137,
+        -18
+      ],
+      "editorAnchor": [
+        215,
+        161
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10027,
+      "cell": 132,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -85,
+        -18
+      ],
+      "editorAnchor": [
+        189,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10028,
+      "cell": 75,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -33,
+        -18
+      ],
+      "editorAnchor": [
+        189,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10029,
+      "cell": 160,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        19,
+        -18
+      ],
+      "editorAnchor": [
+        33,
+        174
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10030,
+      "cell": 118,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        71,
+        -18
+      ],
+      "editorAnchor": [
+        59,
+        135
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10031,
+      "cell": 3,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        331,
+        -18
+      ],
+      "editorAnchor": [
+        -149,
+        31
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10032,
+      "cell": 174,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        383,
+        -18
+      ],
+      "editorAnchor": [
+        -357,
+        187
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10033,
+      "cell": 32,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        435,
+        -18
+      ],
+      "editorAnchor": [
+        -253,
+        57
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10034,
+      "cell": 104,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        487,
+        -18
+      ],
+      "editorAnchor": [
+        -331,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10035,
+      "cell": 161,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        539,
+        -18
+      ],
+      "editorAnchor": [
+        -435,
+        174
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10036,
+      "cell": 61,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        591,
+        -18
+      ],
+      "editorAnchor": [
+        -409,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10037,
+      "cell": 175,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        643,
+        -18
+      ],
+      "editorAnchor": [
+        -565,
+        187
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10038,
+      "cell": 147,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        695,
+        -18
+      ],
+      "editorAnchor": [
+        -565,
+        161
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10039,
+      "cell": 189,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        747,
+        -18
+      ],
+      "editorAnchor": [
+        -695,
+        200
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10040,
+      "cell": 90,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        799,
+        -18
+      ],
+      "editorAnchor": [
+        -617,
+        109
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10041,
+      "cell": 133,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        851,
+        -18
+      ],
+      "editorAnchor": [
+        -695,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10042,
+      "cell": 203,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        903,
+        -18
+      ],
+      "editorAnchor": [
+        -877,
+        213
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10043,
+      "cell": 18,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        955,
+        -18
+      ],
+      "editorAnchor": [
+        -747,
+        44
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10044,
+      "cell": 47,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -267,
+        -5
+      ],
+      "editorAnchor": [
+        475,
+        57
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10045,
+      "cell": 190,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -215,
+        -5
+      ],
+      "editorAnchor": [
+        319,
+        187
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10046,
+      "cell": 119,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -163,
+        -5
+      ],
+      "editorAnchor": [
+        345,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10047,
+      "cell": 176,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -111,
+        -5
+      ],
+      "editorAnchor": [
+        241,
+        174
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10048,
+      "cell": 204,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -59,
+        -5
+      ],
+      "editorAnchor": [
+        137,
+        200
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10049,
+      "cell": 76,
+      "sourceCell": 0,
+      "slot": 1,
+      "editorTopLeft": [
+        -7,
+        -5
+      ],
+      "editorAnchor": [
+        215,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10050,
+      "cell": 4,
+      "sourceCell": 1,
+      "slot": 1,
+      "editorTopLeft": [
+        45,
+        -5
+      ],
+      "editorAnchor": [
+        189,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "ed06efaec617b7603ae1e8e6227f05b518a85e392e9d383feb132444e942ef14",
+      "gfxId": 10454,
+      "legacyGfxId": 10051,
+      "cell": 33,
+      "sourceCell": 2,
+      "slot": 1,
+      "editorTopLeft": [
+        76,
+        -1
+      ],
+      "editorAnchor": [
+        158,
+        40
+      ],
+      "source": {
+        "elementId": 69734,
+        "gfxId": 50517,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "4f0615a794f947e1776959606b439b4b2e74b1e6ad5df4a15488d634cc11604a",
+      "gfxId": 10453,
+      "legacyGfxId": 10052,
+      "cell": 62,
+      "sourceCell": 3,
+      "slot": 1,
+      "editorTopLeft": [
+        128,
+        -27
+      ],
+      "editorAnchor": [
+        106,
+        92
+      ],
+      "source": {
+        "elementId": 69728,
+        "gfxId": 50511,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "b5f44dcd6b8a0e89836c7daeff24749ff455fcd7fe184ed7cca6d5dd0dd5d6e4",
+      "gfxId": 10455,
+      "legacyGfxId": 10053,
+      "cell": 19,
+      "sourceCell": 4,
+      "slot": 1,
+      "editorTopLeft": [
+        184,
+        0
+      ],
+      "editorAnchor": [
+        76,
+        26
+      ],
+      "source": {
+        "elementId": 69738,
+        "gfxId": 50521,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10054,
+      "cell": 7,
+      "sourceCell": 7,
+      "slot": 1,
+      "editorTopLeft": [
+        357,
+        -5
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10055,
+      "cell": 8,
+      "sourceCell": 8,
+      "slot": 1,
+      "editorTopLeft": [
+        409,
+        -5
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10056,
+      "cell": 9,
+      "sourceCell": 9,
+      "slot": 1,
+      "editorTopLeft": [
+        461,
+        -5
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10057,
+      "cell": 10,
+      "sourceCell": 10,
+      "slot": 1,
+      "editorTopLeft": [
+        513,
+        -5
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10058,
+      "cell": 11,
+      "sourceCell": 11,
+      "slot": 1,
+      "editorTopLeft": [
+        565,
+        -5
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10059,
+      "cell": 12,
+      "sourceCell": 12,
+      "slot": 1,
+      "editorTopLeft": [
+        617,
+        -5
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10060,
+      "cell": 13,
+      "sourceCell": 13,
+      "slot": 1,
+      "editorTopLeft": [
+        669,
+        -5
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10061,
+      "cell": 42,
+      "sourceCell": 13,
+      "slot": 1,
+      "editorTopLeft": [
+        721,
+        -5
+      ],
+      "editorAnchor": [
+        -19,
+        44
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10062,
+      "cell": 27,
+      "sourceCell": 13,
+      "slot": 1,
+      "editorTopLeft": [
+        773,
+        -5
+      ],
+      "editorAnchor": [
+        -97,
+        31
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10063,
+      "cell": 28,
+      "sourceCell": 13,
+      "slot": 1,
+      "editorTopLeft": [
+        825,
+        -5
+      ],
+      "editorAnchor": [
+        -97,
+        31
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10064,
+      "cell": 56,
+      "sourceCell": 13,
+      "slot": 1,
+      "editorTopLeft": [
+        877,
+        -5
+      ],
+      "editorAnchor": [
+        -201,
+        57
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10065,
+      "cell": 57,
+      "sourceCell": 13,
+      "slot": 1,
+      "editorTopLeft": [
+        929,
+        -5
+      ],
+      "editorAnchor": [
+        -201,
+        57
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10066,
+      "cell": 162,
+      "sourceCell": 14,
+      "slot": 1,
+      "editorTopLeft": [
+        -241,
+        8
+      ],
+      "editorAnchor": [
+        397,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10067,
+      "cell": 105,
+      "sourceCell": 14,
+      "slot": 1,
+      "editorTopLeft": [
+        -189,
+        8
+      ],
+      "editorAnchor": [
+        397,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10068,
+      "cell": 148,
+      "sourceCell": 14,
+      "slot": 1,
+      "editorTopLeft": [
+        -137,
+        8
+      ],
+      "editorAnchor": [
+        319,
+        135
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10069,
+      "cell": 218,
+      "sourceCell": 14,
+      "slot": 1,
+      "editorTopLeft": [
+        -85,
+        8
+      ],
+      "editorAnchor": [
+        137,
+        200
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10070,
+      "cell": 205,
+      "sourceCell": 14,
+      "slot": 1,
+      "editorTopLeft": [
+        -33,
+        8
+      ],
+      "editorAnchor": [
+        163,
+        187
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10071,
+      "cell": 134,
+      "sourceCell": 14,
+      "slot": 1,
+      "editorTopLeft": [
+        19,
+        8
+      ],
+      "editorAnchor": [
+        189,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "8d8cc404910ec661940cb99b5724309461490cd4efe77338267ac6420371358f",
+      "gfxId": 10456,
+      "legacyGfxId": 10072,
+      "cell": 48,
+      "sourceCell": 17,
+      "slot": 1,
+      "editorTopLeft": [
+        177,
+        -14
+      ],
+      "editorAnchor": [
+        83,
+        66
+      ],
+      "source": {
+        "elementId": 68331,
+        "gfxId": 50188,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10073,
+      "cell": 22,
+      "sourceCell": 21,
+      "slot": 1,
+      "editorTopLeft": [
+        383,
+        8
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10074,
+      "cell": 23,
+      "sourceCell": 22,
+      "slot": 1,
+      "editorTopLeft": [
+        435,
+        8
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10075,
+      "cell": 24,
+      "sourceCell": 23,
+      "slot": 1,
+      "editorTopLeft": [
+        487,
+        8
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10076,
+      "cell": 25,
+      "sourceCell": 24,
+      "slot": 1,
+      "editorTopLeft": [
+        539,
+        8
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10077,
+      "cell": 26,
+      "sourceCell": 25,
+      "slot": 1,
+      "editorTopLeft": [
+        591,
+        8
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10078,
+      "cell": 41,
+      "sourceCell": 26,
+      "slot": 1,
+      "editorTopLeft": [
+        643,
+        8
+      ],
+      "editorAnchor": [
+        7,
+        31
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10079,
+      "cell": 14,
+      "sourceCell": 27,
+      "slot": 1,
+      "editorTopLeft": [
+        695,
+        8
+      ],
+      "editorAnchor": [
+        59,
+        5
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10080,
+      "cell": 43,
+      "sourceCell": 27,
+      "slot": 1,
+      "editorTopLeft": [
+        747,
+        8
+      ],
+      "editorAnchor": [
+        7,
+        31
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "16f077ff739180f5f2c6d19b7a8f18417f328f894524c770e9c52c223c45e303",
+      "gfxId": 10457,
+      "legacyGfxId": 10081,
+      "cell": 71,
+      "sourceCell": 27,
+      "slot": 1,
+      "editorTopLeft": [
+        699,
+        -86
+      ],
+      "editorAnchor": [
+        3,
+        151
+      ],
+      "source": {
+        "elementId": 76041,
+        "gfxId": 54349,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10082,
+      "cell": 72,
+      "sourceCell": 27,
+      "slot": 1,
+      "editorTopLeft": [
+        799,
+        8
+      ],
+      "editorAnchor": [
+        -45,
+        57
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10083,
+      "cell": 86,
+      "sourceCell": 27,
+      "slot": 1,
+      "editorTopLeft": [
+        851,
+        8
+      ],
+      "editorAnchor": [
+        -123,
+        70
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10084,
+      "cell": 100,
+      "sourceCell": 27,
+      "slot": 1,
+      "editorTopLeft": [
+        903,
+        8
+      ],
+      "editorAnchor": [
+        -201,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10085,
+      "cell": 101,
+      "sourceCell": 27,
+      "slot": 1,
+      "editorTopLeft": [
+        955,
+        8
+      ],
+      "editorAnchor": [
+        -201,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10086,
+      "cell": 232,
+      "sourceCell": 28,
+      "slot": 1,
+      "editorTopLeft": [
+        -267,
+        21
+      ],
+      "editorAnchor": [
+        293,
+        200
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10087,
+      "cell": 219,
+      "sourceCell": 28,
+      "slot": 1,
+      "editorTopLeft": [
+        -215,
+        21
+      ],
+      "editorAnchor": [
+        319,
+        187
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10088,
+      "cell": 233,
+      "sourceCell": 28,
+      "slot": 1,
+      "editorTopLeft": [
+        -163,
+        21
+      ],
+      "editorAnchor": [
+        241,
+        200
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10089,
+      "cell": 191,
+      "sourceCell": 28,
+      "slot": 1,
+      "editorTopLeft": [
+        -111,
+        21
+      ],
+      "editorAnchor": [
+        267,
+        161
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10090,
+      "cell": 247,
+      "sourceCell": 28,
+      "slot": 1,
+      "editorTopLeft": [
+        -59,
+        21
+      ],
+      "editorAnchor": [
+        111,
+        213
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10091,
+      "cell": 177,
+      "sourceCell": 28,
+      "slot": 1,
+      "editorTopLeft": [
+        -7,
+        21
+      ],
+      "editorAnchor": [
+        189,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "ed06efaec617b7603ae1e8e6227f05b518a85e392e9d383feb132444e942ef14",
+      "gfxId": 10454,
+      "legacyGfxId": 10092,
+      "cell": 91,
+      "sourceCell": 29,
+      "slot": 1,
+      "editorTopLeft": [
+        24,
+        25
+      ],
+      "editorAnchor": [
+        210,
+        66
+      ],
+      "source": {
+        "elementId": 69734,
+        "gfxId": 50517,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "6fb494dee8ee5e6c551ba8f1e316d8368191cc11a38ec83c99a19432b2a4d0f4",
+      "gfxId": 10458,
+      "legacyGfxId": 10093,
+      "cell": 35,
+      "sourceCell": 34,
+      "slot": 1,
+      "editorTopLeft": [
+        293,
+        -1
+      ],
+      "editorAnchor": [
+        45,
+        40
+      ],
+      "source": {
+        "elementId": 69735,
+        "gfxId": 50518,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10094,
+      "cell": 37,
+      "sourceCell": 36,
+      "slot": 1,
+      "editorTopLeft": [
+        409,
+        21
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10095,
+      "cell": 38,
+      "sourceCell": 37,
+      "slot": 1,
+      "editorTopLeft": [
+        461,
+        21
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10096,
+      "cell": 39,
+      "sourceCell": 38,
+      "slot": 1,
+      "editorTopLeft": [
+        513,
+        21
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10097,
+      "cell": 40,
+      "sourceCell": 39,
+      "slot": 1,
+      "editorTopLeft": [
+        565,
+        21
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10098,
+      "cell": 70,
+      "sourceCell": 40,
+      "slot": 1,
+      "editorTopLeft": [
+        617,
+        21
+      ],
+      "editorAnchor": [
+        33,
+        44
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10099,
+      "cell": 85,
+      "sourceCell": 41,
+      "slot": 1,
+      "editorTopLeft": [
+        669,
+        21
+      ],
+      "editorAnchor": [
+        7,
+        57
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10100,
+      "cell": 114,
+      "sourceCell": 41,
+      "slot": 1,
+      "editorTopLeft": [
+        721,
+        21
+      ],
+      "editorAnchor": [
+        -45,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10101,
+      "cell": 115,
+      "sourceCell": 41,
+      "slot": 1,
+      "editorTopLeft": [
+        773,
+        21
+      ],
+      "editorAnchor": [
+        -45,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10102,
+      "cell": 99,
+      "sourceCell": 41,
+      "slot": 1,
+      "editorTopLeft": [
+        825,
+        21
+      ],
+      "editorAnchor": [
+        -175,
+        70
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10103,
+      "cell": 129,
+      "sourceCell": 41,
+      "slot": 1,
+      "editorTopLeft": [
+        877,
+        21
+      ],
+      "editorAnchor": [
+        -175,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10104,
+      "cell": 55,
+      "sourceCell": 41,
+      "slot": 1,
+      "editorTopLeft": [
+        929,
+        21
+      ],
+      "editorAnchor": [
+        -305,
+        31
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "a1288ee3eaf9ac40dbb211cdbe5a21b9a21b7e6f2488b5123af832cafe393645",
+      "gfxId": 10459,
+      "legacyGfxId": 10105,
+      "cell": 84,
+      "sourceCell": 41,
+      "slot": 1,
+      "editorTopLeft": [
+        910,
+        -195
+      ],
+      "editorAnchor": [
+        -286,
+        273
+      ],
+      "source": {
+        "elementId": 76147,
+        "gfxId": 54491,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10106,
+      "cell": 234,
+      "sourceCell": 42,
+      "slot": 1,
+      "editorTopLeft": [
+        -241,
+        34
+      ],
+      "editorAnchor": [
+        371,
+        187
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10107,
+      "cell": 163,
+      "sourceCell": 42,
+      "slot": 1,
+      "editorTopLeft": [
+        -189,
+        34
+      ],
+      "editorAnchor": [
+        397,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10108,
+      "cell": 220,
+      "sourceCell": 42,
+      "slot": 1,
+      "editorTopLeft": [
+        -137,
+        34
+      ],
+      "editorAnchor": [
+        293,
+        174
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10109,
+      "cell": 248,
+      "sourceCell": 42,
+      "slot": 1,
+      "editorTopLeft": [
+        -85,
+        34
+      ],
+      "editorAnchor": [
+        189,
+        200
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10110,
+      "cell": 120,
+      "sourceCell": 42,
+      "slot": 1,
+      "editorTopLeft": [
+        -33,
+        34
+      ],
+      "editorAnchor": [
+        267,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10111,
+      "cell": 52,
+      "sourceCell": 50,
+      "slot": 1,
+      "editorTopLeft": [
+        435,
+        34
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10112,
+      "cell": 53,
+      "sourceCell": 51,
+      "slot": 1,
+      "editorTopLeft": [
+        487,
+        34
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10113,
+      "cell": 54,
+      "sourceCell": 52,
+      "slot": 1,
+      "editorTopLeft": [
+        539,
+        34
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10114,
+      "cell": 69,
+      "sourceCell": 53,
+      "slot": 1,
+      "editorTopLeft": [
+        591,
+        34
+      ],
+      "editorAnchor": [
+        7,
+        31
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "f91f066e8c72f7d9389fa17cd83251d495ba1dfaeff6a902b1629a3bd0181b02",
+      "gfxId": 10460,
+      "legacyGfxId": 10115,
+      "cell": 98,
+      "sourceCell": 53,
+      "slot": 1,
+      "editorTopLeft": [
+        606,
+        -77
+      ],
+      "editorAnchor": [
+        -8,
+        168
+      ],
+      "source": {
+        "elementId": 76035,
+        "gfxId": 54346,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10116,
+      "cell": 128,
+      "sourceCell": 54,
+      "slot": 1,
+      "editorTopLeft": [
+        643,
+        34
+      ],
+      "editorAnchor": [
+        7,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10117,
+      "cell": 130,
+      "sourceCell": 55,
+      "slot": 1,
+      "editorTopLeft": [
+        695,
+        34
+      ],
+      "editorAnchor": [
+        59,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10118,
+      "cell": 144,
+      "sourceCell": 55,
+      "slot": 1,
+      "editorTopLeft": [
+        747,
+        34
+      ],
+      "editorAnchor": [
+        -19,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10119,
+      "cell": 143,
+      "sourceCell": 55,
+      "slot": 1,
+      "editorTopLeft": [
+        799,
+        34
+      ],
+      "editorAnchor": [
+        -123,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10120,
+      "cell": 158,
+      "sourceCell": 55,
+      "slot": 1,
+      "editorTopLeft": [
+        851,
+        34
+      ],
+      "editorAnchor": [
+        -149,
+        109
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10121,
+      "cell": 159,
+      "sourceCell": 55,
+      "slot": 1,
+      "editorTopLeft": [
+        903,
+        34
+      ],
+      "editorAnchor": [
+        -149,
+        109
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10122,
+      "cell": 173,
+      "sourceCell": 55,
+      "slot": 1,
+      "editorTopLeft": [
+        955,
+        34
+      ],
+      "editorAnchor": [
+        -227,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10123,
+      "cell": 261,
+      "sourceCell": 56,
+      "slot": 1,
+      "editorTopLeft": [
+        -163,
+        47
+      ],
+      "editorAnchor": [
+        189,
+        200
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10124,
+      "cell": 262,
+      "sourceCell": 56,
+      "slot": 1,
+      "editorTopLeft": [
+        -111,
+        47
+      ],
+      "editorAnchor": [
+        189,
+        200
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10125,
+      "cell": 276,
+      "sourceCell": 56,
+      "slot": 1,
+      "editorTopLeft": [
+        -59,
+        47
+      ],
+      "editorAnchor": [
+        111,
+        213
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "ed06efaec617b7603ae1e8e6227f05b518a85e392e9d383feb132444e942ef14",
+      "gfxId": 10454,
+      "legacyGfxId": 10126,
+      "cell": 206,
+      "sourceCell": 56,
+      "slot": 1,
+      "editorTopLeft": [
+        -28,
+        51
+      ],
+      "editorAnchor": [
+        210,
+        144
+      ],
+      "source": {
+        "elementId": 69734,
+        "gfxId": 50517,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "c96651899aab62519e9e09f3d0edc48acfebfe963b976755fe514b0e48ff101d",
+      "gfxId": 10461,
+      "legacyGfxId": 10127,
+      "cell": 64,
+      "sourceCell": 62,
+      "slot": 1,
+      "editorTopLeft": [
+        296,
+        56
+      ],
+      "editorAnchor": [
+        42,
+        9
+      ],
+      "source": {
+        "elementId": 69732,
+        "gfxId": 50515,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "32c9f464f37dd4807995615c460a949089a46e1b03796f8618ac4c11a2be61b9",
+      "gfxId": 10462,
+      "legacyGfxId": 10128,
+      "cell": 65,
+      "sourceCell": 63,
+      "slot": 1,
+      "editorTopLeft": [
+        341,
+        25
+      ],
+      "editorAnchor": [
+        49,
+        40
+      ],
+      "source": {
+        "elementId": 69731,
+        "gfxId": 50514,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10129,
+      "cell": 66,
+      "sourceCell": 64,
+      "slot": 1,
+      "editorTopLeft": [
+        409,
+        47
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10130,
+      "cell": 67,
+      "sourceCell": 65,
+      "slot": 1,
+      "editorTopLeft": [
+        461,
+        47
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10131,
+      "cell": 68,
+      "sourceCell": 66,
+      "slot": 1,
+      "editorTopLeft": [
+        513,
+        47
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10132,
+      "cell": 83,
+      "sourceCell": 67,
+      "slot": 1,
+      "editorTopLeft": [
+        565,
+        47
+      ],
+      "editorAnchor": [
+        7,
+        31
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10133,
+      "cell": 113,
+      "sourceCell": 68,
+      "slot": 1,
+      "editorTopLeft": [
+        617,
+        47
+      ],
+      "editorAnchor": [
+        7,
+        57
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10134,
+      "cell": 157,
+      "sourceCell": 69,
+      "slot": 1,
+      "editorTopLeft": [
+        669,
+        47
+      ],
+      "editorAnchor": [
+        -19,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10135,
+      "cell": 172,
+      "sourceCell": 69,
+      "slot": 1,
+      "editorTopLeft": [
+        721,
+        47
+      ],
+      "editorAnchor": [
+        -45,
+        109
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10136,
+      "cell": 142,
+      "sourceCell": 69,
+      "slot": 1,
+      "editorTopLeft": [
+        773,
+        47
+      ],
+      "editorAnchor": [
+        -149,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10137,
+      "cell": 187,
+      "sourceCell": 69,
+      "slot": 1,
+      "editorTopLeft": [
+        825,
+        47
+      ],
+      "editorAnchor": [
+        -123,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10138,
+      "cell": 127,
+      "sourceCell": 69,
+      "slot": 1,
+      "editorTopLeft": [
+        877,
+        47
+      ],
+      "editorAnchor": [
+        -279,
+        70
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10139,
+      "cell": 186,
+      "sourceCell": 69,
+      "slot": 1,
+      "editorTopLeft": [
+        929,
+        47
+      ],
+      "editorAnchor": [
+        -279,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10140,
+      "cell": 263,
+      "sourceCell": 70,
+      "slot": 1,
+      "editorTopLeft": [
+        -137,
+        60
+      ],
+      "editorAnchor": [
+        267,
+        187
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10141,
+      "cell": 192,
+      "sourceCell": 70,
+      "slot": 1,
+      "editorTopLeft": [
+        -85,
+        60
+      ],
+      "editorAnchor": [
+        293,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10142,
+      "cell": 80,
+      "sourceCell": 77,
+      "slot": 1,
+      "editorTopLeft": [
+        383,
+        60
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10143,
+      "cell": 81,
+      "sourceCell": 78,
+      "slot": 1,
+      "editorTopLeft": [
+        435,
+        60
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10144,
+      "cell": 82,
+      "sourceCell": 79,
+      "slot": 1,
+      "editorTopLeft": [
+        487,
+        60
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10145,
+      "cell": 112,
+      "sourceCell": 80,
+      "slot": 1,
+      "editorTopLeft": [
+        539,
+        60
+      ],
+      "editorAnchor": [
+        33,
+        44
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10146,
+      "cell": 156,
+      "sourceCell": 81,
+      "slot": 1,
+      "editorTopLeft": [
+        591,
+        60
+      ],
+      "editorAnchor": [
+        7,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10147,
+      "cell": 171,
+      "sourceCell": 82,
+      "slot": 1,
+      "editorTopLeft": [
+        643,
+        60
+      ],
+      "editorAnchor": [
+        -19,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "d54c99fbab9fcf50e3bd85af9af0e8d5bfd4e4b6ff5d363936441fbe9e6445a3",
+      "gfxId": 10463,
+      "legacyGfxId": 10148,
+      "cell": 201,
+      "sourceCell": 82,
+      "slot": 1,
+      "editorTopLeft": [
+        552,
+        -102
+      ],
+      "editorAnchor": [
+        124,
+        284
+      ],
+      "source": {
+        "elementId": 76600,
+        "gfxId": 60538,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10149,
+      "cell": 188,
+      "sourceCell": 83,
+      "slot": 1,
+      "editorTopLeft": [
+        695,
+        60
+      ],
+      "editorAnchor": [
+        59,
+        109
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10150,
+      "cell": 202,
+      "sourceCell": 83,
+      "slot": 1,
+      "editorTopLeft": [
+        747,
+        60
+      ],
+      "editorAnchor": [
+        -19,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10151,
+      "cell": 216,
+      "sourceCell": 83,
+      "slot": 1,
+      "editorTopLeft": [
+        799,
+        60
+      ],
+      "editorAnchor": [
+        -97,
+        135
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "a1288ee3eaf9ac40dbb211cdbe5a21b9a21b7e6f2488b5123af832cafe393645",
+      "gfxId": 10459,
+      "legacyGfxId": 10152,
+      "cell": 217,
+      "sourceCell": 83,
+      "slot": 1,
+      "editorTopLeft": [
+        572,
+        -156
+      ],
+      "editorAnchor": [
+        182,
+        351
+      ],
+      "source": {
+        "elementId": 76147,
+        "gfxId": 54491,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10153,
+      "cell": 231,
+      "sourceCell": 83,
+      "slot": 1,
+      "editorTopLeft": [
+        851,
+        60
+      ],
+      "editorAnchor": [
+        -123,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10154,
+      "cell": 230,
+      "sourceCell": 83,
+      "slot": 1,
+      "editorTopLeft": [
+        903,
+        60
+      ],
+      "editorAnchor": [
+        -227,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10155,
+      "cell": 215,
+      "sourceCell": 83,
+      "slot": 1,
+      "editorTopLeft": [
+        955,
+        60
+      ],
+      "editorAnchor": [
+        -305,
+        135
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "26df79338e381b25d08c60df21b01e9a5004cd5384bdfbfe65ed1f4324eb4a99",
+      "gfxId": 10464,
+      "legacyGfxId": 10156,
+      "cell": 245,
+      "sourceCell": 83,
+      "slot": 1,
+      "editorTopLeft": [
+        693,
+        -318
+      ],
+      "editorAnchor": [
+        9,
+        539
+      ],
+      "source": {
+        "elementId": 74962,
+        "gfxId": 53827,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "ed06efaec617b7603ae1e8e6227f05b518a85e392e9d383feb132444e942ef14",
+      "gfxId": 10454,
+      "legacyGfxId": 10157,
+      "cell": 290,
+      "sourceCell": 84,
+      "slot": 1,
+      "editorTopLeft": [
+        -288,
+        77
+      ],
+      "editorAnchor": [
+        314,
+        196
+      ],
+      "source": {
+        "elementId": 69734,
+        "gfxId": 50517,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "4f0615a794f947e1776959606b439b4b2e74b1e6ad5df4a15488d634cc11604a",
+      "gfxId": 10453,
+      "legacyGfxId": 10158,
+      "cell": 277,
+      "sourceCell": 84,
+      "slot": 1,
+      "editorTopLeft": [
+        -240,
+        50
+      ],
+      "editorAnchor": [
+        344,
+        210
+      ],
+      "source": {
+        "elementId": 69728,
+        "gfxId": 50511,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10159,
+      "cell": 291,
+      "sourceCell": 84,
+      "slot": 1,
+      "editorTopLeft": [
+        -111,
+        73
+      ],
+      "editorAnchor": [
+        189,
+        200
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "ed06efaec617b7603ae1e8e6227f05b518a85e392e9d383feb132444e942ef14",
+      "gfxId": 10454,
+      "legacyGfxId": 10160,
+      "cell": 249,
+      "sourceCell": 84,
+      "slot": 1,
+      "editorTopLeft": [
+        -80,
+        77
+      ],
+      "editorAnchor": [
+        236,
+        157
+      ],
+      "source": {
+        "elementId": 69734,
+        "gfxId": 50517,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10161,
+      "cell": 77,
+      "sourceCell": 88,
+      "slot": 1,
+      "editorTopLeft": [
+        144,
+        -13
+      ],
+      "editorAnchor": [
+        116,
+        91
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "c96651899aab62519e9e09f3d0edc48acfebfe963b976755fe514b0e48ff101d",
+      "gfxId": 10461,
+      "legacyGfxId": 10162,
+      "cell": 92,
+      "sourceCell": 89,
+      "slot": 1,
+      "editorTopLeft": [
+        244,
+        82
+      ],
+      "editorAnchor": [
+        42,
+        9
+      ],
+      "source": {
+        "elementId": 69732,
+        "gfxId": 50515,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10163,
+      "cell": 94,
+      "sourceCell": 91,
+      "slot": 1,
+      "editorTopLeft": [
+        357,
+        73
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10164,
+      "cell": 95,
+      "sourceCell": 92,
+      "slot": 1,
+      "editorTopLeft": [
+        409,
+        73
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10165,
+      "cell": 96,
+      "sourceCell": 93,
+      "slot": 1,
+      "editorTopLeft": [
+        461,
+        73
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10166,
+      "cell": 97,
+      "sourceCell": 94,
+      "slot": 1,
+      "editorTopLeft": [
+        513,
+        73
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10167,
+      "cell": 141,
+      "sourceCell": 95,
+      "slot": 1,
+      "editorTopLeft": [
+        565,
+        73
+      ],
+      "editorAnchor": [
+        7,
+        57
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10168,
+      "cell": 185,
+      "sourceCell": 96,
+      "slot": 1,
+      "editorTopLeft": [
+        617,
+        73
+      ],
+      "editorAnchor": [
+        -19,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10169,
+      "cell": 200,
+      "sourceCell": 97,
+      "slot": 1,
+      "editorTopLeft": [
+        669,
+        73
+      ],
+      "editorAnchor": [
+        -45,
+        109
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10170,
+      "cell": 244,
+      "sourceCell": 97,
+      "slot": 1,
+      "editorTopLeft": [
+        721,
+        73
+      ],
+      "editorAnchor": [
+        -71,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10171,
+      "cell": 246,
+      "sourceCell": 97,
+      "slot": 1,
+      "editorTopLeft": [
+        773,
+        73
+      ],
+      "editorAnchor": [
+        -19,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10172,
+      "cell": 229,
+      "sourceCell": 97,
+      "slot": 1,
+      "editorTopLeft": [
+        825,
+        73
+      ],
+      "editorAnchor": [
+        -201,
+        135
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10173,
+      "cell": 170,
+      "sourceCell": 97,
+      "slot": 1,
+      "editorTopLeft": [
+        877,
+        73
+      ],
+      "editorAnchor": [
+        -305,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10174,
+      "cell": 259,
+      "sourceCell": 97,
+      "slot": 1,
+      "editorTopLeft": [
+        929,
+        73
+      ],
+      "editorAnchor": [
+        -253,
+        161
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10175,
+      "cell": 108,
+      "sourceCell": 104,
+      "slot": 1,
+      "editorTopLeft": [
+        331,
+        86
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10176,
+      "cell": 109,
+      "sourceCell": 105,
+      "slot": 1,
+      "editorTopLeft": [
+        383,
+        86
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10177,
+      "cell": 110,
+      "sourceCell": 106,
+      "slot": 1,
+      "editorTopLeft": [
+        435,
+        86
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10178,
+      "cell": 111,
+      "sourceCell": 107,
+      "slot": 1,
+      "editorTopLeft": [
+        487,
+        86
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10179,
+      "cell": 126,
+      "sourceCell": 108,
+      "slot": 1,
+      "editorTopLeft": [
+        539,
+        86
+      ],
+      "editorAnchor": [
+        7,
+        31
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "9ce95ea735e1b099ce80552dfb0f0af56f374aa8ecdf5bab7923189edb0006bb",
+      "gfxId": 10466,
+      "legacyGfxId": 10180,
+      "cell": 155,
+      "sourceCell": 108,
+      "slot": 1,
+      "editorTopLeft": [
+        504,
+        51
+      ],
+      "editorAnchor": [
+        42,
+        92
+      ],
+      "source": {
+        "elementId": 76231,
+        "gfxId": 54489,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10181,
+      "cell": 199,
+      "sourceCell": 109,
+      "slot": 1,
+      "editorTopLeft": [
+        591,
+        86
+      ],
+      "editorAnchor": [
+        -19,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10182,
+      "cell": 214,
+      "sourceCell": 110,
+      "slot": 1,
+      "editorTopLeft": [
+        643,
+        86
+      ],
+      "editorAnchor": [
+        -45,
+        109
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10183,
+      "cell": 260,
+      "sourceCell": 111,
+      "slot": 1,
+      "editorTopLeft": [
+        695,
+        86
+      ],
+      "editorAnchor": [
+        33,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10184,
+      "cell": 274,
+      "sourceCell": 111,
+      "slot": 1,
+      "editorTopLeft": [
+        747,
+        86
+      ],
+      "editorAnchor": [
+        -45,
+        161
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10185,
+      "cell": 275,
+      "sourceCell": 111,
+      "slot": 1,
+      "editorTopLeft": [
+        799,
+        86
+      ],
+      "editorAnchor": [
+        -45,
+        161
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10186,
+      "cell": 289,
+      "sourceCell": 111,
+      "slot": 1,
+      "editorTopLeft": [
+        851,
+        86
+      ],
+      "editorAnchor": [
+        -123,
+        174
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10187,
+      "cell": 273,
+      "sourceCell": 111,
+      "slot": 1,
+      "editorTopLeft": [
+        903,
+        86
+      ],
+      "editorAnchor": [
+        -253,
+        161
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10188,
+      "cell": 288,
+      "sourceCell": 111,
+      "slot": 1,
+      "editorTopLeft": [
+        955,
+        86
+      ],
+      "editorAnchor": [
+        -279,
+        174
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "6fb494dee8ee5e6c551ba8f1e316d8368191cc11a38ec83c99a19432b2a4d0f4",
+      "gfxId": 10458,
+      "legacyGfxId": 10189,
+      "cell": 305,
+      "sourceCell": 112,
+      "slot": 1,
+      "editorTopLeft": [
+        -175,
+        77
+      ],
+      "editorAnchor": [
+        227,
+        209
+      ],
+      "source": {
+        "elementId": 69735,
+        "gfxId": 50518,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "b5f44dcd6b8a0e89836c7daeff24749ff455fcd7fe184ed7cca6d5dd0dd5d6e4",
+      "gfxId": 10455,
+      "legacyGfxId": 10190,
+      "cell": 319,
+      "sourceCell": 112,
+      "slot": 1,
+      "editorTopLeft": [
+        -128,
+        104
+      ],
+      "editorAnchor": [
+        154,
+        195
+      ],
+      "source": {
+        "elementId": 69738,
+        "gfxId": 50521,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "899c0a7223f82f29fc2505c091a19435d13a5af8b460bacc5b715420694595ec",
+      "gfxId": 10467,
+      "legacyGfxId": 10191,
+      "cell": 149,
+      "sourceCell": 116,
+      "slot": 1,
+      "editorTopLeft": [
+        194,
+        106
+      ],
+      "editorAnchor": [
+        40,
+        37
+      ],
+      "source": {
+        "elementId": 69739,
+        "gfxId": 50522,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10192,
+      "cell": 122,
+      "sourceCell": 118,
+      "slot": 1,
+      "editorTopLeft": [
+        305,
+        99
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10193,
+      "cell": 123,
+      "sourceCell": 119,
+      "slot": 1,
+      "editorTopLeft": [
+        357,
+        99
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10194,
+      "cell": 124,
+      "sourceCell": 120,
+      "slot": 1,
+      "editorTopLeft": [
+        409,
+        99
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10195,
+      "cell": 125,
+      "sourceCell": 121,
+      "slot": 1,
+      "editorTopLeft": [
+        461,
+        99
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10196,
+      "cell": 140,
+      "sourceCell": 122,
+      "slot": 1,
+      "editorTopLeft": [
+        513,
+        99
+      ],
+      "editorAnchor": [
+        7,
+        31
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10197,
+      "cell": 184,
+      "sourceCell": 123,
+      "slot": 1,
+      "editorTopLeft": [
+        565,
+        99
+      ],
+      "editorAnchor": [
+        -19,
+        70
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10198,
+      "cell": 243,
+      "sourceCell": 124,
+      "slot": 1,
+      "editorTopLeft": [
+        617,
+        99
+      ],
+      "editorAnchor": [
+        -19,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10199,
+      "cell": 258,
+      "sourceCell": 125,
+      "slot": 1,
+      "editorTopLeft": [
+        669,
+        99
+      ],
+      "editorAnchor": [
+        -45,
+        135
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10200,
+      "cell": 303,
+      "sourceCell": 125,
+      "slot": 1,
+      "editorTopLeft": [
+        773,
+        99
+      ],
+      "editorAnchor": [
+        -71,
+        174
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10201,
+      "cell": 228,
+      "sourceCell": 125,
+      "slot": 1,
+      "editorTopLeft": [
+        825,
+        99
+      ],
+      "editorAnchor": [
+        -253,
+        109
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10202,
+      "cell": 287,
+      "sourceCell": 125,
+      "slot": 1,
+      "editorTopLeft": [
+        877,
+        99
+      ],
+      "editorAnchor": [
+        -253,
+        161
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10203,
+      "cell": 302,
+      "sourceCell": 125,
+      "slot": 1,
+      "editorTopLeft": [
+        929,
+        99
+      ],
+      "editorAnchor": [
+        -279,
+        174
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10204,
+      "cell": 136,
+      "sourceCell": 131,
+      "slot": 1,
+      "editorTopLeft": [
+        279,
+        112
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10205,
+      "cell": 137,
+      "sourceCell": 132,
+      "slot": 1,
+      "editorTopLeft": [
+        331,
+        112
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10206,
+      "cell": 138,
+      "sourceCell": 133,
+      "slot": 1,
+      "editorTopLeft": [
+        383,
+        112
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10207,
+      "cell": 139,
+      "sourceCell": 134,
+      "slot": 1,
+      "editorTopLeft": [
+        435,
+        112
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10208,
+      "cell": 169,
+      "sourceCell": 135,
+      "slot": 1,
+      "editorTopLeft": [
+        487,
+        112
+      ],
+      "editorAnchor": [
+        33,
+        44
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10209,
+      "cell": 213,
+      "sourceCell": 136,
+      "slot": 1,
+      "editorTopLeft": [
+        539,
+        112
+      ],
+      "editorAnchor": [
+        7,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10210,
+      "cell": 198,
+      "sourceCell": 137,
+      "slot": 1,
+      "editorTopLeft": [
+        591,
+        112
+      ],
+      "editorAnchor": [
+        -71,
+        70
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10211,
+      "cell": 272,
+      "sourceCell": 138,
+      "slot": 1,
+      "editorTopLeft": [
+        643,
+        112
+      ],
+      "editorAnchor": [
+        -45,
+        135
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10212,
+      "cell": 304,
+      "sourceCell": 139,
+      "slot": 1,
+      "editorTopLeft": [
+        799,
+        112
+      ],
+      "editorAnchor": [
+        -45,
+        161
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10213,
+      "cell": 318,
+      "sourceCell": 139,
+      "slot": 1,
+      "editorTopLeft": [
+        851,
+        112
+      ],
+      "editorAnchor": [
+        -123,
+        174
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10214,
+      "cell": 317,
+      "sourceCell": 139,
+      "slot": 1,
+      "editorTopLeft": [
+        903,
+        112
+      ],
+      "editorAnchor": [
+        -227,
+        174
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10215,
+      "cell": 332,
+      "sourceCell": 139,
+      "slot": 1,
+      "editorTopLeft": [
+        955,
+        112
+      ],
+      "editorAnchor": [
+        -253,
+        187
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bd6b02503697ce5e70fd03aa1a27d0f8236a28c0cce7ea5745fa7b699140c80d",
+      "gfxId": 10468,
+      "legacyGfxId": 10216,
+      "cell": 306,
+      "sourceCell": 140,
+      "slot": 1,
+      "editorTopLeft": [
+        -353,
+        229
+      ],
+      "editorAnchor": [
+        457,
+        57
+      ],
+      "source": {
+        "elementId": 45731,
+        "gfxId": 31756,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10217,
+      "cell": 151,
+      "sourceCell": 146,
+      "slot": 1,
+      "editorTopLeft": [
+        305,
+        125
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10218,
+      "cell": 152,
+      "sourceCell": 147,
+      "slot": 1,
+      "editorTopLeft": [
+        357,
+        125
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10219,
+      "cell": 153,
+      "sourceCell": 148,
+      "slot": 1,
+      "editorTopLeft": [
+        409,
+        125
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10220,
+      "cell": 154,
+      "sourceCell": 149,
+      "slot": 1,
+      "editorTopLeft": [
+        461,
+        125
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10221,
+      "cell": 183,
+      "sourceCell": 150,
+      "slot": 1,
+      "editorTopLeft": [
+        513,
+        125
+      ],
+      "editorAnchor": [
+        -19,
+        44
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10222,
+      "cell": 242,
+      "sourceCell": 151,
+      "slot": 1,
+      "editorTopLeft": [
+        565,
+        125
+      ],
+      "editorAnchor": [
+        -19,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "424dad5d39d6baa3c52998bca1fdafc3ff7b4917259c51500ea9e64a615a2b31",
+      "gfxId": 10469,
+      "legacyGfxId": 10223,
+      "cell": 257,
+      "sourceCell": 151,
+      "slot": 1,
+      "editorTopLeft": [
+        590,
+        138
+      ],
+      "editorAnchor": [
+        -18,
+        96
+      ],
+      "source": {
+        "elementId": 75904,
+        "gfxId": 54299,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10224,
+      "cell": 301,
+      "sourceCell": 152,
+      "slot": 1,
+      "editorTopLeft": [
+        617,
+        125
+      ],
+      "editorAnchor": [
+        -19,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "ed06efaec617b7603ae1e8e6227f05b518a85e392e9d383feb132444e942ef14",
+      "gfxId": 10454,
+      "legacyGfxId": 10225,
+      "cell": 316,
+      "sourceCell": 153,
+      "slot": 1,
+      "editorTopLeft": [
+        648,
+        129
+      ],
+      "editorAnchor": [
+        -24,
+        157
+      ],
+      "source": {
+        "elementId": 69734,
+        "gfxId": 50517,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "4f0615a794f947e1776959606b439b4b2e74b1e6ad5df4a15488d634cc11604a",
+      "gfxId": 10453,
+      "legacyGfxId": 10226,
+      "cell": 331,
+      "sourceCell": 153,
+      "slot": 1,
+      "editorTopLeft": [
+        700,
+        103
+      ],
+      "editorAnchor": [
+        -50,
+        196
+      ],
+      "source": {
+        "elementId": 69728,
+        "gfxId": 50511,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "6fb494dee8ee5e6c551ba8f1e316d8368191cc11a38ec83c99a19432b2a4d0f4",
+      "gfxId": 10458,
+      "legacyGfxId": 10227,
+      "cell": 333,
+      "sourceCell": 153,
+      "slot": 1,
+      "editorTopLeft": [
+        761,
+        129
+      ],
+      "editorAnchor": [
+        -7,
+        170
+      ],
+      "source": {
+        "elementId": 69735,
+        "gfxId": 50518,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10228,
+      "cell": 346,
+      "sourceCell": 153,
+      "slot": 1,
+      "editorTopLeft": [
+        825,
+        125
+      ],
+      "editorAnchor": [
+        -149,
+        187
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10229,
+      "cell": 347,
+      "sourceCell": 153,
+      "slot": 1,
+      "editorTopLeft": [
+        877,
+        125
+      ],
+      "editorAnchor": [
+        -149,
+        187
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10230,
+      "cell": 286,
+      "sourceCell": 153,
+      "slot": 1,
+      "editorTopLeft": [
+        929,
+        125
+      ],
+      "editorAnchor": [
+        -357,
+        135
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "4f0615a794f947e1776959606b439b4b2e74b1e6ad5df4a15488d634cc11604a",
+      "gfxId": 10453,
+      "legacyGfxId": 10231,
+      "cell": 361,
+      "sourceCell": 153,
+      "slot": 1,
+      "editorTopLeft": [
+        960,
+        129
+      ],
+      "editorAnchor": [
+        -258,
+        196
+      ],
+      "source": {
+        "elementId": 69728,
+        "gfxId": 50511,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10232,
+      "cell": 292,
+      "sourceCell": 154,
+      "slot": 1,
+      "editorTopLeft": [
+        -298,
+        52
+      ],
+      "editorAnchor": [
+        428,
+        221
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10233,
+      "cell": 166,
+      "sourceCell": 160,
+      "slot": 1,
+      "editorTopLeft": [
+        331,
+        138
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10234,
+      "cell": 167,
+      "sourceCell": 161,
+      "slot": 1,
+      "editorTopLeft": [
+        383,
+        138
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10235,
+      "cell": 168,
+      "sourceCell": 162,
+      "slot": 1,
+      "editorTopLeft": [
+        435,
+        138
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10236,
+      "cell": 212,
+      "sourceCell": 163,
+      "slot": 1,
+      "editorTopLeft": [
+        487,
+        138
+      ],
+      "editorAnchor": [
+        7,
+        57
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10237,
+      "cell": 227,
+      "sourceCell": 164,
+      "slot": 1,
+      "editorTopLeft": [
+        539,
+        138
+      ],
+      "editorAnchor": [
+        -19,
+        70
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10238,
+      "cell": 271,
+      "sourceCell": 165,
+      "slot": 1,
+      "editorTopLeft": [
+        591,
+        138
+      ],
+      "editorAnchor": [
+        -45,
+        109
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10239,
+      "cell": 362,
+      "sourceCell": 167,
+      "slot": 1,
+      "editorTopLeft": [
+        851,
+        138
+      ],
+      "editorAnchor": [
+        -97,
+        187
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10240,
+      "cell": 376,
+      "sourceCell": 167,
+      "slot": 1,
+      "editorTopLeft": [
+        903,
+        138
+      ],
+      "editorAnchor": [
+        -175,
+        200
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "6fb494dee8ee5e6c551ba8f1e316d8368191cc11a38ec83c99a19432b2a4d0f4",
+      "gfxId": 10458,
+      "legacyGfxId": 10241,
+      "cell": 179,
+      "sourceCell": 173,
+      "slot": 1,
+      "editorTopLeft": [
+        241,
+        129
+      ],
+      "editorAnchor": [
+        45,
+        40
+      ],
+      "source": {
+        "elementId": 69735,
+        "gfxId": 50518,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10242,
+      "cell": 181,
+      "sourceCell": 175,
+      "slot": 1,
+      "editorTopLeft": [
+        357,
+        151
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10243,
+      "cell": 182,
+      "sourceCell": 176,
+      "slot": 1,
+      "editorTopLeft": [
+        409,
+        151
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10244,
+      "cell": 197,
+      "sourceCell": 177,
+      "slot": 1,
+      "editorTopLeft": [
+        461,
+        151
+      ],
+      "editorAnchor": [
+        7,
+        31
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10245,
+      "cell": 256,
+      "sourceCell": 178,
+      "slot": 1,
+      "editorTopLeft": [
+        513,
+        151
+      ],
+      "editorAnchor": [
+        7,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10246,
+      "cell": 241,
+      "sourceCell": 179,
+      "slot": 1,
+      "editorTopLeft": [
+        565,
+        151
+      ],
+      "editorAnchor": [
+        -71,
+        70
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf33b3540e6942aa96c6e06c0eaf1dd4e5b98e09b23cbb22a07c9a071703d8f5",
+      "gfxId": 10470,
+      "legacyGfxId": 10247,
+      "cell": 330,
+      "sourceCell": 180,
+      "slot": 1,
+      "editorTopLeft": [
+        597,
+        154
+      ],
+      "editorAnchor": [
+        1,
+        145
+      ],
+      "source": {
+        "elementId": 69729,
+        "gfxId": 50512,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10248,
+      "cell": 345,
+      "sourceCell": 181,
+      "slot": 1,
+      "editorTopLeft": [
+        877,
+        151
+      ],
+      "editorAnchor": [
+        -253,
+        161
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "ed06efaec617b7603ae1e8e6227f05b518a85e392e9d383feb132444e942ef14",
+      "gfxId": 10454,
+      "legacyGfxId": 10249,
+      "cell": 360,
+      "sourceCell": 181,
+      "slot": 1,
+      "editorTopLeft": [
+        908,
+        155
+      ],
+      "editorAnchor": [
+        -258,
+        170
+      ],
+      "source": {
+        "elementId": 69734,
+        "gfxId": 50517,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "f928001984e1722ec8d833f83c66188fb0264a9f88193d163d48f6fe6a7d8f4a",
+      "gfxId": 10471,
+      "legacyGfxId": 10250,
+      "cell": 320,
+      "sourceCell": 182,
+      "slot": 1,
+      "editorTopLeft": [
+        -314,
+        98
+      ],
+      "editorAnchor": [
+        392,
+        201
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10251,
+      "cell": 196,
+      "sourceCell": 189,
+      "slot": 1,
+      "editorTopLeft": [
+        383,
+        164
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10252,
+      "cell": 226,
+      "sourceCell": 190,
+      "slot": 1,
+      "editorTopLeft": [
+        435,
+        164
+      ],
+      "editorAnchor": [
+        33,
+        44
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10253,
+      "cell": 270,
+      "sourceCell": 191,
+      "slot": 1,
+      "editorTopLeft": [
+        487,
+        164
+      ],
+      "editorAnchor": [
+        7,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10254,
+      "cell": 285,
+      "sourceCell": 192,
+      "slot": 1,
+      "editorTopLeft": [
+        539,
+        164
+      ],
+      "editorAnchor": [
+        -19,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "8d8cc404910ec661940cb99b5724309461490cd4efe77338267ac6420371358f",
+      "gfxId": 10456,
+      "legacyGfxId": 10255,
+      "cell": 375,
+      "sourceCell": 195,
+      "slot": 1,
+      "editorTopLeft": [
+        697,
+        142
+      ],
+      "editorAnchor": [
+        -21,
+        196
+      ],
+      "source": {
+        "elementId": 68331,
+        "gfxId": 50188,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "899c0a7223f82f29fc2505c091a19435d13a5af8b460bacc5b715420694595ec",
+      "gfxId": 10467,
+      "legacyGfxId": 10256,
+      "cell": 208,
+      "sourceCell": 201,
+      "slot": 1,
+      "editorTopLeft": [
+        246,
+        184
+      ],
+      "editorAnchor": [
+        40,
+        11
+      ],
+      "source": {
+        "elementId": 69739,
+        "gfxId": 50522,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "32c9f464f37dd4807995615c460a949089a46e1b03796f8618ac4c11a2be61b9",
+      "gfxId": 10462,
+      "legacyGfxId": 10257,
+      "cell": 209,
+      "sourceCell": 202,
+      "slot": 1,
+      "editorTopLeft": [
+        289,
+        155
+      ],
+      "editorAnchor": [
+        49,
+        40
+      ],
+      "source": {
+        "elementId": 69731,
+        "gfxId": 50514,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10258,
+      "cell": 210,
+      "sourceCell": 203,
+      "slot": 1,
+      "editorTopLeft": [
+        357,
+        177
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "7c422d6a8e93a8931ffc7c2c45051ba96e82a9765bcfbedfec1e056ca71906cb",
+      "gfxId": 10472,
+      "legacyGfxId": 10259,
+      "cell": 239,
+      "sourceCell": 203,
+      "slot": 1,
+      "editorTopLeft": [
+        353,
+        37
+      ],
+      "editorAnchor": [
+        37,
+        184
+      ],
+      "source": {
+        "elementId": 76036,
+        "gfxId": 54347,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10260,
+      "cell": 211,
+      "sourceCell": 204,
+      "slot": 1,
+      "editorTopLeft": [
+        409,
+        177
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10261,
+      "cell": 255,
+      "sourceCell": 205,
+      "slot": 1,
+      "editorTopLeft": [
+        461,
+        177
+      ],
+      "editorAnchor": [
+        7,
+        57
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10262,
+      "cell": 300,
+      "sourceCell": 206,
+      "slot": 1,
+      "editorTopLeft": [
+        513,
+        177
+      ],
+      "editorAnchor": [
+        33,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10263,
+      "cell": 315,
+      "sourceCell": 207,
+      "slot": 1,
+      "editorTopLeft": [
+        565,
+        177
+      ],
+      "editorAnchor": [
+        7,
+        109
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "8d8cc404910ec661940cb99b5724309461490cd4efe77338267ac6420371358f",
+      "gfxId": 10456,
+      "legacyGfxId": 10264,
+      "cell": 359,
+      "sourceCell": 208,
+      "slot": 1,
+      "editorTopLeft": [
+        619,
+        155
+      ],
+      "editorAnchor": [
+        -21,
+        170
+      ],
+      "source": {
+        "elementId": 68331,
+        "gfxId": 50188,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bcb51e3b4f384ee37a40e174e74a2884ccffa0bb83da5705714ba1fe8df6f3cd",
+      "gfxId": 10473,
+      "legacyGfxId": 10265,
+      "cell": 390,
+      "sourceCell": 209,
+      "slot": 1,
+      "editorTopLeft": [
+        648,
+        186
+      ],
+      "editorAnchor": [
+        54,
+        165
+      ],
+      "source": {
+        "elementId": 69733,
+        "gfxId": 50516,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "8d8cc404910ec661940cb99b5724309461490cd4efe77338267ac6420371358f",
+      "gfxId": 10456,
+      "legacyGfxId": 10266,
+      "cell": 374,
+      "sourceCell": 209,
+      "slot": 1,
+      "editorTopLeft": [
+        671,
+        155
+      ],
+      "editorAnchor": [
+        -47,
+        183
+      ],
+      "source": {
+        "elementId": 68331,
+        "gfxId": 50188,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "6fb494dee8ee5e6c551ba8f1e316d8368191cc11a38ec83c99a19432b2a4d0f4",
+      "gfxId": 10458,
+      "legacyGfxId": 10267,
+      "cell": 389,
+      "sourceCell": 209,
+      "slot": 1,
+      "editorTopLeft": [
+        813,
+        155
+      ],
+      "editorAnchor": [
+        -163,
+        196
+      ],
+      "source": {
+        "elementId": 69735,
+        "gfxId": 50518,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "b5f44dcd6b8a0e89836c7daeff24749ff455fcd7fe184ed7cca6d5dd0dd5d6e4",
+      "gfxId": 10455,
+      "legacyGfxId": 10268,
+      "cell": 391,
+      "sourceCell": 209,
+      "slot": 1,
+      "editorTopLeft": [
+        860,
+        182
+      ],
+      "editorAnchor": [
+        -106,
+        169
+      ],
+      "source": {
+        "elementId": 69738,
+        "gfxId": 50521,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "d0793aacb7b48c3b6bf7d4782489b30ca6db6c9b95111f08e7cc7ed85dffb623",
+      "gfxId": 10474,
+      "legacyGfxId": 10269,
+      "cell": 334,
+      "sourceCell": 210,
+      "slot": 1,
+      "editorTopLeft": [
+        -315,
+        257
+      ],
+      "editorAnchor": [
+        367,
+        55
+      ],
+      "source": {
+        "elementId": 45778,
+        "gfxId": 31758,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10270,
+      "cell": 221,
+      "sourceCell": 213,
+      "slot": 1,
+      "editorTopLeft": [
+        118,
+        104
+      ],
+      "editorAnchor": [
+        90,
+        104
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10271,
+      "cell": 224,
+      "sourceCell": 216,
+      "slot": 1,
+      "editorTopLeft": [
+        331,
+        190
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10272,
+      "cell": 225,
+      "sourceCell": 217,
+      "slot": 1,
+      "editorTopLeft": [
+        383,
+        190
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10273,
+      "cell": 240,
+      "sourceCell": 218,
+      "slot": 1,
+      "editorTopLeft": [
+        435,
+        190
+      ],
+      "editorAnchor": [
+        7,
+        31
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10274,
+      "cell": 299,
+      "sourceCell": 219,
+      "slot": 1,
+      "editorTopLeft": [
+        487,
+        190
+      ],
+      "editorAnchor": [
+        7,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10275,
+      "cell": 314,
+      "sourceCell": 220,
+      "slot": 1,
+      "editorTopLeft": [
+        539,
+        190
+      ],
+      "editorAnchor": [
+        -19,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10276,
+      "cell": 344,
+      "sourceCell": 221,
+      "slot": 1,
+      "editorTopLeft": [
+        591,
+        190
+      ],
+      "editorAnchor": [
+        -19,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "8d8cc404910ec661940cb99b5724309461490cd4efe77338267ac6420371358f",
+      "gfxId": 10456,
+      "legacyGfxId": 10277,
+      "cell": 238,
+      "sourceCell": 230,
+      "slot": 1,
+      "editorTopLeft": [
+        307,
+        181
+      ],
+      "editorAnchor": [
+        31,
+        40
+      ],
+      "source": {
+        "elementId": 68331,
+        "gfxId": 50188,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10278,
+      "cell": 268,
+      "sourceCell": 231,
+      "slot": 1,
+      "editorTopLeft": [
+        357,
+        203
+      ],
+      "editorAnchor": [
+        33,
+        44
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10279,
+      "cell": 269,
+      "sourceCell": 232,
+      "slot": 1,
+      "editorTopLeft": [
+        409,
+        203
+      ],
+      "editorAnchor": [
+        33,
+        44
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10280,
+      "cell": 284,
+      "sourceCell": 233,
+      "slot": 1,
+      "editorTopLeft": [
+        461,
+        203
+      ],
+      "editorAnchor": [
+        7,
+        57
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10281,
+      "cell": 329,
+      "sourceCell": 234,
+      "slot": 1,
+      "editorTopLeft": [
+        513,
+        203
+      ],
+      "editorAnchor": [
+        33,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "1948aa153caf3be29bf9df71321c3f83132821d6b44fca1f07a89a3f574eb4f4",
+      "gfxId": 10475,
+      "legacyGfxId": 10282,
+      "cell": 328,
+      "sourceCell": 234,
+      "slot": 1,
+      "editorTopLeft": [
+        528,
+        114
+      ],
+      "editorAnchor": [
+        -34,
+        185
+      ],
+      "source": {
+        "elementId": 76033,
+        "gfxId": 54344,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10283,
+      "cell": 358,
+      "sourceCell": 235,
+      "slot": 1,
+      "editorTopLeft": [
+        565,
+        203
+      ],
+      "editorAnchor": [
+        -19,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10284,
+      "cell": 388,
+      "sourceCell": 236,
+      "slot": 1,
+      "editorTopLeft": [
+        617,
+        203
+      ],
+      "editorAnchor": [
+        -19,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "8d8cc404910ec661940cb99b5724309461490cd4efe77338267ac6420371358f",
+      "gfxId": 10456,
+      "legacyGfxId": 10285,
+      "cell": 373,
+      "sourceCell": 236,
+      "slot": 1,
+      "editorTopLeft": [
+        619,
+        181
+      ],
+      "editorAnchor": [
+        -47,
+        157
+      ],
+      "source": {
+        "elementId": 68331,
+        "gfxId": 50188,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "221cfa4c4fba0cfa1707cb9166133209a307092c2c120bf9cecb42575a78cf6d",
+      "gfxId": 10476,
+      "legacyGfxId": 10286,
+      "cell": 404,
+      "sourceCell": 237,
+      "slot": 1,
+      "editorTopLeft": [
+        700,
+        213
+      ],
+      "editorAnchor": [
+        -24,
+        151
+      ],
+      "source": {
+        "elementId": 69737,
+        "gfxId": 50520,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "f928001984e1722ec8d833f83c66188fb0264a9f88193d163d48f6fe6a7d8f4a",
+      "gfxId": 10471,
+      "legacyGfxId": 10287,
+      "cell": 335,
+      "sourceCell": 238,
+      "slot": 1,
+      "editorTopLeft": [
+        -158,
+        150
+      ],
+      "editorAnchor": [
+        262,
+        162
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10288,
+      "cell": 254,
+      "sourceCell": 245,
+      "slot": 1,
+      "editorTopLeft": [
+        383,
+        216
+      ],
+      "editorAnchor": [
+        33,
+        18
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10289,
+      "cell": 298,
+      "sourceCell": 246,
+      "slot": 1,
+      "editorTopLeft": [
+        435,
+        216
+      ],
+      "editorAnchor": [
+        7,
+        57
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10290,
+      "cell": 313,
+      "sourceCell": 247,
+      "slot": 1,
+      "editorTopLeft": [
+        487,
+        216
+      ],
+      "editorAnchor": [
+        -19,
+        70
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10291,
+      "cell": 343,
+      "sourceCell": 248,
+      "slot": 1,
+      "editorTopLeft": [
+        539,
+        216
+      ],
+      "editorAnchor": [
+        -19,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10292,
+      "cell": 403,
+      "sourceCell": 249,
+      "slot": 1,
+      "editorTopLeft": [
+        591,
+        216
+      ],
+      "editorAnchor": [
+        33,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10293,
+      "cell": 405,
+      "sourceCell": 250,
+      "slot": 1,
+      "editorTopLeft": [
+        643,
+        216
+      ],
+      "editorAnchor": [
+        85,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "1554be05e1efebe30b0dad348648f6c437aedcf081f9b995b2b5d175e801d0b0",
+      "gfxId": 10477,
+      "legacyGfxId": 10294,
+      "cell": 419,
+      "sourceCell": 251,
+      "slot": 1,
+      "editorTopLeft": [
+        674,
+        150
+      ],
+      "editorAnchor": [
+        28,
+        227
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "f928001984e1722ec8d833f83c66188fb0264a9f88193d163d48f6fe6a7d8f4a",
+      "gfxId": 10471,
+      "legacyGfxId": 10295,
+      "cell": 278,
+      "sourceCell": 254,
+      "slot": 1,
+      "editorTopLeft": [
+        24,
+        163
+      ],
+      "editorAnchor": [
+        132,
+        97
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "6fb494dee8ee5e6c551ba8f1e316d8368191cc11a38ec83c99a19432b2a4d0f4",
+      "gfxId": 10458,
+      "legacyGfxId": 10296,
+      "cell": 267,
+      "sourceCell": 258,
+      "slot": 1,
+      "editorTopLeft": [
+        293,
+        207
+      ],
+      "editorAnchor": [
+        45,
+        40
+      ],
+      "source": {
+        "elementId": 69735,
+        "gfxId": 50518,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10297,
+      "cell": 283,
+      "sourceCell": 260,
+      "slot": 1,
+      "editorTopLeft": [
+        409,
+        229
+      ],
+      "editorAnchor": [
+        7,
+        31
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10298,
+      "cell": 342,
+      "sourceCell": 261,
+      "slot": 1,
+      "editorTopLeft": [
+        461,
+        229
+      ],
+      "editorAnchor": [
+        7,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10299,
+      "cell": 357,
+      "sourceCell": 262,
+      "slot": 1,
+      "editorTopLeft": [
+        513,
+        229
+      ],
+      "editorAnchor": [
+        -19,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10300,
+      "cell": 387,
+      "sourceCell": 263,
+      "slot": 1,
+      "editorTopLeft": [
+        565,
+        229
+      ],
+      "editorAnchor": [
+        -19,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10301,
+      "cell": 418,
+      "sourceCell": 264,
+      "slot": 1,
+      "editorTopLeft": [
+        617,
+        229
+      ],
+      "editorAnchor": [
+        33,
+        148
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "ed06efaec617b7603ae1e8e6227f05b518a85e392e9d383feb132444e942ef14",
+      "gfxId": 10454,
+      "legacyGfxId": 10302,
+      "cell": 420,
+      "sourceCell": 265,
+      "slot": 1,
+      "editorTopLeft": [
+        648,
+        233
+      ],
+      "editorAnchor": [
+        106,
+        144
+      ],
+      "source": {
+        "elementId": 69734,
+        "gfxId": 50517,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10303,
+      "cell": 433,
+      "sourceCell": 265,
+      "slot": 1,
+      "editorTopLeft": [
+        664,
+        143
+      ],
+      "editorAnchor": [
+        12,
+        247
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10304,
+      "cell": 348,
+      "sourceCell": 266,
+      "slot": 1,
+      "editorTopLeft": [
+        -90,
+        156
+      ],
+      "editorAnchor": [
+        116,
+        169
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "8d8cc404910ec661940cb99b5724309461490cd4efe77338267ac6420371358f",
+      "gfxId": 10456,
+      "legacyGfxId": 10305,
+      "cell": 281,
+      "sourceCell": 271,
+      "slot": 1,
+      "editorTopLeft": [
+        281,
+        220
+      ],
+      "editorAnchor": [
+        31,
+        40
+      ],
+      "source": {
+        "elementId": 68331,
+        "gfxId": 50188,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10306,
+      "cell": 327,
+      "sourceCell": 274,
+      "slot": 1,
+      "editorTopLeft": [
+        435,
+        242
+      ],
+      "editorAnchor": [
+        7,
+        57
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10307,
+      "cell": 372,
+      "sourceCell": 275,
+      "slot": 1,
+      "editorTopLeft": [
+        487,
+        242
+      ],
+      "editorAnchor": [
+        33,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10308,
+      "cell": 402,
+      "sourceCell": 276,
+      "slot": 1,
+      "editorTopLeft": [
+        539,
+        242
+      ],
+      "editorAnchor": [
+        33,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10309,
+      "cell": 417,
+      "sourceCell": 277,
+      "slot": 1,
+      "editorTopLeft": [
+        591,
+        242
+      ],
+      "editorAnchor": [
+        7,
+        135
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "d0bd7cb0a64e62092a8b2cca35521b33eecf8d2b4f29e22f7c1bb8371a8978ca",
+      "gfxId": 10478,
+      "legacyGfxId": 10310,
+      "cell": 432,
+      "sourceCell": 277,
+      "slot": 1,
+      "editorTopLeft": [
+        616,
+        244
+      ],
+      "editorAnchor": [
+        8,
+        146
+      ],
+      "source": {
+        "elementId": 31230,
+        "gfxId": 17907,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "8d8cc404910ec661940cb99b5724309461490cd4efe77338267ac6420371358f",
+      "gfxId": 10456,
+      "legacyGfxId": 10311,
+      "cell": 434,
+      "sourceCell": 278,
+      "slot": 1,
+      "editorTopLeft": [
+        645,
+        220
+      ],
+      "editorAnchor": [
+        83,
+        170
+      ],
+      "source": {
+        "elementId": 68331,
+        "gfxId": 50188,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10312,
+      "cell": 363,
+      "sourceCell": 280,
+      "slot": 1,
+      "editorTopLeft": [
+        -168,
+        169
+      ],
+      "editorAnchor": [
+        220,
+        169
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "f928001984e1722ec8d833f83c66188fb0264a9f88193d163d48f6fe6a7d8f4a",
+      "gfxId": 10471,
+      "legacyGfxId": 10313,
+      "cell": 349,
+      "sourceCell": 280,
+      "slot": 1,
+      "editorTopLeft": [
+        -80,
+        189
+      ],
+      "editorAnchor": [
+        158,
+        136
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "6fb494dee8ee5e6c551ba8f1e316d8368191cc11a38ec83c99a19432b2a4d0f4",
+      "gfxId": 10458,
+      "legacyGfxId": 10314,
+      "cell": 297,
+      "sourceCell": 287,
+      "slot": 1,
+      "editorTopLeft": [
+        345,
+        233
+      ],
+      "editorAnchor": [
+        45,
+        40
+      ],
+      "source": {
+        "elementId": 69735,
+        "gfxId": 50518,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10315,
+      "cell": 371,
+      "sourceCell": 289,
+      "slot": 1,
+      "editorTopLeft": [
+        461,
+        255
+      ],
+      "editorAnchor": [
+        7,
+        83
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10316,
+      "cell": 386,
+      "sourceCell": 290,
+      "slot": 1,
+      "editorTopLeft": [
+        513,
+        255
+      ],
+      "editorAnchor": [
+        -19,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10317,
+      "cell": 416,
+      "sourceCell": 291,
+      "slot": 1,
+      "editorTopLeft": [
+        565,
+        255
+      ],
+      "editorAnchor": [
+        -19,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "ed06efaec617b7603ae1e8e6227f05b518a85e392e9d383feb132444e942ef14",
+      "gfxId": 10454,
+      "legacyGfxId": 10318,
+      "cell": 447,
+      "sourceCell": 292,
+      "slot": 1,
+      "editorTopLeft": [
+        596,
+        259
+      ],
+      "editorAnchor": [
+        54,
+        144
+      ],
+      "source": {
+        "elementId": 69734,
+        "gfxId": 50517,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10319,
+      "cell": 448,
+      "sourceCell": 293,
+      "slot": 1,
+      "editorTopLeft": [
+        664,
+        169
+      ],
+      "editorAnchor": [
+        38,
+        234
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "0ea265c4877dc22ebd793a7074973120204f7f9e829f7f0f1d5f693c952cb214",
+      "gfxId": 10479,
+      "legacyGfxId": 10320,
+      "cell": 310,
+      "sourceCell": 299,
+      "slot": 1,
+      "editorTopLeft": [
+        270,
+        251
+      ],
+      "editorAnchor": [
+        42,
+        35
+      ],
+      "source": {
+        "elementId": 68319,
+        "gfxId": 50183,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "05c47833a5f8d88a744d1b1096dc07c4e6f04b05a1c26f59dd47442c14c6e779",
+      "gfxId": 10480,
+      "legacyGfxId": 10321,
+      "cell": 339,
+      "sourceCell": 299,
+      "slot": 1,
+      "editorTopLeft": [
+        253,
+        226
+      ],
+      "editorAnchor": [
+        59,
+        86
+      ],
+      "source": {
+        "elementId": 76458,
+        "gfxId": 54626,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "8d8cc404910ec661940cb99b5724309461490cd4efe77338267ac6420371358f",
+      "gfxId": 10456,
+      "legacyGfxId": 10322,
+      "cell": 311,
+      "sourceCell": 300,
+      "slot": 1,
+      "editorTopLeft": [
+        333,
+        246
+      ],
+      "editorAnchor": [
+        31,
+        40
+      ],
+      "source": {
+        "elementId": 68331,
+        "gfxId": 50188,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10323,
+      "cell": 401,
+      "sourceCell": 303,
+      "slot": 1,
+      "editorTopLeft": [
+        487,
+        268
+      ],
+      "editorAnchor": [
+        33,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10324,
+      "cell": 431,
+      "sourceCell": 304,
+      "slot": 1,
+      "editorTopLeft": [
+        539,
+        268
+      ],
+      "editorAnchor": [
+        33,
+        122
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "f928001984e1722ec8d833f83c66188fb0264a9f88193d163d48f6fe6a7d8f4a",
+      "gfxId": 10471,
+      "legacyGfxId": 10325,
+      "cell": 449,
+      "sourceCell": 307,
+      "slot": 1,
+      "editorTopLeft": [
+        830,
+        202
+      ],
+      "editorAnchor": [
+        -76,
+        201
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10326,
+      "cell": 463,
+      "sourceCell": 307,
+      "slot": 1,
+      "editorTopLeft": [
+        898,
+        182
+      ],
+      "editorAnchor": [
+        -170,
+        234
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10327,
+      "cell": 377,
+      "sourceCell": 308,
+      "slot": 1,
+      "editorTopLeft": [
+        -324,
+        195
+      ],
+      "editorAnchor": [
+        350,
+        156
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "0ea265c4877dc22ebd793a7074973120204f7f9e829f7f0f1d5f693c952cb214",
+      "gfxId": 10479,
+      "legacyGfxId": 10328,
+      "cell": 323,
+      "sourceCell": 312,
+      "slot": 1,
+      "editorTopLeft": [
+        192,
+        264
+      ],
+      "editorAnchor": [
+        42,
+        35
+      ],
+      "source": {
+        "elementId": 68319,
+        "gfxId": 50183,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "05c47833a5f8d88a744d1b1096dc07c4e6f04b05a1c26f59dd47442c14c6e779",
+      "gfxId": 10480,
+      "legacyGfxId": 10329,
+      "cell": 324,
+      "sourceCell": 313,
+      "slot": 1,
+      "editorTopLeft": [
+        233,
+        239
+      ],
+      "editorAnchor": [
+        53,
+        60
+      ],
+      "source": {
+        "elementId": 76458,
+        "gfxId": 54626,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "48452df8e6d22ede0c4511b1c3c11f6f8b67dcaf5654b6fce530b58b84211a59",
+      "gfxId": 10481,
+      "legacyGfxId": 10330,
+      "cell": 325,
+      "sourceCell": 314,
+      "slot": 1,
+      "editorTopLeft": [
+        291,
+        184
+      ],
+      "editorAnchor": [
+        47,
+        115
+      ],
+      "source": {
+        "elementId": 76456,
+        "gfxId": 54624,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "6fb494dee8ee5e6c551ba8f1e316d8368191cc11a38ec83c99a19432b2a4d0f4",
+      "gfxId": 10458,
+      "legacyGfxId": 10331,
+      "cell": 356,
+      "sourceCell": 316,
+      "slot": 1,
+      "editorTopLeft": [
+        397,
+        259
+      ],
+      "editorAnchor": [
+        45,
+        66
+      ],
+      "source": {
+        "elementId": 69735,
+        "gfxId": 50518,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "d54c99fbab9fcf50e3bd85af9af0e8d5bfd4e4b6ff5d363936441fbe9e6445a3",
+      "gfxId": 10463,
+      "legacyGfxId": 10332,
+      "cell": 312,
+      "sourceCell": 316,
+      "slot": 1,
+      "editorTopLeft": [
+        318,
+        119
+      ],
+      "editorAnchor": [
+        98,
+        167
+      ],
+      "source": {
+        "elementId": 76600,
+        "gfxId": 60538,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cffeaf3f49e9a48c8cb567aef54a7f4ceb5a3546cc97662adf2f1129e23eb34e",
+      "gfxId": 10452,
+      "legacyGfxId": 10333,
+      "cell": 415,
+      "sourceCell": 318,
+      "slot": 1,
+      "editorTopLeft": [
+        513,
+        281
+      ],
+      "editorAnchor": [
+        -19,
+        96
+      ],
+      "source": {
+        "elementId": 76005,
+        "gfxId": 54331,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "ed06efaec617b7603ae1e8e6227f05b518a85e392e9d383feb132444e942ef14",
+      "gfxId": 10454,
+      "legacyGfxId": 10334,
+      "cell": 446,
+      "sourceCell": 319,
+      "slot": 1,
+      "editorTopLeft": [
+        544,
+        285
+      ],
+      "editorAnchor": [
+        54,
+        118
+      ],
+      "source": {
+        "elementId": 69734,
+        "gfxId": 50517,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "dc2e4e4691d43b9799a7c2605b47688c0f5bf175e31fdd1e2e578b0e86375050",
+      "gfxId": 10482,
+      "legacyGfxId": 10335,
+      "cell": 462,
+      "sourceCell": 321,
+      "slot": 1,
+      "editorTopLeft": [
+        742,
+        198
+      ],
+      "editorAnchor": [
+        -66,
+        218
+      ],
+      "source": {
+        "elementId": 68334,
+        "gfxId": 50189,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "0ea265c4877dc22ebd793a7074973120204f7f9e829f7f0f1d5f693c952cb214",
+      "gfxId": 10479,
+      "legacyGfxId": 10336,
+      "cell": 337,
+      "sourceCell": 325,
+      "slot": 1,
+      "editorTopLeft": [
+        166,
+        277
+      ],
+      "editorAnchor": [
+        42,
+        35
+      ],
+      "source": {
+        "elementId": 68319,
+        "gfxId": 50183,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "f928001984e1722ec8d833f83c66188fb0264a9f88193d163d48f6fe6a7d8f4a",
+      "gfxId": 10471,
+      "legacyGfxId": 10337,
+      "cell": 477,
+      "sourceCell": 335,
+      "slot": 1,
+      "editorTopLeft": [
+        726,
+        228
+      ],
+      "editorAnchor": [
+        -24,
+        201
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "05c47833a5f8d88a744d1b1096dc07c4e6f04b05a1c26f59dd47442c14c6e779",
+      "gfxId": 10480,
+      "legacyGfxId": 10338,
+      "cell": 352,
+      "sourceCell": 340,
+      "slot": 1,
+      "editorTopLeft": [
+        181,
+        265
+      ],
+      "editorAnchor": [
+        53,
+        60
+      ],
+      "source": {
+        "elementId": 76458,
+        "gfxId": 54626,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "05c47833a5f8d88a744d1b1096dc07c4e6f04b05a1c26f59dd47442c14c6e779",
+      "gfxId": 10480,
+      "legacyGfxId": 10339,
+      "cell": 381,
+      "sourceCell": 340,
+      "slot": 1,
+      "editorTopLeft": [
+        181,
+        265
+      ],
+      "editorAnchor": [
+        53,
+        86
+      ],
+      "source": {
+        "elementId": 76458,
+        "gfxId": 54626,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "859ce59ea26a9b5086cbe56a362e025ca3d7157bcfd765d2db917a9b9d6100a5",
+      "gfxId": 10483,
+      "legacyGfxId": 10340,
+      "cell": 353,
+      "sourceCell": 341,
+      "slot": 1,
+      "editorTopLeft": [
+        239,
+        210
+      ],
+      "editorAnchor": [
+        47,
+        115
+      ],
+      "source": {
+        "elementId": 76457,
+        "gfxId": 54625,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "6fb494dee8ee5e6c551ba8f1e316d8368191cc11a38ec83c99a19432b2a4d0f4",
+      "gfxId": 10458,
+      "legacyGfxId": 10341,
+      "cell": 400,
+      "sourceCell": 345,
+      "slot": 1,
+      "editorTopLeft": [
+        449,
+        285
+      ],
+      "editorAnchor": [
+        19,
+        79
+      ],
+      "source": {
+        "elementId": 69735,
+        "gfxId": 50518,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "b5f44dcd6b8a0e89836c7daeff24749ff455fcd7fe184ed7cca6d5dd0dd5d6e4",
+      "gfxId": 10455,
+      "legacyGfxId": 10342,
+      "cell": 430,
+      "sourceCell": 346,
+      "slot": 1,
+      "editorTopLeft": [
+        496,
+        312
+      ],
+      "editorAnchor": [
+        24,
+        78
+      ],
+      "source": {
+        "elementId": 69738,
+        "gfxId": 50521,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "8d8cc404910ec661940cb99b5724309461490cd4efe77338267ac6420371358f",
+      "gfxId": 10456,
+      "legacyGfxId": 10343,
+      "cell": 445,
+      "sourceCell": 347,
+      "slot": 1,
+      "editorTopLeft": [
+        567,
+        285
+      ],
+      "editorAnchor": [
+        -21,
+        118
+      ],
+      "source": {
+        "elementId": 68331,
+        "gfxId": 50188,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10344,
+      "cell": 368,
+      "sourceCell": 355,
+      "slot": 1,
+      "editorTopLeft": [
+        222,
+        234
+      ],
+      "editorAnchor": [
+        90,
+        104
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "8d8cc404910ec661940cb99b5724309461490cd4efe77338267ac6420371358f",
+      "gfxId": 10456,
+      "legacyGfxId": 10345,
+      "cell": 478,
+      "sourceCell": 363,
+      "slot": 1,
+      "editorTopLeft": [
+        697,
+        298
+      ],
+      "editorAnchor": [
+        57,
+        131
+      ],
+      "source": {
+        "elementId": 68331,
+        "gfxId": 50188,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "0769944f23ffed1bedf5ae5a04b9918429a3bd1cc571225fe19f565ea2dc13b9",
+      "gfxId": 10484,
+      "legacyGfxId": 10346,
+      "cell": 406,
+      "sourceCell": 364,
+      "slot": 1,
+      "editorTopLeft": [
+        -210,
+        138
+      ],
+      "editorAnchor": [
+        236,
+        239
+      ],
+      "source": {
+        "elementId": 68285,
+        "gfxId": 50180,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "03564e0f8ae692f448781b2f0acd7f902bb974f057a02008ba3aaf7e07e441da",
+      "gfxId": 10485,
+      "legacyGfxId": 10347,
+      "cell": 392,
+      "sourceCell": 364,
+      "slot": 1,
+      "editorTopLeft": [
+        -243,
+        75
+      ],
+      "editorAnchor": [
+        295,
+        289
+      ],
+      "source": {
+        "elementId": 46129,
+        "gfxId": 27479,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "859ce59ea26a9b5086cbe56a362e025ca3d7157bcfd765d2db917a9b9d6100a5",
+      "gfxId": 10483,
+      "legacyGfxId": 10348,
+      "cell": 410,
+      "sourceCell": 368,
+      "slot": 1,
+      "editorTopLeft": [
+        187,
+        236
+      ],
+      "editorAnchor": [
+        47,
+        141
+      ],
+      "source": {
+        "elementId": 76457,
+        "gfxId": 54625,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "8d8cc404910ec661940cb99b5724309461490cd4efe77338267ac6420371358f",
+      "gfxId": 10456,
+      "legacyGfxId": 10349,
+      "cell": 429,
+      "sourceCell": 373,
+      "slot": 1,
+      "editorTopLeft": [
+        463,
+        311
+      ],
+      "editorAnchor": [
+        5,
+        79
+      ],
+      "source": {
+        "elementId": 68331,
+        "gfxId": 50188,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "8d8cc404910ec661940cb99b5724309461490cd4efe77338267ac6420371358f",
+      "gfxId": 10456,
+      "legacyGfxId": 10350,
+      "cell": 459,
+      "sourceCell": 374,
+      "slot": 1,
+      "editorTopLeft": [
+        515,
+        311
+      ],
+      "editorAnchor": [
+        5,
+        105
+      ],
+      "source": {
+        "elementId": 68331,
+        "gfxId": 50188,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "0ea265c4877dc22ebd793a7074973120204f7f9e829f7f0f1d5f693c952cb214",
+      "gfxId": 10479,
+      "legacyGfxId": 10351,
+      "cell": 476,
+      "sourceCell": 377,
+      "slot": 1,
+      "editorTopLeft": [
+        712,
+        316
+      ],
+      "editorAnchor": [
+        -62,
+        113
+      ],
+      "source": {
+        "elementId": 68319,
+        "gfxId": 50183,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "8d8cc404910ec661940cb99b5724309461490cd4efe77338267ac6420371358f",
+      "gfxId": 10456,
+      "legacyGfxId": 10352,
+      "cell": 491,
+      "sourceCell": 377,
+      "slot": 1,
+      "editorTopLeft": [
+        723,
+        311
+      ],
+      "editorAnchor": [
+        -47,
+        131
+      ],
+      "source": {
+        "elementId": 68331,
+        "gfxId": 50188,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10353,
+      "cell": 421,
+      "sourceCell": 378,
+      "slot": 1,
+      "editorTopLeft": [
+        -350,
+        260
+      ],
+      "editorAnchor": [
+        402,
+        130
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "1554be05e1efebe30b0dad348648f6c437aedcf081f9b995b2b5d175e801d0b0",
+      "gfxId": 10477,
+      "legacyGfxId": 10354,
+      "cell": 378,
+      "sourceCell": 378,
+      "slot": 1,
+      "editorTopLeft": [
+        -314,
+        280
+      ],
+      "editorAnchor": [
+        392,
+        71
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "f928001984e1722ec8d833f83c66188fb0264a9f88193d163d48f6fe6a7d8f4a",
+      "gfxId": 10471,
+      "legacyGfxId": 10355,
+      "cell": 407,
+      "sourceCell": 378,
+      "slot": 1,
+      "editorTopLeft": [
+        -106,
+        280
+      ],
+      "editorAnchor": [
+        184,
+        97
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "dc2e4e4691d43b9799a7c2605b47688c0f5bf175e31fdd1e2e578b0e86375050",
+      "gfxId": 10482,
+      "legacyGfxId": 10356,
+      "cell": 461,
+      "sourceCell": 390,
+      "slot": 1,
+      "editorTopLeft": [
+        612,
+        263
+      ],
+      "editorAnchor": [
+        12,
+        153
+      ],
+      "source": {
+        "elementId": 68334,
+        "gfxId": 50189,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cfe2cde93e595f98533ad9823b0792bdaf3077815a894026bb16af89a0d246b7",
+      "gfxId": 10486,
+      "legacyGfxId": 10357,
+      "cell": 492,
+      "sourceCell": 391,
+      "slot": 1,
+      "editorTopLeft": [
+        839,
+        171
+      ],
+      "editorAnchor": [
+        -111,
+        271
+      ],
+      "source": {
+        "elementId": 42257,
+        "gfxId": 701785,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "859ce59ea26a9b5086cbe56a362e025ca3d7157bcfd765d2db917a9b9d6100a5",
+      "gfxId": 10483,
+      "legacyGfxId": 10358,
+      "cell": 409,
+      "sourceCell": 395,
+      "slot": 1,
+      "editorTopLeft": [
+        135,
+        262
+      ],
+      "editorAnchor": [
+        47,
+        115
+      ],
+      "source": {
+        "elementId": 76457,
+        "gfxId": 54625,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10359,
+      "cell": 506,
+      "sourceCell": 405,
+      "slot": 1,
+      "editorTopLeft": [
+        612,
+        273
+      ],
+      "editorAnchor": [
+        90,
+        182
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "ea6262a25c7decf85fc764ae36daf587ea78d9793731331c984e5936891fe468",
+      "gfxId": 10487,
+      "legacyGfxId": 10360,
+      "cell": 505,
+      "sourceCell": 405,
+      "slot": 1,
+      "editorTopLeft": [
+        687,
+        257
+      ],
+      "editorAnchor": [
+        -37,
+        198
+      ],
+      "source": {
+        "elementId": 45686,
+        "gfxId": 31757,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "0769944f23ffed1bedf5ae5a04b9918429a3bd1cc571225fe19f565ea2dc13b9",
+      "gfxId": 10484,
+      "legacyGfxId": 10361,
+      "cell": 507,
+      "sourceCell": 405,
+      "slot": 1,
+      "editorTopLeft": [
+        830,
+        164
+      ],
+      "editorAnchor": [
+        -76,
+        291
+      ],
+      "source": {
+        "elementId": 68285,
+        "gfxId": 50180,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10362,
+      "cell": 425,
+      "sourceCell": 410,
+      "slot": 1,
+      "editorTopLeft": [
+        170,
+        286
+      ],
+      "editorAnchor": [
+        90,
+        104
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "f928001984e1722ec8d833f83c66188fb0264a9f88193d163d48f6fe6a7d8f4a",
+      "gfxId": 10471,
+      "legacyGfxId": 10363,
+      "cell": 521,
+      "sourceCell": 419,
+      "slot": 1,
+      "editorTopLeft": [
+        830,
+        306
+      ],
+      "editorAnchor": [
+        -102,
+        162
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10364,
+      "cell": 457,
+      "sourceCell": 441,
+      "slot": 1,
+      "editorTopLeft": [
+        326,
+        312
+      ],
+      "editorAnchor": [
+        90,
+        104
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "fbfbecd935bc97e385caa46d5b32b1760ccdcf984cecbc66163dafcbc26b9d33",
+      "gfxId": 10488,
+      "legacyGfxId": 10365,
+      "cell": 490,
+      "sourceCell": 445,
+      "slot": 1,
+      "editorTopLeft": [
+        591,
+        397
+      ],
+      "editorAnchor": [
+        33,
+        45
+      ],
+      "source": {
+        "elementId": 68320,
+        "gfxId": 50184,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10366,
+      "cell": 520,
+      "sourceCell": 461,
+      "slot": 1,
+      "editorTopLeft": [
+        820,
+        325
+      ],
+      "editorAnchor": [
+        -144,
+        143
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "f928001984e1722ec8d833f83c66188fb0264a9f88193d163d48f6fe6a7d8f4a",
+      "gfxId": 10471,
+      "legacyGfxId": 10367,
+      "cell": 535,
+      "sourceCell": 461,
+      "slot": 1,
+      "editorTopLeft": [
+        856,
+        345
+      ],
+      "editorAnchor": [
+        -154,
+        136
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10368,
+      "cell": 488,
+      "sourceCell": 471,
+      "slot": 1,
+      "editorTopLeft": [
+        430,
+        338
+      ],
+      "editorAnchor": [
+        90,
+        104
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10369,
+      "cell": 549,
+      "sourceCell": 489,
+      "slot": 1,
+      "editorTopLeft": [
+        664,
+        351
+      ],
+      "editorAnchor": [
+        12,
+        143
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "dc2e4e4691d43b9799a7c2605b47688c0f5bf175e31fdd1e2e578b0e86375050",
+      "gfxId": 10482,
+      "legacyGfxId": 10370,
+      "cell": 533,
+      "sourceCell": 515,
+      "slot": 1,
+      "editorTopLeft": [
+        534,
+        380
+      ],
+      "editorAnchor": [
+        64,
+        101
+      ],
+      "source": {
+        "elementId": 68334,
+        "gfxId": 50189,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "dc2e4e4691d43b9799a7c2605b47688c0f5bf175e31fdd1e2e578b0e86375050",
+      "gfxId": 10482,
+      "legacyGfxId": 10371,
+      "cell": 544,
+      "sourceCell": 525,
+      "slot": 1,
+      "editorTopLeft": [
+        352,
+        393
+      ],
+      "editorAnchor": [
+        64,
+        101
+      ],
+      "source": {
+        "elementId": 68334,
+        "gfxId": 50189,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10372,
+      "cell": 550,
+      "sourceCell": 531,
+      "slot": 1,
+      "editorTopLeft": [
+        638,
+        390
+      ],
+      "editorAnchor": [
+        90,
+        104
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "b816359c5eb016d0d8700f433694f121fed8101d9caa2c32495ca4aee481fa24",
+      "gfxId": 10489,
+      "legacyGfxId": 10373,
+      "cell": 555,
+      "sourceCell": 536,
+      "slot": 1,
+      "editorTopLeft": [
+        152,
+        270
+      ],
+      "editorAnchor": [
+        82,
+        237
+      ],
+      "source": {
+        "elementId": 48868,
+        "gfxId": 34740,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "1554be05e1efebe30b0dad348648f6c437aedcf081f9b995b2b5d175e801d0b0",
+      "gfxId": 10477,
+      "legacyGfxId": 10374,
+      "cell": 561,
+      "sourceCell": 542,
+      "slot": 1,
+      "editorTopLeft": [
+        440,
+        423
+      ],
+      "editorAnchor": [
+        106,
+        84
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "c32ed7b83f1f642d5943ebc21d37e38c7298eda50e3d5d229ca2ef46d2dc0fcb",
+      "gfxId": 10490,
+      "legacyGfxId": 10375,
+      "cell": 564,
+      "sourceCell": 545,
+      "slot": 1,
+      "editorTopLeft": [
+        773,
+        357
+      ],
+      "editorAnchor": [
+        -71,
+        150
+      ],
+      "source": {
+        "elementId": 45688,
+        "gfxId": 31759,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "dc2e4e4691d43b9799a7c2605b47688c0f5bf175e31fdd1e2e578b0e86375050",
+      "gfxId": 10482,
+      "legacyGfxId": 10376,
+      "cell": 571,
+      "sourceCell": 551,
+      "slot": 1,
+      "editorTopLeft": [
+        248,
+        419
+      ],
+      "editorAnchor": [
+        64,
+        101
+      ],
+      "source": {
+        "elementId": 68334,
+        "gfxId": 50189,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "b816359c5eb016d0d8700f433694f121fed8101d9caa2c32495ca4aee481fa24",
+      "gfxId": 10489,
+      "legacyGfxId": 10377,
+      "cell": 575,
+      "sourceCell": 555,
+      "slot": 1,
+      "editorTopLeft": [
+        438,
+        283
+      ],
+      "editorAnchor": [
+        82,
+        237
+      ],
+      "source": {
+        "elementId": 48868,
+        "gfxId": 34740,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10378,
+      "cell": 579,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        794,
+        416
+      ],
+      "editorAnchor": [
+        -66,
+        104
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "dc2e4e4691d43b9799a7c2605b47688c0f5bf175e31fdd1e2e578b0e86375050",
+      "gfxId": 10482,
+      "legacyGfxId": 10379,
+      "cell": 565,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        612,
+        445
+      ],
+      "editorAnchor": [
+        142,
+        62
+      ],
+      "source": {
+        "elementId": 68334,
+        "gfxId": 50189,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "b3e1a06df769fc406319280227ad20625f5e641ec2a55008a6523483f873139e",
+      "gfxId": 10491,
+      "legacyGfxId": 10380,
+      "cell": 593,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        -125,
+        340
+      ],
+      "editorAnchor": [
+        827,
+        193
+      ],
+      "source": {
+        "elementId": 76455,
+        "gfxId": 54623,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10381,
+      "cell": 594,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        508,
+        455
+      ],
+      "editorAnchor": [
+        246,
+        78
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "f928001984e1722ec8d833f83c66188fb0264a9f88193d163d48f6fe6a7d8f4a",
+      "gfxId": 10471,
+      "legacyGfxId": 10382,
+      "cell": 536,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        -210,
+        488
+      ],
+      "editorAnchor": [
+        964,
+        -7
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10383,
+      "cell": 578,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        -116,
+        481
+      ],
+      "editorAnchor": [
+        792,
+        39
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10384,
+      "cell": 563,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        -38,
+        494
+      ],
+      "editorAnchor": [
+        688,
+        13
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10385,
+      "cell": 592,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        -194,
+        520
+      ],
+      "editorAnchor": [
+        844,
+        13
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "d0793aacb7b48c3b6bf7d4782489b30ca6db6c9b95111f08e7cc7ed85dffb623",
+      "gfxId": 10474,
+      "legacyGfxId": 10386,
+      "cell": 534,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        -133,
+        517
+      ],
+      "editorAnchor": [
+        783,
+        -36
+      ],
+      "source": {
+        "elementId": 45687,
+        "gfxId": 31758,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "1554be05e1efebe30b0dad348648f6c437aedcf081f9b995b2b5d175e801d0b0",
+      "gfxId": 10477,
+      "legacyGfxId": 10387,
+      "cell": 577,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        284,
+        553
+      ],
+      "editorAnchor": [
+        340,
+        -33
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "f928001984e1722ec8d833f83c66188fb0264a9f88193d163d48f6fe6a7d8f4a",
+      "gfxId": 10471,
+      "legacyGfxId": 10388,
+      "cell": 548,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        -158,
+        566
+      ],
+      "editorAnchor": [
+        782,
+        -72
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bf4cb22b4e249d7df2ff65573c3331db8d2ae47d3a83ab719e74556633620c22",
+      "gfxId": 10465,
+      "legacyGfxId": 10389,
+      "cell": 519,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        -90,
+        546
+      ],
+      "editorAnchor": [
+        714,
+        -78
+      ],
+      "source": {
+        "elementId": 68321,
+        "gfxId": 50185,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "bd6b02503697ce5e70fd03aa1a27d0f8236a28c0cce7ea5745fa7b699140c80d",
+      "gfxId": 10468,
+      "legacyGfxId": 10390,
+      "cell": 562,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        -67,
+        530
+      ],
+      "editorAnchor": [
+        665,
+        -23
+      ],
+      "source": {
+        "elementId": 45685,
+        "gfxId": 31756,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "1554be05e1efebe30b0dad348648f6c437aedcf081f9b995b2b5d175e801d0b0",
+      "gfxId": 10477,
+      "legacyGfxId": 10391,
+      "cell": 591,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        689,
+        491
+      ],
+      "editorAnchor": [
+        -91,
+        42
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "f928001984e1722ec8d833f83c66188fb0264a9f88193d163d48f6fe6a7d8f4a",
+      "gfxId": 10471,
+      "legacyGfxId": 10392,
+      "cell": 504,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        354,
+        492
+      ],
+      "editorAnchor": [
+        244,
+        -37
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "f928001984e1722ec8d833f83c66188fb0264a9f88193d163d48f6fe6a7d8f4a",
+      "gfxId": 10471,
+      "legacyGfxId": 10393,
+      "cell": 576,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        611,
+        556
+      ],
+      "editorAnchor": [
+        -39,
+        -36
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "0769944f23ffed1bedf5ae5a04b9918429a3bd1cc571225fe19f565ea2dc13b9",
+      "gfxId": 10484,
+      "legacyGfxId": 10394,
+      "cell": 547,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        362,
+        528
+      ],
+      "editorAnchor": [
+        210,
+        -34
+      ],
+      "source": {
+        "elementId": 68285,
+        "gfxId": 50180,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "1554be05e1efebe30b0dad348648f6c437aedcf081f9b995b2b5d175e801d0b0",
+      "gfxId": 10477,
+      "legacyGfxId": 10395,
+      "cell": 475,
+      "sourceCell": 559,
+      "slot": 1,
+      "editorTopLeft": [
+        440,
+        535
+      ],
+      "editorAnchor": [
+        158,
+        -106
+      ],
+      "source": {
+        "elementId": 68317,
+        "gfxId": 50181,
+        "layer": 0
+      }
+    },
+    {
+      "asset": "cb0ab5d6798edce3f37ecb42bd16b70ee87dea90a9c643b13ae51137eac472fc",
+      "gfxId": 10492,
+      "legacyGfxId": 10396,
+      "cell": 0,
+      "sourceCell": 0,
+      "slot": 2,
+      "editorTopLeft": [
+        -288,
+        -209
+      ],
+      "editorAnchor": [
+        314,
+        222
+      ],
+      "source": {
+        "elementId": 76045,
+        "gfxId": 54352,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "91a85f73c35e958b5d60d80c5db51202a5e1f18300b50090dd526069bbb2d3de",
+      "gfxId": 10493,
+      "legacyGfxId": 10397,
+      "cell": 29,
+      "sourceCell": 0,
+      "slot": 2,
+      "editorTopLeft": [
+        -417,
+        -129
+      ],
+      "editorAnchor": [
+        443,
+        168
+      ],
+      "source": {
+        "elementId": 76112,
+        "gfxId": 54391,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "f7e88145c1726efe9e0a16670ede75214ac5a988596ee888288b12b05a7b4e29",
+      "gfxId": 10494,
+      "legacyGfxId": 10398,
+      "cell": 15,
+      "sourceCell": 0,
+      "slot": 2,
+      "editorTopLeft": [
+        261,
+        -42
+      ],
+      "editorAnchor": [
+        -209,
+        68
+      ],
+      "source": {
+        "elementId": 47492,
+        "gfxId": 32664,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "acd975e7e17e55c469aa65cbba1a08ba249325dd5e9f583c6139207096e74d77",
+      "gfxId": 10495,
+      "legacyGfxId": 10399,
+      "cell": 44,
+      "sourceCell": 0,
+      "slot": 2,
+      "editorTopLeft": [
+        850,
+        -65
+      ],
+      "editorAnchor": [
+        -798,
+        117
+      ],
+      "source": {
+        "elementId": 76124,
+        "gfxId": 38430,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "f1c4874092facc2ff9d4b85da57fb8722c7729043603b601ea8a383d81331175",
+      "gfxId": 10496,
+      "legacyGfxId": 10400,
+      "cell": 1,
+      "sourceCell": 0,
+      "slot": 2,
+      "editorTopLeft": [
+        307,
+        -96
+      ],
+      "editorAnchor": [
+        -229,
+        109
+      ],
+      "source": {
+        "elementId": 31946,
+        "gfxId": 19146,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "391b038c39c4c20f4ac4b972f4f63f88257c3f683c8acaf9e5b2b5d0d0c2e1ad",
+      "gfxId": 10497,
+      "legacyGfxId": 10401,
+      "cell": 5,
+      "sourceCell": 5,
+      "slot": 2,
+      "editorTopLeft": [
+        297,
+        -31
+      ],
+      "editorAnchor": [
+        -11,
+        44
+      ],
+      "source": {
+        "elementId": 26750,
+        "gfxId": 700533,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "04163c7fc167154586a5f3b96578444cdab340936903db7980876de8c431bfab",
+      "gfxId": 10498,
+      "legacyGfxId": 10402,
+      "cell": 34,
+      "sourceCell": 5,
+      "slot": 2,
+      "editorTopLeft": [
+        297,
+        -47
+      ],
+      "editorAnchor": [
+        -11,
+        86
+      ],
+      "source": {
+        "elementId": 26751,
+        "gfxId": 7165,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "489a83cf0e551ad08e65ddf17215e40e11501a17349ca79fdd8d62935e1cc210",
+      "gfxId": 10499,
+      "legacyGfxId": 10403,
+      "cell": 6,
+      "sourceCell": 6,
+      "slot": 2,
+      "editorTopLeft": [
+        320,
+        -17
+      ],
+      "editorAnchor": [
+        18,
+        30
+      ],
+      "source": {
+        "elementId": 76423,
+        "gfxId": 54603,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "b68b92dbf3d164734026047c12d0c5c697dc0bb59db09e602cc1df08437a1777",
+      "gfxId": 10500,
+      "legacyGfxId": 10404,
+      "cell": 13,
+      "sourceCell": 13,
+      "slot": 2,
+      "editorTopLeft": [
+        749,
+        -53
+      ],
+      "editorAnchor": [
+        -47,
+        66
+      ],
+      "source": {
+        "elementId": 76091,
+        "gfxId": 54352,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "3c1db0246fd689c265514bae839d797cf8d6675849c4544d9486323e0859dad1",
+      "gfxId": 10501,
+      "legacyGfxId": 10405,
+      "cell": 28,
+      "sourceCell": 27,
+      "slot": 2,
+      "editorTopLeft": [
+        818,
+        5
+      ],
+      "editorAnchor": [
+        -90,
+        21
+      ],
+      "source": {
+        "elementId": 28570,
+        "gfxId": 16277,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "db0d2461f39ac1b6f6fea56c2f71f5ef9df988cca9ce6314aaa9a6ec5ff13918",
+      "gfxId": 10502,
+      "legacyGfxId": 10406,
+      "cell": 30,
+      "sourceCell": 29,
+      "slot": 2,
+      "editorTopLeft": [
+        82,
+        34
+      ],
+      "editorAnchor": [
+        -4,
+        5
+      ],
+      "source": {
+        "elementId": 76248,
+        "gfxId": 54459,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "67b54eef5e8c901d4a3747778d31b1bd334959e7ac2c5f272847554c5782e1e4",
+      "gfxId": 10503,
+      "legacyGfxId": 10407,
+      "cell": 73,
+      "sourceCell": 42,
+      "slot": 2,
+      "editorTopLeft": [
+        -207,
+        -99
+      ],
+      "editorAnchor": [
+        259,
+        177
+      ],
+      "source": {
+        "elementId": 75922,
+        "gfxId": 54316,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "3c1db0246fd689c265514bae839d797cf8d6675849c4544d9486323e0859dad1",
+      "gfxId": 10501,
+      "legacyGfxId": 10408,
+      "cell": 58,
+      "sourceCell": 42,
+      "slot": 2,
+      "editorTopLeft": [
+        -169,
+        31
+      ],
+      "editorAnchor": [
+        195,
+        34
+      ],
+      "source": {
+        "elementId": 28570,
+        "gfxId": 16277,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "cb4f225fb91f28be2d89fe468323c3d1d59d6329cad6c6cd5f64aed63d7bbb67",
+      "gfxId": 10504,
+      "legacyGfxId": 10409,
+      "cell": 59,
+      "sourceCell": 42,
+      "slot": 2,
+      "editorTopLeft": [
+        -136,
+        5
+      ],
+      "editorAnchor": [
+        214,
+        60
+      ],
+      "source": {
+        "elementId": 76027,
+        "gfxId": 54338,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "86b5320122ae1319d655bc0fa83bcf45ddbc46c31bb0966db2673b45840b3c94",
+      "gfxId": 10505,
+      "legacyGfxId": 10410,
+      "cell": 87,
+      "sourceCell": 42,
+      "slot": 2,
+      "editorTopLeft": [
+        -198,
+        -78
+      ],
+      "editorAnchor": [
+        224,
+        169
+      ],
+      "source": {
+        "elementId": 76067,
+        "gfxId": 54372,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "f5d9ad4e999f4795a89dddaed34db6863c3e07d50c8d3291670ec20d13173eb3",
+      "gfxId": 10506,
+      "legacyGfxId": 10411,
+      "cell": 51,
+      "sourceCell": 49,
+      "slot": 2,
+      "editorTopLeft": [
+        389,
+        14
+      ],
+      "editorAnchor": [
+        27,
+        38
+      ],
+      "source": {
+        "elementId": 26876,
+        "gfxId": 700635,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "64884183ba2aec2cdf80cd904d5b62fbfe9b319c046e006d60a9ab5ae888619b",
+      "gfxId": 10507,
+      "legacyGfxId": 10412,
+      "cell": 102,
+      "sourceCell": 56,
+      "slot": 2,
+      "editorTopLeft": [
+        13,
+        77
+      ],
+      "editorAnchor": [
+        39,
+        27
+      ],
+      "source": {
+        "elementId": 76249,
+        "gfxId": 54460,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "5a558478abfef130c83f6a8c3b63bc450ee15cbf26da8aa7b764218ee4e0239a",
+      "gfxId": 10508,
+      "legacyGfxId": 10413,
+      "cell": 65,
+      "sourceCell": 63,
+      "slot": 2,
+      "editorTopLeft": [
+        371,
+        25
+      ],
+      "editorAnchor": [
+        19,
+        40
+      ],
+      "source": {
+        "elementId": 10674,
+        "gfxId": 570,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "04163c7fc167154586a5f3b96578444cdab340936903db7980876de8c431bfab",
+      "gfxId": 10498,
+      "legacyGfxId": 10414,
+      "cell": 66,
+      "sourceCell": 64,
+      "slot": 2,
+      "editorTopLeft": [
+        417,
+        41
+      ],
+      "editorAnchor": [
+        25,
+        24
+      ],
+      "source": {
+        "elementId": 26751,
+        "gfxId": 7165,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "711cff66208b85a40c4dcfabf3ad7710242a72e90f7c39214000260f4a361800",
+      "gfxId": 10509,
+      "legacyGfxId": 10415,
+      "cell": 37,
+      "sourceCell": 64,
+      "slot": 2,
+      "editorTopLeft": [
+        422,
+        41
+      ],
+      "editorAnchor": [
+        20,
+        -2
+      ],
+      "source": {
+        "elementId": 56475,
+        "gfxId": 40698,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "45b293e359776d81f157f1852ae8f5c5b4046100fd7e85b45992477f9495c0cb",
+      "gfxId": 10510,
+      "legacyGfxId": 10416,
+      "cell": 80,
+      "sourceCell": 77,
+      "slot": 2,
+      "editorTopLeft": [
+        391,
+        45
+      ],
+      "editorAnchor": [
+        25,
+        33
+      ],
+      "source": {
+        "elementId": 76307,
+        "gfxId": 54516,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "b3bc23f8ed95462320344fa5da26f5599944cd57ef4772b9f5ddd3953ec36b98",
+      "gfxId": 10511,
+      "legacyGfxId": 10417,
+      "cell": 82,
+      "sourceCell": 79,
+      "slot": 2,
+      "editorTopLeft": [
+        502,
+        50
+      ],
+      "editorAnchor": [
+        18,
+        28
+      ],
+      "source": {
+        "elementId": 27224,
+        "gfxId": 4041,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "36c732d6c33e5e476b468de28bd457cae49ce124231833b5f04ff8cd859c7831",
+      "gfxId": 10512,
+      "legacyGfxId": 10418,
+      "cell": 100,
+      "sourceCell": 97,
+      "slot": 2,
+      "editorTopLeft": [
+        961,
+        -39
+      ],
+      "editorAnchor": [
+        -259,
+        130
+      ],
+      "source": {
+        "elementId": 76092,
+        "gfxId": 54372,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "0f88eceaf4fea87f73b6aad1e65efcb79b8a726463b7d2c729266a1745dd279b",
+      "gfxId": 10513,
+      "legacyGfxId": 10419,
+      "cell": 115,
+      "sourceCell": 111,
+      "slot": 2,
+      "editorTopLeft": [
+        756,
+        40
+      ],
+      "editorAnchor": [
+        -28,
+        64
+      ],
+      "source": {
+        "elementId": 31861,
+        "gfxId": 19547,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "694fcf623e62e1a1123da6137a6f262bfe9e943d7f361c1dbc49cc8dbe061a84",
+      "gfxId": 10514,
+      "legacyGfxId": 10420,
+      "cell": 122,
+      "sourceCell": 118,
+      "slot": 2,
+      "editorTopLeft": [
+        310,
+        56
+      ],
+      "editorAnchor": [
+        28,
+        61
+      ],
+      "source": {
+        "elementId": 31208,
+        "gfxId": 17596,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "1d70b00c7a8cb4319ddf0c2ffa353354e0fc7bc0af893cb45c38fc52aad2a98b",
+      "gfxId": 10515,
+      "legacyGfxId": 10421,
+      "cell": 137,
+      "sourceCell": 132,
+      "slot": 2,
+      "editorTopLeft": [
+        333,
+        49
+      ],
+      "editorAnchor": [
+        31,
+        81
+      ],
+      "source": {
+        "elementId": 76066,
+        "gfxId": 54371,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "fd890eeee367cab56689c9e976f5f22ae007e91dbc63d6d97005ca24926134a5",
+      "gfxId": 10516,
+      "legacyGfxId": 10422,
+      "cell": 144,
+      "sourceCell": 139,
+      "slot": 2,
+      "editorTopLeft": [
+        858,
+        95
+      ],
+      "editorAnchor": [
+        -130,
+        35
+      ],
+      "source": {
+        "elementId": 48806,
+        "gfxId": 33096,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "36c732d6c33e5e476b468de28bd457cae49ce124231833b5f04ff8cd859c7831",
+      "gfxId": 10512,
+      "legacyGfxId": 10423,
+      "cell": 158,
+      "sourceCell": 153,
+      "slot": 2,
+      "editorTopLeft": [
+        753,
+        13
+      ],
+      "editorAnchor": [
+        -51,
+        130
+      ],
+      "source": {
+        "elementId": 76092,
+        "gfxId": 54372,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "796696100cdf29a6f0f6c8e2d0e38eeb3fe3b56f7af113fd5516b7abf69f17f9",
+      "gfxId": 10517,
+      "legacyGfxId": 10424,
+      "cell": 129,
+      "sourceCell": 153,
+      "slot": 2,
+      "editorTopLeft": [
+        898,
+        12
+      ],
+      "editorAnchor": [
+        -196,
+        105
+      ],
+      "source": {
+        "elementId": 75768,
+        "gfxId": 54216,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "d61067e40b5cfb046b782d52890c44807b19fe520ecddc009bc1f1bc9829620f",
+      "gfxId": 10518,
+      "legacyGfxId": 10425,
+      "cell": 173,
+      "sourceCell": 167,
+      "slot": 2,
+      "editorTopLeft": [
+        869,
+        139
+      ],
+      "editorAnchor": [
+        -141,
+        17
+      ],
+      "source": {
+        "elementId": 60027,
+        "gfxId": 44230,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "e9cf814b861704a172b87422667844ddcbdfab966a3b5f29c6b3bd87ee6c5dcf",
+      "gfxId": 10519,
+      "legacyGfxId": 10426,
+      "cell": 187,
+      "sourceCell": 181,
+      "slot": 2,
+      "editorTopLeft": [
+        876,
+        70
+      ],
+      "editorAnchor": [
+        -174,
+        99
+      ],
+      "source": {
+        "elementId": 45428,
+        "gfxId": 30922,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "e8644aee1862ee9bc9effd53bae54ad8c9311f6fd0544122e69b5d1f151d8c33",
+      "gfxId": 10520,
+      "legacyGfxId": 10427,
+      "cell": 216,
+      "sourceCell": 209,
+      "slot": 2,
+      "editorTopLeft": [
+        723,
+        158
+      ],
+      "editorAnchor": [
+        -21,
+        37
+      ],
+      "source": {
+        "elementId": 52802,
+        "gfxId": 29425,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "d6df74f41917291c87b90cff42ff05ee3bfffaeefe6fe38b2ed1af36a61096df",
+      "gfxId": 10521,
+      "legacyGfxId": 10428,
+      "cell": 243,
+      "sourceCell": 235,
+      "slot": 2,
+      "editorTopLeft": [
+        577,
+        179
+      ],
+      "editorAnchor": [
+        21,
+        42
+      ],
+      "source": {
+        "elementId": 44210,
+        "gfxId": 31149,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "da7af6da69a8579678e0047543421c05df3cddf46ca3cf427cba826a054ac2e8",
+      "gfxId": 10522,
+      "legacyGfxId": 10429,
+      "cell": 244,
+      "sourceCell": 236,
+      "slot": 2,
+      "editorTopLeft": [
+        626,
+        187
+      ],
+      "editorAnchor": [
+        24,
+        34
+      ],
+      "source": {
+        "elementId": 53884,
+        "gfxId": 39222,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "6827ecbe9c160192a515feff5d7654aede9853c77b61b1409fcc78398fe5fe4a",
+      "gfxId": 10523,
+      "legacyGfxId": 10430,
+      "cell": 249,
+      "sourceCell": 240,
+      "slot": 2,
+      "editorTopLeft": [
+        -113,
+        -42
+      ],
+      "editorAnchor": [
+        269,
+        276
+      ],
+      "source": {
+        "elementId": 46129,
+        "gfxId": 27479,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "5a558478abfef130c83f6a8c3b63bc450ee15cbf26da8aa7b764218ee4e0239a",
+      "gfxId": 10508,
+      "legacyGfxId": 10431,
+      "cell": 257,
+      "sourceCell": 248,
+      "slot": 2,
+      "editorTopLeft": [
+        553,
+        194
+      ],
+      "editorAnchor": [
+        19,
+        40
+      ],
+      "source": {
+        "elementId": 10674,
+        "gfxId": 570,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "f7e88145c1726efe9e0a16670ede75214ac5a988596ee888288b12b05a7b4e29",
+      "gfxId": 10494,
+      "legacyGfxId": 10432,
+      "cell": 259,
+      "sourceCell": 250,
+      "slot": 2,
+      "editorTopLeft": [
+        651,
+        205
+      ],
+      "editorAnchor": [
+        25,
+        29
+      ],
+      "source": {
+        "elementId": 47492,
+        "gfxId": 32664,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "dd37f0d04e450dcb884ddcfee28c1b0b6b17048ed6363f10953900a5fcb5a790",
+      "gfxId": 10524,
+      "legacyGfxId": 10433,
+      "cell": 263,
+      "sourceCell": 254,
+      "slot": 2,
+      "editorTopLeft": [
+        112,
+        174
+      ],
+      "editorAnchor": [
+        18,
+        73
+      ],
+      "source": {
+        "entityLook": "{1605}",
+        "placeholder": true
+      }
+    },
+    {
+      "asset": "c05dd5d1956206fb34c0b2122f31338efedde7c8e0b9974dee138c470541f93c",
+      "gfxId": 10525,
+      "legacyGfxId": 10434,
+      "cell": 272,
+      "sourceCell": 263,
+      "slot": 2,
+      "editorTopLeft": [
+        603,
+        181
+      ],
+      "editorAnchor": [
+        -5,
+        66
+      ],
+      "source": {
+        "elementId": 31431,
+        "gfxId": 19132,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "04163c7fc167154586a5f3b96578444cdab340936903db7980876de8c431bfab",
+      "gfxId": 10498,
+      "legacyGfxId": 10435,
+      "cell": 301,
+      "sourceCell": 263,
+      "slot": 2,
+      "editorTopLeft": [
+        573,
+        223
+      ],
+      "editorAnchor": [
+        25,
+        50
+      ],
+      "source": {
+        "elementId": 26751,
+        "gfxId": 7165,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "47a7d9e7e78123849305f432a509b4aa87512ab72ebb267b824a0167ac8c0f8d",
+      "gfxId": 10526,
+      "legacyGfxId": 10436,
+      "cell": 258,
+      "sourceCell": 263,
+      "slot": 2,
+      "editorTopLeft": [
+        562,
+        246
+      ],
+      "editorAnchor": [
+        62,
+        -12
+      ],
+      "source": {
+        "elementId": 73639,
+        "gfxId": 53230,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "391b038c39c4c20f4ac4b972f4f63f88257c3f683c8acaf9e5b2b5d0d0c2e1ad",
+      "gfxId": 10497,
+      "legacyGfxId": 10437,
+      "cell": 287,
+      "sourceCell": 277,
+      "slot": 2,
+      "editorTopLeft": [
+        600,
+        233
+      ],
+      "editorAnchor": [
+        24,
+        27
+      ],
+      "source": {
+        "elementId": 26750,
+        "gfxId": 700533,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "04163c7fc167154586a5f3b96578444cdab340936903db7980876de8c431bfab",
+      "gfxId": 10498,
+      "legacyGfxId": 10438,
+      "cell": 316,
+      "sourceCell": 277,
+      "slot": 2,
+      "editorTopLeft": [
+        599,
+        217
+      ],
+      "editorAnchor": [
+        25,
+        69
+      ],
+      "source": {
+        "elementId": 26751,
+        "gfxId": 7165,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "c2e281137247c5c5280de7273f41f91d457c14a8fa166526918e37cb27d780f9",
+      "gfxId": 10527,
+      "legacyGfxId": 10439,
+      "cell": 300,
+      "sourceCell": 290,
+      "slot": 2,
+      "editorTopLeft": [
+        512,
+        227
+      ],
+      "editorAnchor": [
+        34,
+        46
+      ],
+      "source": {
+        "elementId": 53368,
+        "gfxId": 38410,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "1d70b00c7a8cb4319ddf0c2ffa353354e0fc7bc0af893cb45c38fc52aad2a98b",
+      "gfxId": 10515,
+      "legacyGfxId": 10440,
+      "cell": 315,
+      "sourceCell": 304,
+      "slot": 2,
+      "editorTopLeft": [
+        541,
+        205
+      ],
+      "editorAnchor": [
+        31,
+        81
+      ],
+      "source": {
+        "elementId": 76066,
+        "gfxId": 54371,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "938fac75c986a445564d5a89a7c908e61ee7af6d1449d34831aeaa36604e7252",
+      "gfxId": 10528,
+      "legacyGfxId": 10441,
+      "cell": 361,
+      "sourceCell": 349,
+      "slot": 2,
+      "editorTopLeft": [
+        698,
+        301
+      ],
+      "editorAnchor": [
+        4,
+        24
+      ],
+      "source": {
+        "elementId": 17099,
+        "gfxId": 10065,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "cc76025ad56368f1d4df9ff2279e5a8f0a33b60f3c96aa233066f511a3975093",
+      "gfxId": 10529,
+      "legacyGfxId": 10442,
+      "cell": 406,
+      "sourceCell": 392,
+      "slot": 2,
+      "editorTopLeft": [
+        -60,
+        197
+      ],
+      "editorAnchor": [
+        86,
+        180
+      ],
+      "source": {
+        "elementId": 76453,
+        "gfxId": 54621,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "0d406a205805088f7dfd5b7e8cb7858b2c11953aec1df400d08cf39e4e9b0230",
+      "gfxId": 10530,
+      "legacyGfxId": 10443,
+      "cell": 408,
+      "sourceCell": 394,
+      "slot": 2,
+      "editorTopLeft": [
+        -36,
+        -18
+      ],
+      "editorAnchor": [
+        166,
+        395
+      ],
+      "source": {
+        "elementId": 76454,
+        "gfxId": 54622,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "6827ecbe9c160192a515feff5d7654aede9853c77b61b1409fcc78398fe5fe4a",
+      "gfxId": 10523,
+      "legacyGfxId": 10444,
+      "cell": 479,
+      "sourceCell": 462,
+      "slot": 2,
+      "editorTopLeft": [
+        -425,
+        166
+      ],
+      "editorAnchor": [
+        477,
+        276
+      ],
+      "source": {
+        "elementId": 39379,
+        "gfxId": 27479,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "fb50974152d11cd2e8fac0f42321c406a652ca8c677d9ef69d1d04b4d2f84e6c",
+      "gfxId": 10531,
+      "legacyGfxId": 10445,
+      "cell": 566,
+      "sourceCell": 546,
+      "slot": 2,
+      "editorTopLeft": [
+        -242,
+        320
+      ],
+      "editorAnchor": [
+        294,
+        200
+      ],
+      "source": {
+        "elementId": 41850,
+        "gfxId": 28240,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "6827ecbe9c160192a515feff5d7654aede9853c77b61b1409fcc78398fe5fe4a",
+      "gfxId": 10523,
+      "legacyGfxId": 10446,
+      "cell": 579,
+      "sourceCell": 559,
+      "slot": 2,
+      "editorTopLeft": [
+        667,
+        270
+      ],
+      "editorAnchor": [
+        61,
+        250
+      ],
+      "source": {
+        "elementId": 39379,
+        "gfxId": 27479,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "2bc9d12ad9aa72e740cf1230c328bc61c819e0cd0f243826e484ca63487ce090",
+      "gfxId": 10532,
+      "legacyGfxId": 10447,
+      "cell": 550,
+      "sourceCell": 559,
+      "slot": 2,
+      "editorTopLeft": [
+        522,
+        522
+      ],
+      "editorAnchor": [
+        206,
+        -28
+      ],
+      "source": {
+        "elementId": 60042,
+        "gfxId": 44274,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "6827ecbe9c160192a515feff5d7654aede9853c77b61b1409fcc78398fe5fe4a",
+      "gfxId": 10523,
+      "legacyGfxId": 10448,
+      "cell": 564,
+      "sourceCell": 559,
+      "slot": 2,
+      "editorTopLeft": [
+        173,
+        439
+      ],
+      "editorAnchor": [
+        529,
+        68
+      ],
+      "source": {
+        "elementId": 39379,
+        "gfxId": 27479,
+        "layer": 2
+      }
+    },
+    {
+      "asset": "2382827fe44b6c97dd76bd8fbdfea6595823a5b68383fb4c2b7a693a9111b58b",
+      "gfxId": 10533,
+      "legacyGfxId": 10449,
+      "cell": 16,
+      "sourceCell": 0,
+      "slot": 2,
+      "editorTopLeft": [
+        -448,
+        -2
+      ],
+      "editorAnchor": [
+        552,
+        28
+      ],
+      "source": {
+        "fixture": {
+          "group": 1,
+          "gfx": 32629,
+          "x": -784,
+          "y": -46,
+          "rotation": 0,
+          "sx": 1000,
+          "sy": 1000,
+          "red": 0,
+          "green": 0,
+          "blue": 0,
+          "alpha": 255
+        }
+      }
+    },
+    {
+      "asset": "17f71be35fdcfb6f34b4d8af0293afe0f64e1bff881862b9ae411e6e5c647c02",
+      "gfxId": 10534,
+      "legacyGfxId": 10450,
+      "cell": 45,
+      "sourceCell": 0,
+      "slot": 2,
+      "editorTopLeft": [
+        -256,
+        -43
+      ],
+      "editorAnchor": [
+        360,
+        95
+      ],
+      "source": {
+        "fixture": {
+          "group": 1,
+          "gfx": 28332,
+          "x": -467,
+          "y": -114,
+          "rotation": 0,
+          "sx": -1000,
+          "sy": 1000,
+          "red": 10,
+          "green": 10,
+          "blue": 127,
+          "alpha": 255
+        }
+      }
+    }
+  ],
+  "compatibility": "Legacy placement IDs preserved; canonical asset references are independent of map positions."
+}
