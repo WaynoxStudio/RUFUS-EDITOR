@@ -3,7 +3,7 @@
   "documentId": "mosaic-db81de37b2e14017a195a5510c364158",
   "createdUtc": "2026-08-31T15:01:06.0546059+00:00",
   "modifiedUtc": "2026-08-31T15:01:06.0546883+00:00",
-  "projectName": "Desde \u00B7 Nuevo mundo",
+  "projectName": "Desde · Nuevo mundo",
   "source": {
     "kind": "CombinedMosaic",
     "originalMapId": 30002,
@@ -13,7 +13,7 @@
     "id": 30002,
     "width": 15,
     "height": 17,
-    "dateMap": "AME",
+    "dateMap": "0",
     "key": "",
     "fightPlaces": "dCdDdQdRdSd5d7ejewexeyeKeLeMeNeZe0e1e2fbfcfdfefffqfrfsftfufFfGfIfJfX|bpbDbEbGbHbSbTbUbVbWb7b8b9b-b_ckclcnczcBcOcPcQc3c4dgdvdK",
     "backgroundId": 338,
@@ -27,7 +27,7 @@
     "capabilitiesDefined": false,
     "worldX": 0,
     "worldY": 0,
-    "worldCoordinatesSet": false,
+    "worldCoordinatesSet": true,
     "cells": [
       {
         "active": true,
