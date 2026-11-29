@@ -1,19 +1,19 @@
 {
   "formatVersion": 1,
-  "documentId": "mosaic-db81de37b2e14017a195a5510c364158",
-  "createdUtc": "2026-08-31T15:01:06.0546059+00:00",
-  "modifiedUtc": "2026-08-31T15:01:06.0546883+00:00",
-  "projectName": "Desde \u00B7 Nuevo mundo",
+  "documentId": "0b149d0e-85a9-4c47-aceb-b2fb77402f6e",
+  "createdUtc": "2026-11-28T01:17:49.5261052+00:00",
+  "modifiedUtc": "2026-11-28T01:17:49.5261546+00:00",
+  "projectName": "30002",
   "source": {
-    "kind": "CombinedMosaic",
+    "kind": "LegacyAstria",
     "originalMapId": 30002,
-    "libraryPathHint": "C:\\Users\\alex_\\Desktop\\RUFUS-EDITOR\\Library"
+    "libraryPathHint": "C:\\Users\\rubez\\Desktop\\RUFUS EDITOR\\Library"
   },
   "map": {
     "id": 30002,
     "width": 15,
     "height": 17,
-    "dateMap": "AME",
+    "dateMap": "0",
     "key": "",
     "fightPlaces": "dCdDdQdRdSd5d7ejewexeyeKeLeMeNeZe0e1e2fbfcfdfefffqfrfsftfufFfGfIfJfX|bpbDbEbGbHbSbTbUbVbWb7b8b9b-b_ckclcnczcBcOcPcQc3c4dgdvdK",
     "backgroundId": 338,
@@ -27,7 +27,7 @@
     "capabilitiesDefined": false,
     "worldX": 0,
     "worldY": 0,
-    "worldCoordinatesSet": false,
+    "worldCoordinatesSet": true,
     "cells": [
       {
         "active": true,

@@ -1,14 +1,9 @@
 {
   "formatVersion": 1,
-  "documentId": "dc87d59d-70e2-44fd-a959-e41e4e688235",
-  "createdUtc": "2026-10-14T11:58:17.8078917+00:00",
-  "modifiedUtc": "2026-10-14T11:58:17.8095099+00:00",
+  "documentId": "world-fea4989e30b44e40b744cdc1a77dcb66",
+  "createdUtc": "2026-10-18T18:09:54.9422709+00:00",
+  "modifiedUtc": "2026-10-18T18:09:54.943176+00:00",
   "projectName": "31035",
-  "source": {
-    "kind": "NewMapFromWorld",
-    "originalMapId": 31035,
-    "libraryPathHint": "C:\\Users\\rubez\\Desktop\\RUFUS EDITOR\\Library"
-  },
   "map": {
     "id": 31035,
     "width": 15,
@@ -16,12 +11,12 @@
     "dateMap": "AME",
     "key": "",
     "fightPlaces": "|",
-    "backgroundId": 0,
+    "backgroundId": 634,
     "musicId": 0,
     "ambianceId": 0,
     "capabilities": 0,
     "outdoor": true,
-    "backgroundDefined": false,
+    "backgroundDefined": true,
     "musicDefined": false,
     "ambianceDefined": false,
     "capabilitiesDefined": false,

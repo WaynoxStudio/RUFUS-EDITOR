@@ -1,14 +1,9 @@
 {
   "formatVersion": 1,
-  "documentId": "708dc6e1-2daa-4e50-bd88-d1c706664ff5",
-  "createdUtc": "2026-10-14T11:52:46.328535+00:00",
-  "modifiedUtc": "2026-10-14T11:52:46.3286681+00:00",
-  "projectName": "map_31034",
-  "source": {
-    "kind": "NewMap",
-    "originalMapId": 31034,
-    "libraryPathHint": "C:\\Users\\rubez\\Desktop\\RUFUS EDITOR\\Library"
-  },
+  "documentId": "fa3fe9dd47d1481895d2a0d607ced95d",
+  "createdUtc": "2026-10-19T12:22:41.8783471+00:00",
+  "modifiedUtc": "2026-10-19T12:22:41.8784712+00:00",
+  "projectName": "31034",
   "map": {
     "id": 31034,
     "width": 15,
@@ -21,7 +16,7 @@
     "ambianceId": 0,
     "capabilities": 0,
     "outdoor": true,
-    "backgroundDefined": true,
+    "backgroundDefined": false,
     "musicDefined": false,
     "ambianceDefined": false,
     "capabilitiesDefined": false,
