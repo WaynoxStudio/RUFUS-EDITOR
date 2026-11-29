@@ -78,3 +78,7 @@ openai*.key
 *.db-wal
 **/data/rufus-licenses.db
 
+
+# Respaldos locales de versiones; no son fuentes del proyecto.
+/Archivo/Version-anterior-*/
+/artifacts/
