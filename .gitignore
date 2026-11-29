@@ -87,3 +87,6 @@ openai*.key
 **/__pycache__/
 *.pyc
 /Library/Images/backgrounds/*.before-*
+
+# Bloqueo local de la consola Objects
+Library/XML/ObjectPlacements/objects.lock
