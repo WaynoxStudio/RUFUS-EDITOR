@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "entries": {
+    "38557": {
+      "objectId": 15965,
+      "file": "Images/objects/Dofus20_Objetos/15965.png",
+      "sourceMapIds": [
+        84805890,
+        101450241,
+        101450243,
+        101450245,
+        101450247,
+        101450249,
+        101450251,
+        101451265,
+        101451267,
+        101451269,
+        101451271,
+        101451273,
+        101452289,
+        101452291,
+        101452293,
+        101452295,
+        101452297,
+        101453313,
+        101453315,
+        101453317,
+        101453319,
+        101453321
+      ],
+      "sha256": "f4700e564515e8ce17448c675275bb25b619814f1f66534d4947fae7b8f5e112",
+      "hdLayout": {
+        "logicalWidth": 1076,
+        "logicalHeight": 824,
+        "sourcePixelWidth": 1780,
+        "sourcePixelHeight": 1363,
+        "anchorX": 48,
+        "anchorY": 667,
+        "cropSourceX": null,
+        "cropSourceY": null,
+        "cropSourceWidth": null,
+        "cropSourceHeight": null
+      }
+    }
+  }
+}

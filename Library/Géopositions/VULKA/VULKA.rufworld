@@ -3,7 +3,7 @@
   "worldId": "f92ae91f-77c1-4ab4-8720-3d32a74b679e",
   "name": "VULKA",
   "createdUtc": "2026-10-18T11:36:38.5350016+00:00",
-  "modifiedUtc": "2026-10-18T12:27:53.8102116+00:00",
+  "modifiedUtc": "2026-10-18T18:08:23.615+00:00",
   "placements": [
     {
       "documentKey": "f245d4dcca62448f9e586eb16a403764",
@@ -307890,9 +307890,9 @@
     }
   },
   "view": {
-    "zoom": 0.19336126554897654,
-    "panX": 25.69028274194011,
-    "panY": 35.50804968578652,
+    "zoom": 0.21269739210387417,
+    "panX": 0,
+    "panY": 26.08698798769848,
     "mosaicMode": true,
     "showInfoOverlay": false
   },
