@@ -94,3 +94,7 @@ openai*.key
 
 # Bloqueo local de la consola Objects
 Library/XML/ObjectPlacements/objects.lock
+
+# Local opt-in map retention policy and the most recent cleanup report
+/Library/Maps/.retention.json
+/Library/Maps/.retention-last-run.json

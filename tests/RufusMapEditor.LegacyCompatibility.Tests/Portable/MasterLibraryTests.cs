@@ -17,7 +17,7 @@ public sealed class MasterLibraryTests
     }
 
     [Fact]
-    public void Master_library_matches_integrated_20261130_snapshot()
+    public void Master_graphics_match_integrated_20261130_snapshot()
     {
         var root = RufusTestPaths.ResolveMasterLibrary();
         if (root is null) return;
@@ -27,13 +27,8 @@ public sealed class MasterLibraryTests
         var objects = CountImageFiles(Path.Combine(root, "Images", "objects"));
         var groundIds = CountUniqueIds(Path.Combine(root, "Images", "grounds"));
         var objectIds = CountUniqueIds(Path.Combine(root, "Images", "objects"));
-        var maps = Directory.EnumerateDirectories(Path.Combine(root, "Maps"))
-            .Count(d =>
-            {
-                var id = Path.GetFileName(d);
-                return File.Exists(Path.Combine(d, $"{id}.sql"))
-                    || File.Exists(Path.Combine(d, $"{id}.rufmap"));
-            });
+        // Maps is a local workspace with user-enabled 14-day retention.
+        // Its lifecycle is verified in MapLibraryRetentionTests, not frozen to a historical count.
 
         // Integration of db1499a and Alex 715ee5a preserves existing assets and adds his delivery.
         Assert.Equal(98, backgrounds);
@@ -41,7 +36,6 @@ public sealed class MasterLibraryTests
         Assert.Equal(11014, objects);
         Assert.Equal(568, groundIds);
         Assert.Equal(10760, objectIds);
-        Assert.Equal(2019, maps);
     }
 
     [Fact]
