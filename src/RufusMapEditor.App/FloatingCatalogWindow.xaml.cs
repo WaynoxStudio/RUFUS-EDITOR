@@ -11,6 +11,9 @@ namespace RufusMapEditor.App;
 
 public partial class FloatingCatalogWindow : Window, INotifyPropertyChanged
 {
+    public const string ObjectDragFormat = "RufusMapEditor.MapObjectGfx";
+    private Point _objectDragStart;
+    private FrameworkElement? _objectDragTile;
     private readonly MainViewModel _vm;
     private CatalogHoverPopup? _hoverPopup;
     private bool _dockRequested;
@@ -31,6 +34,9 @@ public partial class FloatingCatalogWindow : Window, INotifyPropertyChanged
         ArgumentNullException.ThrowIfNull(vm);
         _vm = vm;
         InitializeComponent();
+        PreviewMouseLeftButtonDown += BeginObjectDrag;
+        PreviewMouseLeftButtonUp += (_, _) => _objectDragTile = null;
+        PreviewMouseMove += MoveObjectDrag;
         DataContext = vm;
         Owner = Application.Current?.MainWindow;
         ThemeService.ApplyCatalogPanelTheme(this);
@@ -41,6 +47,41 @@ public partial class FloatingCatalogWindow : Window, INotifyPropertyChanged
     }
 
     public event Action? DockRequested;
+
+    private void BeginObjectDrag(object sender, MouseButtonEventArgs e)
+    {
+        _objectDragTile = null;
+        if (e.OriginalSource is not DependencyObject origin || IsFavoriteStarSource(origin))
+            return;
+        for (var node = origin; node is Visual; node = VisualTreeHelper.GetParent(node))
+        {
+            if (node is Border { DataContext: GfxItemVm item } tile
+                && item.Resource.Category == RufusMapEditor.Domain.Gfx.GfxCategory.Object)
+            {
+                _objectDragTile = tile;
+                _objectDragStart = e.GetPosition(this);
+                break;
+            }
+        }
+    }
+
+    private void MoveObjectDrag(object sender, MouseEventArgs e)
+    {
+        if (e.LeftButton != MouseButtonState.Pressed)
+        {
+            _objectDragTile = null;
+            return;
+        }
+        if (_objectDragTile is not { DataContext: GfxItemVm item } tile)
+            return;
+        var delta = e.GetPosition(this) - _objectDragStart;
+        if (Math.Abs(delta.X) < SystemParameters.MinimumHorizontalDragDistance
+            && Math.Abs(delta.Y) < SystemParameters.MinimumVerticalDragDistance)
+            return;
+        _objectDragTile = null;
+        GfxHoverPopup.IsOpen = false;
+        DragDrop.DoDragDrop(tile, new DataObject(ObjectDragFormat, item.Id), DragDropEffects.Copy);
+    }
     public event PropertyChangedEventHandler? PropertyChanged;
 
     public double TileWidth { get; private set; } = BaseTileWidth;

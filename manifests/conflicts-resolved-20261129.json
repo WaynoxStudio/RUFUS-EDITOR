@@ -1,0 +1,719 @@
+{
+  "date": "2026-11-29T12:27:00.322Z",
+  "scope": "Local alex checkouts only; human client and server untouched",
+  "gameRef": "0af45635c06b0e036abf7e943665a0b8da94cbec",
+  "editorRef": "db1499a8494b100588fd2cb841a1066668ba9763",
+  "editorFilesInstalled": 169,
+  "gameFilesInstalled": 5,
+  "decisions": {
+    "safeMapPackages": 64,
+    "decisions": [
+      {
+        "map": "10337",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": true,
+        "sameGeometry": false
+      },
+      {
+        "map": "30001",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30002",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30003",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30004",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30010",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30013",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30014",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30015",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30016",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30017",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30018",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30019",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30020",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30021",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30022",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30024",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30025",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30026",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30027",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30031",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30032",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30033",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30034",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30035",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30036",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30037",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30038",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30039",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30040",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30041",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30042",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30043",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30044",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30045",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30046",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30047",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30048",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30050",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30051",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30053",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30054",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30055",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "30056",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "31002",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31003",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31004",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31005",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31006",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31007",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31008",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31009",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31010",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31011",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31012",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31014",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31015",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31016",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "31017",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31018",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": true
+      },
+      {
+        "map": "31030",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "31034",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "31035",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": false,
+        "sameGeometry": false
+      },
+      {
+        "map": "31039",
+        "resolution": "Incoming map data adopted; Alex document identity/metadata retained",
+        "explicitReplacement": true,
+        "sameGeometry": false
+      },
+      {
+        "map": "30011",
+        "resolution": "Removed pre-existing conflict markers, preserving HEAD side matching saved MapData package",
+        "incomingDifferencesStillHeld": true
+      }
+    ],
+    "trees": "3178 and3209: pixels, dimensions and anchors identical; keep existing Arboles files, no resource replacement necessary",
+    "ignorePolicy": "Preserve Alex .gitignore protections",
+    "remainingMaps": [
+      "7411",
+      "30011(incoming variant only)"
+    ],
+    "remainingSprites": [
+      3060,
+      3061,
+      3062,
+      3063,
+      3065,
+      3066
+    ]
+  },
+  "binaries": {
+    "core": {
+      "before": "f117e1d322ec48cc0a1a001099cca2ae80bb51d49fa1cbfc936ee86303f87eed",
+      "after": "d2b3898da3b4036ec23e0d616b64fcc2023bbdaf655ffeb5e5be8ba8e53ae7fa",
+      "replacedRoots": 2,
+      "addedOverlay": 1,
+      "preservedLocalTags": 7897,
+      "vipRootAnd15GraphicsUnchanged": true,
+      "oldFinisherCatalogUnchanged": true,
+      "giftsAndPassTabsUnchanged": true
+    },
+    "loader": {
+      "before": "13727728c823190d37e0573e369db7fd00541517fd25d592e2bc4b3b85ec383a",
+      "after": "9568441b7b877431a826499ef384f4b2c5626263b74d9e16c9c859d64505f219",
+      "replacedInitializers": 1,
+      "addedRoots": 1,
+      "preservedLocalTags": 1758,
+      "qualityRootsUnchanged": true
+    },
+    "live": false
+  },
+  "qa": {
+    "checks": 250,
+    "errors": [],
+    "concurrent7411": [
+      {
+        "path": "Library/Maps/7411/7411.rufmap",
+        "before": "e04b30da1fb34b65f61c7058d318ed5fc24899b5",
+        "now": "d81b5c8676a8ac7befda630dbdf72fae7e61fceb",
+        "plannedWrite": false
+      },
+      {
+        "path": "Library/Maps/7411/7411.png",
+        "before": "a5ecd51f4490eb3bab93b21562e2eb5887efd905",
+        "now": "7223912c3b45fdac45839af93790af61a6a63038",
+        "plannedWrite": false
+      },
+      {
+        "path": "Library/Maps/7411/7411_AME.swf",
+        "before": "1d5355a35f283e3980b2bc4cf0ccaef5f9e605d5",
+        "now": "b479c30a58a9513290045570f516787f69295a5a",
+        "plannedWrite": false
+      },
+      {
+        "path": "Library/Maps/7411/7411_MapData.txt",
+        "before": "783a4c602fd40ab2332895a312ea476c210de2ae",
+        "now": "83ed69f0b897d32d263e5a85e419f01bbcc4e7be",
+        "plannedWrite": false
+      }
+    ],
+    "nativeOverlay": {
+      "checks": "return preserved:OK|position:OK|click retained:OK|tooltip retained:OK|single label:OK|catalog retained:OK|original calls:OK",
+      "nativeFlash": true,
+      "passed": true
+    },
+    "sourceTests": {
+      "passed": true,
+      "checks": 20,
+      "qualityMarkupPreserved": true,
+      "preferencesPreserved": true,
+      "rememberAndLoginPreserved": true,
+      "configOnlyAddsLanguages": true,
+      "reloadContract": true,
+      "finisherCatalogPreserved": true,
+      "live": false
+    },
+    "vipIntact": true,
+    "protected7411NotWritten": true,
+    "protectedSpritesIntact": true,
+    "live": false
+  },
+  "mapRenders": {
+    "10337": {
+      "success": true,
+      "mapId": 10337,
+      "cells": 595,
+      "rendered": 19,
+      "missing": [],
+      "width": 780,
+      "height": 546
+    },
+    "31039": {
+      "success": true,
+      "mapId": 31039,
+      "cells": 479,
+      "rendered": 2,
+      "missing": [],
+      "width": 728,
+      "height": 416
+    }
+  },
+  "pending": {
+    "map7411": [
+      {
+        "cell": 31,
+        "differences": [
+          {
+            "field": "movement",
+            "alex": 0,
+            "ruben": 4
+          }
+        ]
+      },
+      {
+        "cell": 44,
+        "differences": [
+          {
+            "field": "movement",
+            "alex": 0,
+            "ruben": 4
+          },
+          {
+            "field": "object1",
+            "alex": 205,
+            "ruben": 0
+          },
+          {
+            "field": "object2",
+            "alex": 0,
+            "ruben": 205
+          }
+        ]
+      },
+      {
+        "cell": 77,
+        "differences": [
+          {
+            "field": "movement",
+            "alex": 0,
+            "ruben": 4
+          },
+          {
+            "field": "object1",
+            "alex": 957,
+            "ruben": 0
+          },
+          {
+            "field": "object2",
+            "alex": 0,
+            "ruben": 957
+          }
+        ]
+      },
+      {
+        "cell": 163,
+        "differences": [
+          {
+            "field": "movement",
+            "alex": 0,
+            "ruben": 4
+          },
+          {
+            "field": "object1",
+            "alex": 0,
+            "ruben": 1030
+          }
+        ]
+      },
+      {
+        "cell": 178,
+        "differences": [
+          {
+            "field": "movement",
+            "alex": 0,
+            "ruben": 4
+          },
+          {
+            "field": "ground",
+            "alex": 0,
+            "ruben": 244
+          },
+          {
+            "field": "flipG",
+            "alex": false,
+            "ruben": true
+          }
+        ]
+      },
+      {
+        "cell": 191,
+        "differences": [
+          {
+            "field": "movement",
+            "alex": 0,
+            "ruben": 4
+          },
+          {
+            "field": "object2",
+            "alex": 0,
+            "ruben": 3120
+          }
+        ]
+      },
+      {
+        "cell": 206,
+        "differences": [
+          {
+            "field": "movement",
+            "alex": 0,
+            "ruben": 4
+          },
+          {
+            "field": "ground",
+            "alex": 0,
+            "ruben": 163
+          }
+        ]
+      }
+    ],
+    "map30011": {
+      "fields": [
+        "dateMap",
+        "fightPlaces",
+        "musicId",
+        "capabilities",
+        "backgroundDefined",
+        "musicDefined",
+        "ambianceDefined",
+        "capabilitiesDefined",
+        "worldX",
+        "worldY",
+        "worldCoordinatesSet"
+      ],
+      "cells": [
+        {
+          "cell": 319,
+          "fields": [
+            {
+              "field": "object2",
+              "alex": 580,
+              "ruben": 0
+            },
+            {
+              "field": "flipO2",
+              "alex": true,
+              "ruben": false
+            }
+          ]
+        }
+      ]
+    },
+    "sprites": [
+      {
+        "path": "client/resources/app/retroclient/clips/sprites/3060.swf",
+        "bytes": {
+          "local": 174935,
+          "incoming": 33553
+        },
+        "sameUncompressedBase": null,
+        "sameUncompressedIncoming": false
+      },
+      {
+        "path": "client/resources/app/retroclient/clips/sprites/3061.swf",
+        "bytes": {
+          "local": 197791,
+          "incoming": 35356
+        },
+        "sameUncompressedBase": null,
+        "sameUncompressedIncoming": false
+      },
+      {
+        "path": "client/resources/app/retroclient/clips/sprites/3062.swf",
+        "bytes": {
+          "local": 174766,
+          "incoming": 222412
+        },
+        "sameUncompressedBase": null,
+        "sameUncompressedIncoming": false
+      },
+      {
+        "path": "client/resources/app/retroclient/clips/sprites/3063.swf",
+        "bytes": {
+          "local": 174043,
+          "incoming": 804707
+        },
+        "sameUncompressedBase": null,
+        "sameUncompressedIncoming": false
+      },
+      {
+        "path": "client/resources/app/retroclient/clips/sprites/3065.swf",
+        "bytes": {
+          "local": 184209,
+          "incoming": 192723
+        },
+        "sameUncompressedBase": null,
+        "sameUncompressedIncoming": false
+      },
+      {
+        "path": "client/resources/app/retroclient/clips/sprites/3066.swf",
+        "bytes": {
+          "local": 558403,
+          "incoming": 1828392
+        },
+        "sameUncompressedBase": null,
+        "sameUncompressedIncoming": false
+      }
+    ]
+  },
+  "backup": "C:/Users/alex_/Desktop/RUFUS/back ups RUFUS/resolver-conflictos-20261129",
+  "serverRestarted": false,
+  "remoteWritten": false,
+  "pushed": false,
+  "inGameVerified": false
+}

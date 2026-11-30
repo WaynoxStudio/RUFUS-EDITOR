@@ -182,7 +182,7 @@ public sealed class QuestsEsRepairDetectionFix10Tests
         // Align stage/obj to remote so only layout differs.
         AlignWorkspaceToRemote(ws, snap);
 
-        var batch = QuestsEsPublishBatchBuilder.Build(ws, snap);
+        var batch = QuestsEsPublishBatchBuilder.BuildWithRepairs(ws, snap);
         Assert.True(batch.IsValid, string.Join("\n", batch.Errors));
         Assert.Equal(1, batch.NewMissionCount);
         Assert.Equal(1278, batch.TargetVersion);

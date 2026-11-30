@@ -206,7 +206,8 @@ public sealed partial class MainViewModel
 
     private static async Task<string> RunScene20ToolAsync(string tool,params string[] args)
     {
-        var start=new ProcessStartInfo("python"){UseShellExecute=false,CreateNoWindow=true,RedirectStandardOutput=true,RedirectStandardError=true};
+        var start=new ProcessStartInfo(RufusMapEditor.App.Services.MapPublisherPython.Executable){UseShellExecute=false,CreateNoWindow=true,RedirectStandardOutput=true,RedirectStandardError=true};
+        RufusMapEditor.App.Services.MapPublisherPython.AddScriptBootstrap(start);
         start.ArgumentList.Add(Path.Combine(AppContext.BaseDirectory,"tools","MapClientPublish",tool));foreach(var arg in args)start.ArgumentList.Add(arg);
         using var process=Process.Start(start)??throw new InvalidOperationException("No se pudo iniciar la exportacion 2.0.");
         var output=process.StandardOutput.ReadToEndAsync();var error=process.StandardError.ReadToEndAsync();await process.WaitForExitAsync();var text=await output;var errors=await error;

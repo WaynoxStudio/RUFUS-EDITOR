@@ -27,7 +27,7 @@ public sealed class GfxCatalogBuildResult
 /// </summary>
 public static class AstriaGfxCatalogBuilder
 {
-    public static GfxCatalogBuildResult Build(string installRoot)
+    public static GfxCatalogBuildResult Build(string installRoot, bool applyObjectPlacements = true)
     {
         ArgumentException.ThrowIfNullOrWhiteSpace(installRoot);
         var totalSw = Stopwatch.StartNew();
@@ -74,6 +74,9 @@ public static class AstriaGfxCatalogBuilder
 
         BindAnchors(grounds, groundXml.AnchorsById, groundXml.AmbiguousAnchorsById, GfxCategory.Ground, issues, ref imagesWithoutAnchor, ref xmlWithoutImage);
         BindAnchors(objects, objectXml.AnchorsById, objectXml.AmbiguousAnchorsById, GfxCategory.Object, issues, ref imagesWithoutAnchor, ref xmlWithoutImage);
+
+        if (applyObjectPlacements)
+            ObjectPlacementOverride.Apply(installRoot, objects, issues);
 
         // Informational: same numeric ID across categories is legitimate (separate namespaces).
         ReportCrossCategoryOverlaps(backgrounds, grounds, objects, issues);

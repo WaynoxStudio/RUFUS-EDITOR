@@ -81,7 +81,8 @@ public static class ImportedMapClientPublisher
     {
         var script = Path.Combine(AppContext.BaseDirectory, "tools", "MapClientPublish", "publish_import20.py");
         if (!File.Exists(script)) throw new FileNotFoundException("Falta la herramienta de publicación de mapas 2.0.", script);
-        var start = new ProcessStartInfo("python") { UseShellExecute = false, CreateNoWindow = true, RedirectStandardOutput = true, RedirectStandardError = true };
+        var start = new ProcessStartInfo(MapPublisherPython.Executable) { UseShellExecute = false, CreateNoWindow = true, RedirectStandardOutput = true, RedirectStandardError = true };
+        MapPublisherPython.AddScriptBootstrap(start);
         foreach (var arg in new[] { script, "--map-id", mapId.ToString(System.Globalization.CultureInfo.InvariantCulture), "--library", library, "--clips", ResolveClientClips(configuredClips), "--publish" })
             start.ArgumentList.Add(arg);
         using var process = Process.Start(start) ?? throw new InvalidOperationException("No se pudo iniciar el publicador de gráficos.");

@@ -82,3 +82,15 @@ openai*.key
 # Respaldos locales de versiones; no son fuentes del proyecto.
 /Archivo/Version-anterior-*/
 /artifacts/
+
+# Local-only preparation, backups and personal assistant rules
+/_backups*/
+/_reverted*/
+/_upload_dofus/
+/.cursor/
+**/__pycache__/
+*.pyc
+/Library/Images/backgrounds/*.before-*
+
+# Bloqueo local de la consola Objects
+Library/XML/ObjectPlacements/objects.lock

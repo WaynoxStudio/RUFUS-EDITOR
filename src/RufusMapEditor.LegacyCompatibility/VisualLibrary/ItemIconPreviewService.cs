@@ -61,7 +61,14 @@ public sealed class ItemIconPreviewService
     {
         if (gfxId <= 0)
             return null;
-        var (rel, _, _) = VisualClipPaths.ResolveItemIcon(_clipsRoot, gfxId, typeId);
+        var (rel, _, exists) = VisualClipPaths.ResolveItemIcon(_clipsRoot, gfxId, typeId);
+        if (!exists && typeId > 0)
+        {
+            var typed = ItemIconPreviewKey.FromResolvedSwfRelativePath(VisualClipPaths.ItemIconRelativeByType(typeId, gfxId));
+            var prepared = PortableVisualStore.ResolveItemSwfPreviewPngPath(_libraryRoot, typed.FileStem);
+            if (prepared is not null && File.Exists(prepared))
+                return typed;
+        }
         return ItemIconPreviewKey.TryFromResolvedSwfRelativePath(rel, out var key) ? key : null;
     }
 
