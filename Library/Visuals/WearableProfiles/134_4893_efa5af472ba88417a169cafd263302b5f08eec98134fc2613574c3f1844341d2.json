@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "Asset": {
+    "BankRelativePath": "sprites/accessories/nuevos_items/rufus_sombreros_01.swf",
+    "BankSha256": "8ec3ce8784d0969f6a9182a14606af24e5b5b006b84ce2f4d31fd193dbcb7a5d",
+    "ExportName": "134_4893",
+    "SourceFilePath": null
+  },
+  "ItemIds": [
+    30122
+  ],
+  "Rules": [
+    {
+      "BodyGfx": 10,
+      "BodySha256": "aeff641ab6e8ca340ac299f09af034029d2c5fd0d43133cf8c0126bb7837b9c5",
+      "Animation": "static",
+      "Direction": "2",
+      "RealSourceAnchor": "/rufusWearableScene/actor/body/pose/instance526/instance545",
+      "NativeAnchorMatrix": [
+        0.720039081573486,
+        0.028935045003891,
+        -0.028935045003891,
+        0.720039081573486,
+        -0.950000000000003,
+        -34.85
+      ],
+      "AdjustmentMatrix": [
+        1,
+        0,
+        -0,
+        1,
+        0.028,
+        7.918
+      ]
+    },
+    {
+      "BodyGfx": 10,
+      "BodySha256": "aeff641ab6e8ca340ac299f09af034029d2c5fd0d43133cf8c0126bb7837b9c5",
+      "Animation": "static",
+      "Direction": "3",
+      "RealSourceAnchor": "/rufusWearableScene/actor/body/pose/instance592/instance608",
+      "NativeAnchorMatrix": [
+        -0.719984102249146,
+        0,
+        -0.0196241959929466,
+        0.719984102249146,
+        0.200000000000003,
+        -35.1
+      ],
+      "AdjustmentMatrix": [
+        1,
+        0,
+        -0,
+        1,
+        -1.223,
+        9.448
+      ]
+    },
+    {
+      "BodyGfx": 10,
+      "BodySha256": "aeff641ab6e8ca340ac299f09af034029d2c5fd0d43133cf8c0126bb7837b9c5",
+      "Animation": "static",
+      "Direction": "4",
+      "RealSourceAnchor": "/rufusWearableScene/actor/body/pose/instance655/instance671",
+      "NativeAnchorMatrix": [
+        -0.719984102249146,
+        0,
+        0,
+        0.719984102249146,
+        -1.2,
+        -35.25
+      ],
+      "AdjustmentMatrix": [
+        1,
+        0,
+        -0,
+        1,
+        -2.97,
+        8.095
+      ]
+    },
+    {
+      "BodyGfx": 10,
+      "BodySha256": "aeff641ab6e8ca340ac299f09af034029d2c5fd0d43133cf8c0126bb7837b9c5",
+      "Animation": "static",
+      "Direction": "5",
+      "RealSourceAnchor": "/rufusWearableScene/actor/body/pose/instance718/instance737",
+      "NativeAnchorMatrix": [
+        -0.71287055015564,
+        -0.0985878944396973,
+        -0.0985878944396973,
+        0.71287055015564,
+        1.55,
+        -33.85
+      ],
+      "AdjustmentMatrix": [
+        1,
+        0,
+        -0,
+        1,
+        0.338,
+        7.496
+      ]
+    },
+    {
+      "BodyGfx": 10,
+      "BodySha256": "aeff641ab6e8ca340ac299f09af034029d2c5fd0d43133cf8c0126bb7837b9c5",
+      "Animation": "static",
+      "Direction": "6",
+      "RealSourceAnchor": "/rufusWearableScene/actor/body/pose/instance781/instance799",
+      "NativeAnchorMatrix": [
+        0.719984102249146,
+        0,
+        0,
+        0.719984102249146,
+        0.450000000000003,
+        -34.3
+      ],
+      "AdjustmentMatrix": [
+        1,
+        0,
+        -0,
+        1,
+        -0.135,
+        6.613
+      ]
+    },
+    {
+      "BodyGfx": 10,
+      "BodySha256": "aeff641ab6e8ca340ac299f09af034029d2c5fd0d43133cf8c0126bb7837b9c5",
+      "Animation": "static",
+      "Direction": "7",
+      "RealSourceAnchor": "/rufusWearableScene/actor/body/pose/instance844/instance863",
+      "NativeAnchorMatrix": [
+        0.71287055015564,
+        -0.0985878944396973,
+        0.0985878944396973,
+        0.71287055015564,
+        -1.55,
+        -33.85
+      ],
+      "AdjustmentMatrix": [
+        1,
+        0,
+        -0,
+        1,
+        1.172,
+        7.34
+      ]
+    },
+    {
+      "BodyGfx": 10,
+      "BodySha256": "aeff641ab6e8ca340ac299f09af034029d2c5fd0d43133cf8c0126bb7837b9c5",
+      "Animation": "static",
+      "Direction": "0",
+      "RealSourceAnchor": "/rufusWearableScene/actor/body/pose/instance907/instance923",
+      "NativeAnchorMatrix": [
+        0.719984102249146,
+        0,
+        0,
+        0.719984102249146,
+        1.2,
+        -35.25
+      ],
+      "AdjustmentMatrix": [
+        1,
+        0,
+        -0,
+        1,
+        -2.158,
+        7.828
+      ]
+    },
+    {
+      "BodyGfx": 10,
+      "BodySha256": "aeff641ab6e8ca340ac299f09af034029d2c5fd0d43133cf8c0126bb7837b9c5",
+      "Animation": "static",
+      "Direction": "1",
+      "RealSourceAnchor": "/rufusWearableScene/actor/body/pose/instance970/instance986",
+      "NativeAnchorMatrix": [
+        0.719984102249146,
+        0,
+        0.0196241959929466,
+        0.719984102249146,
+        -0.200000000000003,
+        -35.1
+      ],
+      "AdjustmentMatrix": [
+        1,
+        0,
+        -0,
+        1,
+        -0.81,
+        9.178
+      ]
+    }
+  ]
+}

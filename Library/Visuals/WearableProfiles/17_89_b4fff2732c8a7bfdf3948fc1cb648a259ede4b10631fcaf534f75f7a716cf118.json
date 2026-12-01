@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "Asset": {
+    "BankRelativePath": "sprites/accessories/a2.swf",
+    "BankSha256": "27bbc44efa05aeefbb3d25e26e132b57f20d95cd4394f15bf8dc542e3ea83089",
+    "ExportName": "17_89",
+    "SourceFilePath": null
+  },
+  "ItemIds": [
+    7174
+  ],
+  "Rules": [
+    {
+      "BodyGfx": 10,
+      "BodySha256": "aeff641ab6e8ca340ac299f09af034029d2c5fd0d43133cf8c0126bb7837b9c5",
+      "Animation": "run",
+      "Direction": "2",
+      "RealSourceAnchor": "/rufusWearableScene/actor/body/pose/instance6279/instance6281",
+      "NativeAnchorMatrix": [
+        -0.813518333435059,
+        0.00086516747251153,
+        0.251434135437012,
+        0.933955097198486,
+        -1.35,
+        -29.55
+      ],
+      "AdjustmentMatrix": [
+        1,
+        0,
+        -0,
+        1,
+        1.762,
+        2.26
+      ]
+    }
+  ]
+}

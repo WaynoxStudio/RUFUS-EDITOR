@@ -1,0 +1,83 @@
+<UserControl x:Class="RufusMapEditor.Admin.Views.WearableAnchorView"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+ <Grid Margin="12">
+  <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+  <StackPanel>
+   <TextBlock Text="Apariencias equipadas" FontSize="21" FontWeight="Bold"/>
+   <TextBlock Text="Ajustes locales sobre el personaje real. El cliente y los datos del juego permanecen intactos." Margin="0,5,0,10" TextWrapping="Wrap"/>
+   <WrapPanel><Button x:Name="ScanButton" Content="Leer accesorios y personajes" Click="Scan_Click" Padding="12,5"/>
+    <Button Content="Elegir reproductor Flash…" Click="Player_Click" Margin="8,0" Padding="12,5"/>
+    <Button x:Name="StartButton" Content="Iniciar vista previa" Click="Start_Click" Padding="12,5"/>
+    <Button Content="Importar SWF…" Click="Import_Click" Margin="8,0" Padding="12,5"/><Button Content="Detener" Click="Stop_Click" Margin="8,0" Padding="12,5"/>
+   </WrapPanel>
+  </StackPanel>
+  <Grid Grid.Row="1" Margin="0,12,0,8">
+   <Grid.ColumnDefinitions><ColumnDefinition Width="285"/><ColumnDefinition Width="*"/><ColumnDefinition Width="245"/></Grid.ColumnDefinitions>
+   <DockPanel Margin="0,0,10,0">
+    <StackPanel DockPanel.Dock="Top"><TextBlock Text="Accesorio / banco exacto" FontWeight="Bold"/>
+     <ComboBox x:Name="AssetType" SelectedIndex="0" SelectionChanged="Type_Changed" Margin="0,6"><ComboBoxItem Content="Sombreros"/><ComboBoxItem Content="Capas"/><ComboBoxItem Content="Mascotas"/><ComboBoxItem Content="Todos"/></ComboBox><TextBox x:Name="Search" TextChanged="Search_Changed" Margin="0,6" ToolTip="Buscar por nombre, objeto, enlace o banco"/>
+     <Button Content="Ver catálogo de miniaturas" Click="OpenCatalog_Click" Padding="8,5" Margin="0,0,0,8"/>
+     <TextBlock Text="Cada banco duplicado se elige por separado." TextWrapping="Wrap" Margin="0,0,0,8"/>
+    </StackPanel>
+    <ListBox x:Name="Assets" SelectionChanged="Asset_Changed" MouseLeftButtonUp="Asset_ListClick" ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling" ScrollViewer.CanContentScroll="True">
+     <ListBox.ItemTemplate><DataTemplate><StackPanel Margin="2,4" ToolTip="{Binding SearchText}"><TextBlock Text="{Binding DisplayName}" FontWeight="Bold" TextWrapping="Wrap" MaxHeight="40"/><TextBlock Text="{Binding Identity.ExportName}" FontSize="11"/><TextBlock Text="{Binding Identity.BankRelativePath}" TextTrimming="CharacterEllipsis" FontSize="10"/></StackPanel></DataTemplate></ListBox.ItemTemplate>
+    </ListBox>
+   </DockPanel>
+   <TabControl x:Name="PreviewTabs" Grid.Column="1" SelectionChanged="PreviewTabs_Changed">
+    <TabItem Header="Personaje">
+     <Border Background="#292D32" BorderBrush="#667078" BorderThickness="1" ClipToBounds="True">
+      <Grid><Image x:Name="Preview" Stretch="Uniform" MouseLeftButtonDown="Preview_Down" MouseMove="Preview_Move" MouseLeftButtonUp="Preview_Up" ToolTip="Clic: girar el personaje. Arrastrar: mover la apariencia seleccionada."/>
+       <TextBlock x:Name="PreviewHint" Text="Inicia la vista previa para ajustar sobre el personaje. Un clic gira; arrastrar mueve la apariencia." Foreground="White" TextWrapping="Wrap" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="25" IsHitTestVisible="False"/>
+      </Grid>
+     </Border>
+    </TabItem>
+    <TabItem Header="Catálogo">
+     <Grid Margin="6" Background="#E8E1C9">
+      <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+      <TextBlock Text="Haz clic en una miniatura para probarla en el personaje." TextWrapping="Wrap" Margin="0,0,0,8"/>
+      <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+       <ItemsControl x:Name="CatalogCards">
+        <ItemsControl.ItemsPanel><ItemsPanelTemplate><UniformGrid Columns="3"/></ItemsPanelTemplate></ItemsControl.ItemsPanel>
+        <ItemsControl.ItemTemplate><DataTemplate>
+         <Button Click="CatalogCard_Click" Tag="{Binding Asset}" Margin="3" Padding="5" HorizontalContentAlignment="Stretch" ToolTip="{Binding Detail}">
+          <StackPanel><Grid Height="105"><Image Source="{Binding Thumbnail}" Stretch="Uniform"/><TextBlock Text="{Binding PreviewStatus}" TextWrapping="Wrap" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="11"/></Grid>
+           <TextBlock Text="{Binding Asset.DisplayName}" TextWrapping="Wrap" FontWeight="SemiBold" FontSize="11" Height="32" Margin="0,4,0,2"/>
+           <TextBlock Text="{Binding Asset.Identity.ExportName}" FontSize="10" TextTrimming="CharacterEllipsis"/>
+          </StackPanel>
+         </Button>
+        </DataTemplate></ItemsControl.ItemTemplate>
+       </ItemsControl>
+      </ScrollViewer>
+      <DockPanel Grid.Row="2" Margin="0,8,0,0"><Button x:Name="PreviousCatalogPage" Content="Anterior" Click="PreviousCatalogPage_Click" Padding="9,4"/><Button x:Name="NextCatalogPage" Content="Siguiente" Click="NextCatalogPage_Click" Padding="9,4" DockPanel.Dock="Right"/><TextBlock x:Name="CatalogPageInfo" Text="Sin elementos" TextAlignment="Center" VerticalAlignment="Center" Margin="5,0"/></DockPanel>
+     </Grid>
+    </TabItem>
+   </TabControl>
+   <Grid Grid.Column="2" Margin="12,0,0,0">
+    <Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"><StackPanel>
+    <TextBlock Text="Personaje" FontWeight="Bold"/><ComboBox x:Name="Bodies" DisplayMemberPath="DisplayName" SelectionChanged="Context_Changed" Margin="0,5,0,10"/>
+    <TextBlock Text="Movimiento"/><ComboBox x:Name="Animations" SelectionChanged="Context_Changed" Margin="0,5,0,10"/>
+    <TextBlock Text="Zoom de vista (%)"/><TextBox x:Name="Zoom" Text="500" LostFocus="Zoom_Changed" Margin="0,5,0,10"/><TextBlock Text="Dirección nativa"/><ComboBox x:Name="Directions" SelectionChanged="Context_Changed" Margin="0,5,0,10"/>
+    <CheckBox x:Name="AllBodies" Content="Mostrar también otros cuerpos" Click="BodyFilter_Click" Margin="0,0,0,8"/>
+    <CheckBox x:Name="AllPoses" Margin="0,0,0,8" HorizontalContentAlignment="Stretch" ToolTip="Guarda una regla general para este cuerpo. Conserva las reglas específicas: éstas tienen prioridad.">
+     <TextBlock Text="Aplicar a todos los movimientos de este cuerpo" TextWrapping="Wrap" MaxWidth="190"/>
+    </CheckBox>
+    <CheckBox x:Name="Playing" Content="Reproducir movimiento" IsChecked="True" Click="Playing_Click" Margin="0,0,0,10"/>
+    <TextBlock Text="Anclaje observado" FontWeight="Bold"/><TextBlock x:Name="AnchorInfo" Text="Aún no medido" TextWrapping="Wrap" Margin="0,5,0,12"/>
+    <TextBlock Text="Desplazamiento X / Y (píxeles locales)"/><WrapPanel><TextBox x:Name="OffsetX" Text="0" Width="95" LostFocus="Transform_Changed"/><TextBox x:Name="OffsetY" Text="0" Width="95" Margin="7,0,0,0" LostFocus="Transform_Changed"/></WrapPanel>
+    <TextBlock Text="Escala X / Y (%)" Margin="0,10,0,4"/><WrapPanel><TextBox x:Name="Scale" Text="100" Width="95" LostFocus="Transform_Changed"/><TextBox x:Name="ScaleY" Text="100" Width="95" Margin="7,0,0,0" LostFocus="Transform_Changed"/></WrapPanel>
+    <TextBlock Text="Rotación (grados)" Margin="0,10,0,4"/><TextBox x:Name="Rotation" Text="0" Width="95" HorizontalAlignment="Left" LostFocus="Transform_Changed"/>
+    <Button Content="Aplicar y guardar ajuste" Click="Apply_Click" Margin="0,10,0,4" Padding="8,5" ToolTip="Sobrescribe la regla actual del perfil y conserva las demás. No modifica el banco SWF original."/>
+    <Button Content="Restablecer ajuste" Click="Reset_Click" Padding="8,5"/>
+    <TextBlock Text="Colores del personaje (#RRGGBB)" Margin="0,12,0,4"/><TextBox x:Name="Colors" Text="#D6A679,#5A534C,#ABC2CE" LostFocus="Colors_Changed"/>
+    </StackPanel></ScrollViewer>
+    <StackPanel Grid.Row="1" Margin="0,10,0,0">
+     <Button x:Name="SaveButton" Content="Guardar perfil local" Click="Save_Click" Margin="0,0,0,5" Padding="8,6" IsEnabled="False"/>
+     <Button x:Name="ExportButton" Content="Exportar paquete local…" Click="Export_Click" Padding="8,6" ToolTip="Exporta el banco SWF fuente intacto y el perfil JSON. No genera un SWF ajustado ni instala cambios en el juego."/>
+     <TextBlock Text="Perfil local; no se instala en el juego." TextWrapping="Wrap" FontSize="11" Margin="0,8,0,0"/>
+    </StackPanel>
+   </Grid>
+  </Grid>
+  <TextBlock x:Name="Status" Grid.Row="2" Text="Selecciona la carpeta clips en Configuración y carga el catálogo." TextWrapping="Wrap"/>
+ </Grid>
+</UserControl>

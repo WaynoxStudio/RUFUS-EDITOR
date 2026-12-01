@@ -1,0 +1,60 @@
+{
+  "Version": 1,
+  "Asset": {
+    "BankRelativePath": "sprites/accessories/nuevos_items/rufus_sombreros_01.swf",
+    "BankSha256": "8ec3ce8784d0969f6a9182a14606af24e5b5b006b84ce2f4d31fd193dbcb7a5d",
+    "ExportName": "134_5012",
+    "SourceFilePath": null
+  },
+  "ItemIds": [
+    30332
+  ],
+  "Rules": [
+    {
+      "BodyGfx": 121,
+      "BodySha256": "8e8b0ae5c72e3e2e3cbc65e1f79ccb6e0e287932a56240c215ccfac814467e31",
+      "Animation": "run",
+      "Direction": "2",
+      "RealSourceAnchor": "/rufusWearableScene/actor/body/pose/instance802/instance822",
+      "NativeAnchorMatrix": [
+        0.799392700195313,
+        0.0420074462890625,
+        -0.0420074462890625,
+        0.799392700195313,
+        0,
+        -32.75
+      ],
+      "AdjustmentMatrix": [
+        1,
+        0,
+        -0,
+        1,
+        -0.506,
+        9.243
+      ]
+    },
+    {
+      "BodyGfx": 121,
+      "BodySha256": "8e8b0ae5c72e3e2e3cbc65e1f79ccb6e0e287932a56240c215ccfac814467e31",
+      "Animation": "*",
+      "Direction": "*",
+      "RealSourceAnchor": "/rufusWearableScene/actor/body/pose/instance802/instance822",
+      "NativeAnchorMatrix": [
+        0.799392700195313,
+        0.0420074462890625,
+        -0.0420074462890625,
+        0.799392700195313,
+        0,
+        -32.75
+      ],
+      "AdjustmentMatrix": [
+        1,
+        0,
+        -0,
+        1,
+        -0.506,
+        9.243
+      ]
+    }
+  ]
+}

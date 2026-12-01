@@ -1,14 +1,9 @@
 {
   "formatVersion": 1,
-  "documentId": "41b29c50-40a8-4801-a2bc-39ca629b348a",
-  "createdUtc": "2026-11-20T23:29:26.6378569+00:00",
-  "modifiedUtc": "2026-11-20T23:29:26.6379394+00:00",
+  "documentId": "73444a80-cb61-4def-b9b1-163dd394171f",
+  "createdUtc": "2026-11-30T23:44:51.2583284+00:00",
+  "modifiedUtc": "2026-11-30T23:44:51.2602908+00:00",
   "projectName": "7411",
-  "source": {
-    "kind": "LegacyAstria",
-    "originalMapId": 7411,
-    "libraryPathHint": "C:\\Users\\rubez\\Desktop\\RUFUS EDITOR\\Library"
-  },
   "map": {
     "id": 7411,
     "width": 15,

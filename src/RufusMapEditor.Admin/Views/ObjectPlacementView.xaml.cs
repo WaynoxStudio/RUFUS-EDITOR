@@ -8,6 +8,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
+using System.Windows.Threading;
 using RufusMapEditor.Domain.Gfx;
 using RufusMapEditor.LegacyCompatibility.Gfx;
 using RufusMapEditor.Rendering;
@@ -33,35 +34,101 @@ public partial class ObjectPlacementView : UserControl
     private double _zoom = 1;
     private bool _updating;
 
+    private readonly DispatcherTimer _searchDebounce = new(DispatcherPriority.Background) { Interval = TimeSpan.FromMilliseconds(180) };
+    private readonly Dictionary<string, Task<GfxCatalogBuildResult>> _catalogLoads = new(StringComparer.OrdinalIgnoreCase);
+    private long _catalogVersion;
+    private long _selectionVersion;
+    private CancellationTokenSource? _selectionCancellation;
+    private readonly object _imageCacheGate = new();
+    private readonly Dictionary<ImageKey, LinkedListNode<CachedImage>> _imageCache = new();
+    private readonly LinkedList<CachedImage> _imageLru = new();
+    private long _imageCacheBytes;
+    private const long ImageCacheLimit = 64L * 1024 * 1024;
+    private const int ImageCacheCount = 8;
+    private readonly record struct ImageKey(string Path, long Length, long WriteTicks);
+    private sealed record CachedImage(ImageKey Key, BitmapImage Bitmap, byte[] Sha256, long Bytes);
+    private sealed record SelectionPayload(CachedImage Image, string? Profile);
+    private Image? _previewImage;
+    private System.Windows.Shapes.Path? _gridPath;
+    private readonly MatrixTransform _imageTransform = new();
+    private readonly List<System.Windows.Shapes.Path> _guides = new();
+    private (double Width, double Height, double Zoom)? _gridLayout;
+
     public ObjectPlacementView(Func<string?> getRoot, Func<Task> refreshMaps)
     {
         _getRoot = getRoot;
         _refreshMaps = refreshMaps;
         InitializeComponent();
+        _searchDebounce.Tick += (_, _) => { _searchDebounce.Stop(); SelectSearchId(); };
+        Unloaded += (_, _) =>
+        {
+            _searchDebounce.Stop();
+            ++_catalogVersion;
+            CancelSelection();
+            _dragStart = null;
+            if (Preview.IsMouseCaptured) Preview.ReleaseMouseCapture();
+        };
     }
+
+    private static string? NormalizeRoot(string? root) => string.IsNullOrWhiteSpace(root) ? null : Path.TrimEndingDirectorySeparator(Path.GetFullPath(root));
 
     private async void LoadCatalog(object sender, RoutedEventArgs e)
     {
+        var version = ++_catalogVersion;
         try
         {
-            var root = _getRoot() ?? throw new InvalidOperationException("Selecciona la biblioteca en Mapas.");
-            if (root == _root && _catalog is not null)
+            var root = NormalizeRoot(_getRoot()) ?? throw new InvalidOperationException("Selecciona la biblioteca en Mapas.");
+            if (string.Equals(root, _root, StringComparison.OrdinalIgnoreCase) && _catalog is not null)
+            {
+                // A different pending root may have cleared the previous preview.
+                // Restore this root's selection without rebuilding its catalog.
+                if (_source is null && Objects.SelectedItem is int)
+                    SelectObject(Objects, null!);
                 return;
+            }
+            CancelSelection();
+            ClearSelectionState();
+            Objects.IsEnabled = false;
             Status.Text = "Cargando catálogo de Objects…";
-            var result = await Task.Run(() => AstriaGfxCatalogBuilder.Build(root, applyObjectPlacements: false));
+            // Loaded can fire repeatedly while the same scan is still running.
+            // Share that scan, but only the newest request may publish it.
+            if (!_catalogLoads.TryGetValue(root, out var pending))
+            {
+                pending = Task.Run(() => AstriaGfxCatalogBuilder.Build(root, applyObjectPlacements: false));
+                _catalogLoads.Add(root, pending);
+            }
+            GfxCatalogBuildResult result;
+            try { result = await pending; }
+            finally
+            {
+                if (_catalogLoads.TryGetValue(root, out var current) && ReferenceEquals(current, pending))
+                    _catalogLoads.Remove(root);
+            }
+            if (version != _catalogVersion || !string.Equals(root, NormalizeRoot(_getRoot()), StringComparison.OrdinalIgnoreCase))
+                return;
             _root = root;
             _catalog = result.Catalog;
             Objects.ItemsSource = _catalog.Enumerate(GfxCategory.Object).Select(item => item.Id).Order().ToArray();
             Status.Text = "Escribe un ID o arrastra un objeto desde el catálogo flotante.";
-            SearchObject(SearchId, null!);
+            SelectSearchId();
         }
         catch (Exception ex)
         {
-            Status.Text = ex.Message;
+            if (version == _catalogVersion) Status.Text = ex.Message;
+        }
+        finally
+        {
+            if (version == _catalogVersion) Objects.IsEnabled = true;
         }
     }
 
     private void SearchObject(object sender, TextChangedEventArgs e)
+    {
+        _searchDebounce.Stop();
+        if (_catalog is not null) _searchDebounce.Start();
+    }
+
+    private void SelectSearchId()
     {
         if (_catalog is not null && int.TryParse(SearchId.Text, out var id)
             && _catalog.TryGetObject(id, out _))
@@ -85,43 +152,123 @@ public partial class ObjectPlacementView : UserControl
         }
     }
 
-    private void SelectObject(object sender, SelectionChangedEventArgs e)
+    private void CancelSelection()
+    {
+        ++_selectionVersion;
+        _selectionCancellation?.Cancel();
+        _selectionCancellation?.Dispose();
+        _selectionCancellation = null;
+    }
+
+    private CachedImage LoadImage(GfxResource source, CancellationToken token)
+    {
+        token.ThrowIfCancellationRequested();
+        var info = new FileInfo(source.FilePath);
+        var key = new ImageKey(Path.GetFullPath(source.FilePath).ToUpperInvariant(), info.Length, info.LastWriteTimeUtc.Ticks);
+        lock (_imageCacheGate)
+        {
+            if (_imageCache.TryGetValue(key, out var hit))
+            {
+                _imageLru.Remove(hit);
+                _imageLru.AddFirst(hit);
+                return hit.Value;
+            }
+        }
+        using var stream = File.OpenRead(source.FilePath);
+        var checksum = SHA256.HashData(stream);
+        token.ThrowIfCancellationRequested();
+        stream.Position = 0;
+        var bitmap = new BitmapImage();
+        bitmap.BeginInit();
+        bitmap.CacheOption = BitmapCacheOption.OnLoad;
+        bitmap.StreamSource = stream;
+        bitmap.EndInit();
+        bitmap.Freeze();
+        token.ThrowIfCancellationRequested();
+        info.Refresh();
+        if (info.Length != key.Length || info.LastWriteTimeUtc.Ticks != key.WriteTicks)
+            throw new IOException("La imagen cambió mientras se cargaba. Vuelve a seleccionarla.");
+        var image = new CachedImage(key, bitmap, checksum, checked((long)bitmap.PixelWidth * bitmap.PixelHeight * 4));
+        if (image.Bytes <= ImageCacheLimit)
+        {
+            lock (_imageCacheGate)
+            {
+                if (_imageCache.TryGetValue(key, out var existing)) return existing.Value;
+                var node = _imageLru.AddFirst(image);
+                _imageCache.Add(key, node);
+                _imageCacheBytes += image.Bytes;
+                while (_imageCache.Count > ImageCacheCount || _imageCacheBytes > ImageCacheLimit)
+                {
+                    var last = _imageLru.Last!;
+                    _imageLru.RemoveLast();
+                    _imageCache.Remove(last.Value.Key);
+                    _imageCacheBytes -= last.Value.Bytes;
+                }
+            }
+        }
+        return image;
+    }
+
+    private void ClearSelectionState()
     {
         _source = null;
         _bitmap = null;
         _edit = null;
+        _loadedProfile = null;
+        _sourceHash = null;
+        _dragStart = null;
+        if (Preview.IsMouseCaptured) Preview.ReleaseMouseCapture();
+        DrawPreview();
+    }
+
+    private async void SelectObject(object sender, SelectionChangedEventArgs e)
+    {
+        CancelSelection();
+        var version = _selectionVersion;
+        ClearSelectionState();
         try
         {
-            if (_root is null || Objects.SelectedItem is not int id
+            if (_root is not { } root || Objects.SelectedItem is not int id
                 || _catalog?.TryGetObject(id, out var source) != true || source is null)
                 return;
-            var bitmap = new BitmapImage();
-            bitmap.BeginInit();
-            bitmap.CacheOption = BitmapCacheOption.OnLoad;
-            using var stream = File.OpenRead(source.FilePath);
-            _sourceHash = SHA256.HashData(stream);
-            stream.Position = 0;
-            bitmap.StreamSource = stream;
-            bitmap.EndInit();
-            var path = ObjectPlacementOverride.ProfilePath(_root, id);
-            _loadedProfile = File.Exists(path) ? File.ReadAllText(path) : null;
+            var cancellation = new CancellationTokenSource();
+            _selectionCancellation = cancellation;
+            var token = cancellation.Token;
+            Status.Text = $"Cargando GFX {id}…";
+            var loaded = await Task.Run(() =>
+            {
+                var image = LoadImage(source, token);
+                token.ThrowIfCancellationRequested();
+                var path = ObjectPlacementOverride.ProfilePath(root, id);
+                var profile = File.Exists(path) ? File.ReadAllText(path) : null;
+                token.ThrowIfCancellationRequested();
+                return new SelectionPayload(image, profile);
+            }, token);
+            if (token.IsCancellationRequested || version != _selectionVersion || Objects.SelectedItem is not int currentId
+                || currentId != id || !string.Equals(root, _root, StringComparison.OrdinalIgnoreCase)
+                || !string.Equals(root, NormalizeRoot(_getRoot()), StringComparison.OrdinalIgnoreCase))
+                return;
             var (x, y) = GfxPlacementMath.ResolveAnchor(source.Anchor?.X, source.Anchor?.Y,
                 source.PlacementWidth, source.PlacementHeight);
-            _edit = _loadedProfile is null ? new(x, y, 0, 0, 0, x, y, 0, 0, Guid.Empty)
-                : JsonSerializer.Deserialize<ObjectPlacementOverride>(_loadedProfile)
+            var edit = loaded.Profile is null ? new ObjectPlacementOverride(x, y, 0, 0, 0, x, y, 0, 0, Guid.Empty)
+                : JsonSerializer.Deserialize<ObjectPlacementOverride>(loaded.Profile)
                   ?? throw new InvalidDataException("Perfil de colocación inválido.");
-            _bitmap = bitmap;
+            _loadedProfile = loaded.Profile;
+            _sourceHash = loaded.Image.Sha256;
+            _edit = edit;
+            _bitmap = loaded.Image.Bitmap;
             _source = source;
             WriteFields();
             Status.Text = $"GFX {id} · {source.Folder} · {source.PlacementWidth} × {source.PlacementHeight}";
         }
+        catch (OperationCanceledException) { }
         catch (Exception ex)
         {
-            Status.Text = ex.Message;
+            if (version == _selectionVersion) Status.Text = ex.Message;
         }
         finally
         {
-            DrawPreview();
+            if (version == _selectionVersion) DrawPreview();
         }
     }
 
@@ -171,68 +318,70 @@ public partial class ObjectPlacementView : UserControl
 
     private void RefreshPreview(object sender, SizeChangedEventArgs e) => DrawPreview();
 
+    private void EnsurePreviewVisuals()
+    {
+        if (_previewImage is not null) return;
+        _gridPath = new System.Windows.Shapes.Path { Stroke = Brushes.SlateGray, Opacity = 0.45, IsHitTestVisible = false };
+        _previewImage = new Image { Stretch = Stretch.Fill, RenderTransform = _imageTransform, Cursor = Cursors.SizeAll };
+        Preview.Children.Add(_gridPath);
+        Preview.Children.Add(_previewImage);
+        foreach (var (color, width) in new[] { (Brushes.White, 1.5), (Brushes.Black, 5.0), (Brushes.DeepSkyBlue, 2.5), (Brushes.Black, 6.0), (Brushes.Orange, 3.0) })
+        {
+            var guide = new System.Windows.Shapes.Path { Stroke = color, StrokeThickness = width, IsHitTestVisible = false };
+            _guides.Add(guide);
+            Preview.Children.Add(guide);
+        }
+    }
+
     private void DrawPreview()
     {
-        if (Preview is null)
+        if (Preview is null) return;
+        EnsurePreviewVisuals();
+        var visible = _source is not null && _bitmap is not null && _edit is not null;
+        _previewImage!.Visibility = _gridPath!.Visibility = visible ? Visibility.Visible : Visibility.Collapsed;
+        foreach (var guide in _guides) guide.Visibility = visible ? Visibility.Visible : Visibility.Collapsed;
+        if (!visible || _edit is not { } edit)
+        {
+            _previewImage.Source = null;
             return;
-        Preview.Children.Clear();
-        if (_source is null || _bitmap is null || _edit is not { } edit)
-            return;
-
+        }
         _zoom = Math.Clamp(Math.Min(Preview.ActualWidth, Preview.ActualHeight)
             / Math.Max(300, Math.Max(SourceRect.Width, SourceRect.Height) * 2.4), 0.02, 2);
-        var cells = IsoGeometry.BuildCellCorners(21, 21);
-        var middle = cells[cells.Length / 2];
-        var origin = GfxPlacementMath.CalculateDrawPlacement(middle, 1, 1, 0, 0, false, 0, true);
         _center = new Point(Preview.ActualWidth / 2, Preview.ActualHeight / 2);
-        Point Screen(IsoGeometry.Point point) =>
-            new(_center.X + (point.X - origin.X) * _zoom, _center.Y + (point.Y - origin.Y) * _zoom);
-        var geometry = new StreamGeometry();
-        using (var grid = geometry.Open())
+        var layout = (Preview.ActualWidth, Preview.ActualHeight, _zoom);
+        if (_gridLayout != layout)
         {
-            foreach (var cell in cells)
-            {
-                grid.BeginFigure(Screen(cell.A), false, true);
-                grid.PolyLineTo(new[] { Screen(cell.B), Screen(cell.C), Screen(cell.D) }, true, false);
-            }
+            var cells = IsoGeometry.BuildCellCorners(21, 21);
+            var middle = cells[cells.Length / 2];
+            var origin = GfxPlacementMath.CalculateDrawPlacement(middle, 1, 1, 0, 0, false, 0, true);
+            Point Screen(IsoGeometry.Point point) =>
+                new(_center.X + (point.X - origin.X) * _zoom, _center.Y + (point.Y - origin.Y) * _zoom);
+            var geometry = new StreamGeometry();
+            using (var grid = geometry.Open())
+                foreach (var cell in cells)
+                {
+                    grid.BeginFigure(Screen(cell.A), false, true);
+                    grid.PolyLineTo(new[] { Screen(cell.B), Screen(cell.C), Screen(cell.D) }, true, false);
+                }
+            geometry.Freeze();
+            _gridPath.Data = geometry;
+            _gridLayout = layout;
         }
-        Preview.Children.Add(new System.Windows.Shapes.Path { Data = geometry, Stroke = Brushes.SlateGray, Opacity = 0.45 });
-
         var placement = Placement(edit);
         placement.Scale(_zoom, _zoom);
         placement.Translate(_center.X, _center.Y);
-        Preview.Children.Add(new Image
-        {
-            Source = _bitmap, Width = SourceRect.Width, Height = SourceRect.Height,
-            Stretch = Stretch.Fill, RenderTransform = new MatrixTransform(placement),
-            Cursor = Cursors.SizeAll,
-        });
+        _imageTransform.Matrix = placement;
+        _previewImage.Source = _bitmap;
+        _previewImage.Width = SourceRect.Width;
+        _previewImage.Height = SourceRect.Height;
         var pivot = placement.Transform(new Point(edit.AnchorX, edit.AnchorY));
-        if ((pivot - _center).Length > 1)
-            AddGuide(new LineGeometry(_center, pivot), Brushes.White, 1.5);
-
-        var cellRing = new EllipseGeometry(_center, 15, 15);
-        AddGuide(cellRing, Brushes.Black, 5);
-        AddGuide(cellRing, Brushes.DeepSkyBlue, 2.5);
-
+        _guides[0].Data = (pivot - _center).Length > 1 ? new LineGeometry(_center, pivot) : null;
+        var ring = new EllipseGeometry(_center, 15, 15);
+        _guides[1].Data = _guides[2].Data = ring;
         var cross = new GeometryGroup();
-        cross.Children.Add(new LineGeometry(
-            pivot - new Vector(10, 0), pivot + new Vector(10, 0)));
-        cross.Children.Add(new LineGeometry(
-            pivot - new Vector(0, 10), pivot + new Vector(0, 10)));
-        AddGuide(cross, Brushes.Black, 6);
-        AddGuide(cross, Brushes.Orange, 3);
-    }
-
-    private void AddGuide(Geometry geometry, Brush color, double thickness)
-    {
-        Preview.Children.Add(new System.Windows.Shapes.Path
-        {
-            Data = geometry,
-            Stroke = color,
-            StrokeThickness = thickness,
-            IsHitTestVisible = false,
-        });
+        cross.Children.Add(new LineGeometry(pivot - new Vector(10, 0), pivot + new Vector(10, 0)));
+        cross.Children.Add(new LineGeometry(pivot - new Vector(0, 10), pivot + new Vector(0, 10)));
+        _guides[3].Data = _guides[4].Data = cross;
     }
 
     private void BeginDrag(object sender, MouseButtonEventArgs e)

@@ -445,7 +445,7 @@ public partial class MainWindow : Window
         {
             AdminSection.Settings => new SettingsView(_workspace, this),
             AdminSection.Maps => CreateMapsEditor(),
-            AdminSection.Objects => new ObjectPlacementView(() =>
+            AdminSection.Objects => new ObjectsWorkspaceView(() =>
             {
                 var maps = (MapsEditorView)GetOrCreateView(AdminSection.Maps);
                 maps.ViewModel.EnsureLibraryLoaded();
