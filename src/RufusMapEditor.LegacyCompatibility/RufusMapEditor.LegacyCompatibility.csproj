@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\RufusMapEditor.Domain\RufusMapEditor.Domain.csproj" />
+    <EmbeddedResource Include="..\..\tools\WearablePreview\assets\NativeWearablePreview.action" LogicalName="NativeWearablePreview.action" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="Cont6aAudit" />

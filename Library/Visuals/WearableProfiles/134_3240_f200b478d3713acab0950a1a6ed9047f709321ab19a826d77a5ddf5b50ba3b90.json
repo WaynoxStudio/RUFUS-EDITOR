@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "Asset": {
+    "BankRelativePath": "sprites/accessories/nuevos_items/rufus_sombreros_01.swf",
+    "BankSha256": "8ec3ce8784d0969f6a9182a14606af24e5b5b006b84ce2f4d31fd193dbcb7a5d",
+    "ExportName": "134_3240",
+    "SourceFilePath": null
+  },
+  "ItemIds": [
+    33162
+  ],
+  "Rules": [
+    {
+      "BodyGfx": 121,
+      "BodySha256": "8e8b0ae5c72e3e2e3cbc65e1f79ccb6e0e287932a56240c215ccfac814467e31",
+      "Animation": "*",
+      "Direction": "*",
+      "RealSourceAnchor": "/rufusWearableScene/actor/body/pose/instance1182/instance1202",
+      "NativeAnchorMatrix": [
+        0.7994384765625,
+        0.0420379638671875,
+        -0.0420379638671875,
+        0.7994384765625,
+        0.0499999999999972,
+        -33
+      ],
+      "AdjustmentMatrix": [
+        1,
+        0,
+        -0,
+        1,
+        -0.083,
+        8.008
+      ]
+    }
+  ]
+}

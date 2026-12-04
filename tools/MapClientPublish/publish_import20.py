@@ -147,9 +147,9 @@ def register_symbols(raw,url,images):
  first=max(used,default=0)+1;assert first+len(images)<65536
  entries=b''.join(u16(first+i)+str(name).encode()+b'\0' for i,(name,_,_) in enumerate(images));imported=tag(57,url.encode()+b'\0'+u16(len(images))+entries);exported=tag(56,u16(len(images))+entries)
  at=next(st for st,c,p,en in ts if c in (39,1,0));out=swf(b[:at]+imported+exported+b[at:]);assert names<=set(exports(out));return out
-def register_inline(raw,url,images):
+def register_inline(raw,url,images,force_replace=None):
  """Keep imported scenery definitions in the same timeline as attachMovie."""
- b=body(raw);ts=list(tags(b));own=set();inline_defs=set();names={str(n) for n,_,_ in images}
+ b=body(raw);ts=list(tags(b));own=set();inline_defs=set();preserved=set();names={str(n) for n,_,_ in images};force_specs={str(k):v for k,v in (force_replace or {}).items()};force_replace=set(force_specs)
  for _,c,p,_ in ts:
   if c==57 and p.split(b'\0',1)[0]==url.encode():
    i=p.index(0)+1;n=struct.unpack_from('<H',p,i)[0];i+=2
@@ -158,8 +158,7 @@ def register_inline(raw,url,images):
  for name in names&set(current):
   cid=current[name]
   if cid in own:continue
-  sprite=by_id.get((39,cid));assert sprite is not None and ((83,cid-1) in by_id or (32,cid-1) in by_id) and (36,cid-2) in by_id,'Cannot replace a resource not owned by the import builder'
-  assert sprite[4:6]==tag(26,b'\x06'+u16(1)+u16(cid-1)+b'\0')[:2] and struct.unpack_from('<H',sprite,9)[0]==cid-1
+  sprite=by_id.get((39,cid));simple=sprite is not None and ((83,cid-1) in by_id or (32,cid-1) in by_id) and (36,cid-2) in by_id  if simple:simple=sprite[4:6]==tag(26,b'\x06'+u16(1)+u16(cid-1)+b'\0')[:2] and struct.unpack_from('<H',sprite,9)[0]==cid-1  if not simple:   if name in force_replace:own.add(cid)   else:preserved.add(name)   continue
   inline_defs.update((cid,cid-1,cid-2));own.add(cid)
  chunks=[b[:ts[0][0]]]
  for st,c,p,en in ts:
@@ -173,15 +172,15 @@ def register_inline(raw,url,images):
     entries.append(p[start:i])
    if entries:chunks.append(tag(56,u16(len(entries))+b''.join(entries)))
   else:chunks.append(b[st:en])
- b=b''.join(chunks);ts=list(tags(b));assert not(names&set(exports(swf(b)))), 'Existing inline symbols require a recorded backup before replacement'
+ b=b''.join(chunks);ts=list(tags(b));replace=names-preserved;assert not(replace&set(exports(swf(b)))), 'Existing inline symbols require a recorded backup before replacement'
  used=[];defs={2,6,7,10,11,14,20,21,22,32,33,34,35,36,37,39,46,48,60,75,83,84,87,90,91}
  for _,c,p,_ in ts:
   if c in defs and len(p)>=2:used.append(struct.unpack_from('<H',p)[0])
   if c in (57,71):
    i=p.index(0)+1+(2 if c==71 else 0);n=struct.unpack_from('<H',p,i)[0];i+=2
    for _ in range(n):used.append(struct.unpack_from('<H',p,i)[0]);i=p.index(0,i+2)+1
- cid=max(used,default=0)+1;assert cid+3*len(images)<65536;add=b''
- for name,p,anchor in images:add+=symbol(Image.open(p),anchor,cid,cid+1,cid+2,name);cid+=3
+ replacements=[item for item in images if str(item[0]) in replace];cid=max(used,default=0)+1;assert cid+3*len(replacements)<65536;add=b''
+ for name,p,anchor in replacements:  spec=force_specs.get(str(name),{});animation=spec.get('animation') if isinstance(spec,dict) else None  if animation:   source=int(animation['sourceCharacterId']);assert (39,source) in by_id,'No existe el simbolo animado origen '+str(source)   dx,dy=spec['offset'];placed=tag(26,b'\x06'+u16(1)+u16(source)+matrix(dx*20,dy*20)+b'\0')   add+=tag(39,u16(cid)+u16(1)+placed+tag(1,b'')+tag(0,b''))+export(cid,name);cid+=1  else:add+=symbol(Image.open(p),anchor,cid,cid+1,cid+2,name);cid+=3
  at=next(st for st,c,p,en in ts if c==1);out=swf(b[:at]+add+b[at:],raw[3]);assert names<=set(exports(out));return out
 class Blob(ctypes.Structure):_fields_=[('size',ctypes.c_uint32),('data',ctypes.POINTER(ctypes.c_char))]
 def secret(s):

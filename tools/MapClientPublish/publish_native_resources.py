@@ -2,7 +2,7 @@
 from pathlib import Path
 import argparse,json,hashlib,os,re,datetime,xml.etree.ElementTree as ET
 import pymysql
-import publish_import20 as sw
+import typessw=types.ModuleType('publish_import20_live')_helper=Path(__file__).with_name('publish_import20.py')exec(compile(_helper.read_bytes(),str(_helper),'exec'),sw.__dict__)def object_override(library,gfx_id): root=Path(library)/'XML/ObjectPlacements';profile_path=root/(str(gfx_id)+'.json') if not profile_path.exists():return None profile=json.loads(profile_path.read_text(encoding='utf-8-sig'));required=('RenderAnchorX','RenderAnchorY','Width','Height','Revision') assert all(k in profile for k in required),'Perfil de colocacion incompleto: '+str(gfx_id) assert int(profile['Width'])>0 and int(profile['Height'])>0,'Perfil de colocacion invalido: '+str(gfx_id) revision=str(profile['Revision']).replace('-','').lower();assert re.fullmatch(r'[0-9a-f]{32}',revision),'Revision de colocacion invalida: '+str(gfx_id) image=root/(str(gfx_id)+'-'+revision+'.png');assert image.is_file(),'Falta imagen renderizada del anclaje '+str(gfx_id) from PIL import Image with Image.open(image) as rendered:assert rendered.size==(int(profile['Width']),int(profile['Height'])),'Dimensiones del anclaje no coinciden: '+str(gfx_id) animation_path=root/(str(gfx_id)+'.animation.json') animation=None if animation_path.exists():  animation=json.loads(animation_path.read_text(encoding='utf-8-sig'))  assert int(animation['sourceCharacterId'])>0,'ID de animacion invalido: '+str(gfx_id) return dict(image=image,anchor=(int(profile['RenderAnchorX']),int(profile['RenderAnchorY'])),offset=(int(profile.get('OffsetX',0)),int(profile.get('OffsetY',0))),animation=animation)
 
 def install(library,clips,map_id,dry_run=False):
  lib=Path(library);clips=Path(clips)
@@ -21,16 +21,16 @@ def install(library,clips,map_id,dry_run=False):
  assert not row['key'],'Mapa cifrado: requiere su codificador'
  rootfile=clips/'objects.swf';rootraw=rootfile.read_bytes()
  names=sw.native_names(rootfile)|set(sw.exports(rootraw))
- ids={c.get(k,0)for c in doc['cells']for k in ('object1','object2')}-{0}
+ ids={c.get(k,0)for c in doc['cells']for k in ('object1','object2')}-{0} overrides={gid:object_override(lib,gid) for gid in ids};overrides={gid:value for gid,value in overrides.items() if value is not None}
  owned_bank=clips/'gfx/editor/maps'/str(map_id)/'objects.swf'
  owned=set(sw.exports(owned_bank.read_bytes())) if owned_bank.exists() else set()
- missing=sorted(i for i in ids if str(i)not in names or str(i)in owned)
+ missing=sorted(i for i in ids if str(i)not in names or str(i)in owned or i in overrides)
  anchors={int(n.findtext('ID')):(int(n.findtext('X')),int(n.findtext('Y')))for n in ET.fromstring((lib/'XML/objects.xml').read_bytes().split(b'\0',1)[0])}
  catalog=json.loads((lib/'Dofus20/catalog.json').read_text())
  canonical={int(v['id']):v for v in catalog['assets'].values()}
  hd=json.loads((lib/'ClientHD/index.json').read_text())if(lib/'ClientHD/index.json').exists()else{}
  items=[]
- for gid in missing:
+ for gid in missing:  if gid in overrides:   override=overrides[gid];items.append((gid,override['image'],override['anchor']));continue
   entry=canonical.get(gid)
   if entry:
    image=lib/entry['preview'];sw.CLIENT_PLACEMENTS[str(gid)]=entry['clientGeometry']
@@ -59,7 +59,7 @@ def install(library,clips,map_id,dry_run=False):
  if items:
   url='clips/gfx/editor/maps/'+str(map_id)+'/objects.swf'
   installs[clips.parent/url]=sw.build(items,'[EditorMap'+str(map_id)+']')
-  installs[rootfile]=sw.register_inline(rootraw,url,items)
+  installs[rootfile]=sw.register_inline(rootraw,url,items,force_replace=overrides)
  mapswf=(project/(str(map_id)+'_AME.swf')).read_bytes()
  assert data.encode()in sw.body(mapswf)
  filename=str(map_id)+'_'+str(row['fecha'])+'.swf'
@@ -68,7 +68,7 @@ def install(library,clips,map_id,dry_run=False):
  previous={p:p.read_bytes()if p.exists()else None for p in installs}
  assert (project/(str(map_id)+'.rufmap')).read_bytes()==saved
  if not dry_run:
-  backup=Path.home()/'Desktop/RUFUS - Respaldos'/('editor-mapa-'+str(map_id)+'-'+datetime.datetime.now().strftime('%Y%m%d-%H%M%S-%f'))
+  backup=Path.home()/'Desktop/RUFUS/back ups RUFUS'/('editor-mapa-'+str(map_id)+'-'+datetime.datetime.now().strftime('%Y%m%d-%H%M%S-%f'))
   backup.mkdir(parents=True)
   for i,(p,old)in enumerate(previous.items()):
    if old is not None:(backup/(str(i)+'.bak')).write_bytes(old)
@@ -83,7 +83,7 @@ def install(library,clips,map_id,dry_run=False):
     if old is None:p.unlink(missing_ok=True)
     else:p.write_bytes(old)
    raise
- return dict(mapId=map_id,missingInstalled=missing,files=len(installs),dryRun=dry_run)
+ return dict(mapId=map_id,missingInstalled=missing,anchorOverrides=sorted(overrides),files=len(installs),dryRun=dry_run)
 
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--map-id',type=int,required=True);p.add_argument('--library',required=True);p.add_argument('--clips',required=True);p.add_argument('--dry-run',action='store_true');a=p.parse_args()
